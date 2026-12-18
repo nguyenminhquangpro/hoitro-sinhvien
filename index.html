@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trợ Lý Giải Đáp Sinh Viên</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: #f0f4f8; display: flex; justify-content: center; align-items: center; min-height: 100vh; padding: 12px; }
+    .chat-container {
+      width: 100%; max-width: 680px; height: 88vh; background: #fff;
+      border-radius: 16px; box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+      display: flex; flex-direction: column; overflow: hidden;
+    }
+    .chat-header {
+      background: #1a73e8; color: #fff; padding: 16px 20px;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .chat-header h1 { font-size: 18px; font-weight: 600; }
+    .chat-header p { font-size: 12px; opacity: 0.9; margin-top: 2px; }
+    .chat-box {
+      flex: 1; padding: 16px; overflow-y: auto; display: flex;
+      flex-direction: column; gap: 12px; background: #f8fafc;
+    }
+    .message {
+      max-width: 82%; padding: 10px 14px; border-radius: 14px;
+      font-size: 15px; line-height: 1.5; white-space: pre-wrap; word-wrap: break-word;
+    }
+    .bot { background: #fff; color: #1e293b; align-self: flex-start; border: 1px solid #e2e8f0; border-bottom-left-radius: 4px; }
+    .user { background: #1a73e8; color: #fff; align-self: flex-end; border-bottom-right-radius: 4px; }
+    .typing { font-style: italic; color: #64748b; }
+    .chat-input-area {
+      display: flex; padding: 12px; gap: 8px; background: #fff; border-top: 1px solid #e2e8f0;
+    }
+    #questionInput {
+      flex: 1; padding: 12px 14px; border: 1px solid #cbd5e1; border-radius: 24px;
+      font-size: 15px; outline: none; transition: border 0.2s;
+    }
+    #questionInput:focus { border-color: #1a73e8; }
+    #sendBtn {
+      background: #1a73e8; color: #fff; border: none; border-radius: 24px;
+      padding: 0 22px; font-size: 15px; font-weight: 600; cursor: pointer;
+    }
+    #sendBtn:disabled { background: #94a3b8; cursor: not-allowed; }
+  </style>
+</head>
+<body>
+
+  <div class="chat-container">
+    <div class="chat-header">
+      <div>
+        <h1>Trợ Lý Giải Đáp Sinh Viên</h1>
+        <p>Hỗ trợ tự động 24/7 • Phản hồi nhanh</p>
+      </div>
+    </div>
+
+    <div class="chat-box" id="chatBox">
+      <div class="message bot">Xin chào! Mình là trợ lý giải đáp cho sinh viên. Bạn đang thắc mắc điều gì?</div>
+    </div>
+
+    <form class="chat-input-area" id="chatForm">
+      <input type="text" id="questionInput" placeholder="Nhập câu hỏi của bạn..." autocomplete="off" required />
+      <button type="submit" id="sendBtn">Gửi</button>
+    </form>
+  </div>
+
+  <script>
+    // THAY ĐƯỜNG LINK CLOUDFLARE WORKER CỦA BẠN VÀO ĐÂY:
+    const WORKER_URL = "https://api-sinhvien.ten-ban.workers.dev";
+
+    const chatBox = document.getElementById("chatBox");
+    const chatForm = document.getElementById("chatForm");
+    const questionInput = document.getElementById("questionInput");
+    const sendBtn = document.getElementById("sendBtn");
+
+    function addMessage(text, sender, isTyping = false) {
+      const div = document.createElement("div");
+      div.className = `message ${sender} ${isTyping ? "typing" : ""}`;
+      div.textContent = text;
+      chatBox.appendChild(div);
+      chatBox.scrollTop = chatBox.scrollHeight;
+      return div;
+    }
+
+    chatForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const question = questionInput.value.trim();
+      if (!question) return;
+
+      addMessage(question, "user");
+      questionInput.value = "";
+      sendBtn.disabled = true;
+
+      const loadingMsg = addMessage("Đang tìm câu trả lời...", "bot", true);
+
+      try {
+        const res = await fetch(WORKER_URL, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ question })
+        });
+        const data = await res.json();
+        loadingMsg.classList.remove("typing");
+        loadingMsg.textContent = data.answer || "Không nhận được phản hồi.";
+      } catch (err) {
+        loadingMsg.classList.remove("typing");
+        loadingMsg.textContent = "Lỗi kết nối mạng. Bạn vui lòng thử lại nhé.";
+      } finally {
+        sendBtn.disabled = false;
+        questionInput.focus();
+      }
+    });
+  </script>
+
+</body>
+</html>
