@@ -199,7 +199,7 @@ button:disabled{opacity:.55;cursor:not-allowed}
 <script>
 const WORKER_URL="https://api-sinhvien.nguyenminhquang.workers.dev";
 const STORAGE_KEY="hitc_chat_history_v1";
-const MAX_HISTORY_SAVE=40, MAX_HISTORY_SEND=12;
+const MAX_HISTORY_SAVE=40, MAX_HISTORY_SEND=6;
 const $=id=>document.getElementById(id);
 const chat=$("chat"), question=$("question"), quick=$("quick");
 const hasTTS="speechSynthesis" in window && "SpeechSynthesisUtterance" in window;
