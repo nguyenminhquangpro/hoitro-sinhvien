@@ -1,3 +1,49 @@
+# QĐ 3707/QĐ-CĐCT (10/09/2026): Chuẩn đầu ra ngoại ngữ SV CĐ Công Thương TP.HCM (HITC)
+Hiệu lực: Từ 10/09/2026 (thay thế QĐ 709/2021 và QĐ 22a/2024).
+Quy định chung: Thời hạn chứng chỉ đến lúc xét tốt nghiệp <= 3 năm.
+Viết tắt: TT = Trung tâm Tin học - Ngoại ngữ HITC. Chọn 1/2 phương án (PA1: Quốc tế/VSTEP; PA2: Chứng chỉ nội bộ TT).
+
+## I. NGÀNH KHÔNG CHUYÊN NGỮ
+1. Chất lượng cao (CLC):
+- PA1: VSTEP Bậc 3 | IELTS 4.5 | TOEIC 450 (Nghe, Đọc) | APTIS ESOL B1 | Linguaskill B1 | Cambridge PET | TOEFL ITP 450 | TOEFL iBT 45 | VEPT 43 | PEIC Bậc 2 | PTE Academic 43.
+- PA2: Chuẩn B1 do TT cấp.
+
+2. Đại trà - Khóa 2025 trở về trước:
+- PA1: VSTEP Bậc 2 | IELTS 3.5 | TOEIC 300 (Nghe, Đọc) | APTIS ESOL A2 | Linguaskill A2 | Cambridge KET A2 | TOEFL ITP 337 | TOEFL iBT 30.
+- PA2: Chuẩn A2 do TT cấp.
+
+3. Đại trà - Khóa 2026 trở về sau:
+- PA1: VSTEP Bậc 3 | IELTS 4.5 | TOEIC 550 (Nghe, Đọc) | APTIS ESOL B1 | Linguaskill B1 | Cambridge PET | TOEFL ITP 450 | TOEFL iBT 45 | VEPT 43 | PEIC Bậc 2 | PTE Academic 43.
+- PA2: Chuẩn B1 do TT cấp.
+
+## II. NGÀNH CHUYÊN NGỮ
+1. Ngành Tiếng Anh
+1.1. CLC (Đạt cả NN1 & NN2):
+- NN1: VSTEP Bậc 4 | IELTS 5.5 | TOEIC 600 (Nghe, Đọc) | APTIS ESOL B2 | Linguaskill B2 | Cambridge FCE | TOEFL ITP 500 | TOEFL iBT 61 | PEIC Bậc 3 | PTE Academic 59 | Hoặc B2 do TT cấp.
+- NN2 (chọn 1): Nhật N5 | Trung HSK 1 | Hàn TOPIK 1 | Pháp DELF A1 | Hoặc tương đương do TT cấp.
+
+1.2. Đại trà - Khóa 2023 trở về trước (Đạt cả NN1 & NN2):
+- NN1: VSTEP Bậc 3 | IELTS 4.5 | TOEIC 550 (Nghe, Đọc) | APTIS ESOL B1 | Linguaskill B1 | Cambridge PET | TOEFL ITP 450 | TOEFL iBT 45 | VEPT 43 | PEIC Bậc 2 | PTE Academic 43 | Hoặc B2 do TT cấp.
+- NN2 (chọn 1): Nhật N5 | Trung HSK 1 | Hàn TOPIK 1 | Pháp DELF A1 | Hoặc tương đương do TT cấp.
+
+1.3. Đại trà - Khóa 2024 trở về sau (Chọn 1/2 PA):
+- PA1: VSTEP Bậc 4 | IELTS 5.5 | TOEIC 600 (Nghe, Đọc) | APTIS ESOL B2 | Linguaskill B2 | Cambridge FCE | TOEFL ITP 500 | TOEFL iBT 61 | PEIC Bậc 3 | PTE Academic 59.
+- PA2: Chuẩn B2 do TT cấp.
+
+2. Ngành Tiếng Hàn Quốc
+2.1. Khóa 2025 trở về trước:
+- PA1: TOPIK 3 (iBT/PBT) | SKA 3 (4 kỹ năng - Sejong) | KLAT 3 | EPS-TOPIK 3 (KLPT).
+- PA2: Chuẩn TOPIK 3 do TT cấp.
+
+2.2. Khóa 2026 trở về sau:
+- PA1: TOPIK 4 (iBT/PBT) | SKA 4 (4 kỹ năng - Sejong) | KLAT 4 | EPS-TOPIK 4 (KLPT).
+- PA2: Chuẩn TOPIK 4 do TT cấp.
+
+3. Ngành Tiếng Trung Quốc (Mọi khóa):
+- PA1: HSK 4 | TOCFL 4.
+- PA2: Chuẩn HSK 4 do TT cấp.
+
+
 QUY ĐỊNH TẠM DỪNG CHƯƠNG TRÌNH ĐANG HỌC VÀ BẢO LƯU KẾT QUẢ HỌC TẬP
 TRƯỜNG CAO ĐẲNG CÔNG THƯƠNG THÀNH PHỐ HỒ CHÍ MINH (HITC)
 (Ban hành kèm theo Quyết định số 76/QĐ-CĐCT ngày 06 tháng 02 năm 2026)
