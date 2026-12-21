@@ -118,6 +118,8 @@ DANH MỤC BIỂU MẪU KÈM THEO QUY ĐỊNH (BL01 - BL05)
 - Mẫu BL03: Đơn đề nghị tiếp tục học tập sau thời gian bảo lưu (đính kèm bản sao Quyết định bảo lưu).
 - Mẫu BL04: Giấy tiếp nhận hồ sơ xin học lại (do Phòng Quản lý đào tạo cấp khi tiếp nhận đủ hồ sơ).
 - Mẫu BL05: Phiếu trình giải quyết công việc (dùng nội bộ để trình Ban Giám hiệu phê duyệt danh sách).
+
+
 ================================================================================
 QUY ĐỊNH XÉT, CẤP HỌC BỔNG KHUYẾN KHÍCH HỌC TẬP (KKHT)
 TRƯỜNG CAO ĐẲNG CÔNG THƯƠNG THÀNH PHỐ HỒ CHÍ MINH (HITC)
