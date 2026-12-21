@@ -58,8 +58,6 @@ Sinh viên được xem xét tạm dừng và bảo lưu kết quả học tập
   + Phòng Quản lý đào tạo điện tử hóa, lưu hồ sơ bản giấy và điện tử; gửi hồ sơ điện tử qua email cho Khoa chuyên ngành và Phòng Tài chính - Kế toán trong thời hạn 02 ngày làm việc.
   + Khoa chuyên ngành và Phòng Tài chính - Kế toán phản hồi qua email trong thời hạn 02 ngày làm việc kể từ khi nhận thông tin.
   + Phòng Quản lý đào tạo dự thảo quyết định bảo lưu đối với hồ sơ đủ điều kiện, hoặc thông báo lý do cho sinh viên nếu không đủ điều kiện.
-
-Điều 6. Quy trình bảo lưu kết quả học tập (tiếp)
 - Bước 4: Phê duyệt
   + Phòng Quản lý đào tạo trình Hiệu trưởng ra quyết định (mẫu Phiếu trình BL05 và danh sách kèm theo).
   + Hiệu trưởng phê duyệt Quyết định bảo lưu.
@@ -77,8 +75,6 @@ Sinh viên được xem xét tạm dừng và bảo lưu kết quả học tập
 - Bước 3: Phê duyệt
   + Phòng Quản lý đào tạo trình Hiệu trưởng ra quyết định (mẫu Phiếu trình BL05 và danh sách kèm theo).
   + Hiệu trưởng phê duyệt Quyết định cho phép tiếp tục học tập sau bảo lưu.
-
-Điều 7. Quy trình đăng ký tiếp tục học tập sau bảo lưu (tiếp)
 - Bước 4: Ban hành và lưu hồ sơ
   + Gửi Quyết định cho sinh viên (bản giấy hoặc điện tử) và các đơn vị liên quan (Khoa chuyên ngành, Phòng Tài chính - Kế toán, Phòng Công tác học sinh - sinh viên).
   + Cập nhật vào phần mềm quản lý đào tạo.
@@ -172,8 +168,6 @@ Sinh viên được xét, cấp học bổng KKHT khi đáp ứng đầy đủ c
   + Cuối mỗi học kỳ, Phòng Công tác HSSV phối hợp Phòng Tài chính - Kế toán căn cứ quỹ học bổng tham mưu Hiệu trưởng xác định số suất cho từng khóa, ngành.
   + Xây dựng hướng dẫn xét, cấp học bổng và dự thảo quyết định thành lập Hội đồng cấp trường trình Hiệu trưởng phê duyệt.
   + Thông báo số suất được phân bổ và gửi danh sách sinh viên đủ điều kiện về các khoa.
-
-Điều 7. Quy trình xét, cấp học bổng (tiếp)
 - Bước 2: Họp Hội đồng cấp khoa
   + Thành phần: Trưởng/phụ trách khoa; Trưởng bộ môn, cố vấn học tập; Giáo vụ khoa (thư ký).
   + Lập biên bản họp và danh sách đề nghị; công khai danh sách đến các lớp; tiếp nhận, xử lý thắc mắc/khiếu nại (nếu có); gửi biên bản và danh sách về Phòng Công tác HSSV.
