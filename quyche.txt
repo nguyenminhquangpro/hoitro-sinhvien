@@ -1,19 +1,13 @@
-================================================================================
 QUY ĐỊNH TẠM DỪNG CHƯƠNG TRÌNH ĐANG HỌC VÀ BẢO LƯU KẾT QUẢ HỌC TẬP
 TRƯỜNG CAO ĐẲNG CÔNG THƯƠNG THÀNH PHỐ HỒ CHÍ MINH (HITC)
 (Ban hành kèm theo Quyết định số 76/QĐ-CĐCT ngày 06 tháng 02 năm 2026)
-================================================================================
-
 CĂN CỨ BAN HÀNH:
 - Quyết định số 2043/QĐ-BCT ngày 06/03/2015 của Bộ trưởng Bộ Công Thương.
 - Thông tư số 04/2022/TT-BLĐTBXH ngày 30/03/2022 của Bộ trưởng Bộ LĐ-TB&XH.
 - Quyết định số 1136/QĐ-CĐCT ngày 11/12/2025 của Hiệu trưởng Trường Cao đẳng Công Thương TP.HCM.
 - Hiệu lực thi hành: Kể từ ngày ký (06/02/2026).
 
---------------------------------------------------------------------------------
 CHƯƠNG I: QUY ĐỊNH CHUNG
---------------------------------------------------------------------------------
-
 Điều 1. Đối tượng và phạm vi áp dụng
 1. Áp dụng đối với sinh viên đang học chương trình cao đẳng chính quy tại Trường Cao đẳng Công Thương TP.HCM.
 2. Các đơn vị liên quan: Phòng Quản lý đào tạo, Phòng Công tác học sinh - sinh viên, Phòng Tài chính - Kế toán, các Khoa chuyên ngành.
@@ -24,15 +18,14 @@ CHƯƠNG I: QUY ĐỊNH CHUNG
 3. "Lý do chính đáng": Các nguyên nhân hợp lý, có cơ sở và được Hiệu trưởng chấp thuận để sinh viên được phép tạm dừng học và bảo lưu kết quả.
 4. "Tiếp tục học tập": Việc sinh viên trở lại học tập sau thời gian tạm dừng.
 
---------------------------------------------------------------------------------
 CHƯƠNG II: ĐIỀU KIỆN, QUY TRÌNH VÀ HỒ SƠ BẢO LƯU KẾT QUẢ HỌC TẬP
---------------------------------------------------------------------------------
-
 Điều 3. Điều kiện tạm dừng chương trình đang học và bảo lưu kết quả học tập
 Sinh viên được xem xét tạm dừng và bảo lưu kết quả học tập trong các trường hợp sau:
 1. Được cơ quan nhà nước có thẩm quyền điều động thực hiện nghĩa vụ quân sự, tham gia phòng, chống thiên tai, dịch bệnh; tham gia các kỳ thi, giải thi đấu quốc tế.
 2. Vì lý do sức khỏe phải dừng học trong thời gian dài để điều trị, có giấy xác nhận của cơ sở y tế nơi khám, điều trị hoặc có giấy xác nhận khuyết tật theo quy định của Luật Người khuyết tật.
 3. Chuyển nơi học từ trường này sang trường khác cùng ngành nghề đào tạo mà thời gian học ở trường khác có sự khác nhau về tiến độ.
+
+Điều 3. Điều kiện tạm dừng chương trình đang học và bảo lưu kết quả học tập (tiếp)
 4. Tham gia chương trình, dự án đi lao động ở nước ngoài theo hợp đồng hoặc do điều kiện, hoàn cảnh gia đình buộc phải dừng học tập.
 5. Trong thời gian bị kỷ luật ở mức đình chỉ học tập có thời hạn.
 6. Bị truy cứu trách nhiệm hình sự nhưng chưa có kết luận của cơ quan có thẩm quyền hoặc đã có kết luận nhưng không thuộc trường hợp bị xử lý kỷ luật ở mức bị buộc thôi học.
@@ -59,10 +52,14 @@ Sinh viên được xem xét tạm dừng và bảo lưu kết quả học tập
   + Nơi nộp: Phòng Quản lý đào tạo.
   + Thời hạn nộp: Ít nhất 10 ngày trước ngày dự kiến tạm dừng học tập.
   + Nếu hồ sơ đáp ứng điều kiện, Phòng Quản lý đào tạo trả Giấy tiếp nhận hồ sơ bảo lưu (mẫu BL02). Nếu không đáp ứng, trả lại hồ sơ kèm lý do.
+
+Điều 6. Quy trình bảo lưu kết quả học tập (tiếp)
 - Bước 3: Xác minh thông tin và dự thảo quyết định
   + Phòng Quản lý đào tạo điện tử hóa, lưu hồ sơ bản giấy và điện tử; gửi hồ sơ điện tử qua email cho Khoa chuyên ngành và Phòng Tài chính - Kế toán trong thời hạn 02 ngày làm việc.
   + Khoa chuyên ngành và Phòng Tài chính - Kế toán phản hồi qua email trong thời hạn 02 ngày làm việc kể từ khi nhận thông tin.
   + Phòng Quản lý đào tạo dự thảo quyết định bảo lưu đối với hồ sơ đủ điều kiện, hoặc thông báo lý do cho sinh viên nếu không đủ điều kiện.
+
+Điều 6. Quy trình bảo lưu kết quả học tập (tiếp)
 - Bước 4: Phê duyệt
   + Phòng Quản lý đào tạo trình Hiệu trưởng ra quyết định (mẫu Phiếu trình BL05 và danh sách kèm theo).
   + Hiệu trưởng phê duyệt Quyết định bảo lưu.
@@ -80,29 +77,26 @@ Sinh viên được xem xét tạm dừng và bảo lưu kết quả học tập
 - Bước 3: Phê duyệt
   + Phòng Quản lý đào tạo trình Hiệu trưởng ra quyết định (mẫu Phiếu trình BL05 và danh sách kèm theo).
   + Hiệu trưởng phê duyệt Quyết định cho phép tiếp tục học tập sau bảo lưu.
+
+Điều 7. Quy trình đăng ký tiếp tục học tập sau bảo lưu (tiếp)
 - Bước 4: Ban hành và lưu hồ sơ
   + Gửi Quyết định cho sinh viên (bản giấy hoặc điện tử) và các đơn vị liên quan (Khoa chuyên ngành, Phòng Tài chính - Kế toán, Phòng Công tác học sinh - sinh viên).
   + Cập nhật vào phần mềm quản lý đào tạo.
 - Bước 5: Tiếp nhận học lại
   + Phòng Quản lý đào tạo sắp xếp lịch học cho sinh viên.
 
---------------------------------------------------------------------------------
 CHƯƠNG III: THỜI HẠN VÀ TRÁCH NHIỆM LƯU TRỮ HỒ SƠ
---------------------------------------------------------------------------------
-
 Điều 8. Thời hạn lưu trữ
 - Tối đa 10 năm (bản điện tử) kể từ ngày sinh viên quay trở lại học tập hoặc kết thúc thời gian bảo lưu theo quyết định của Hiệu trưởng.
-
 Điều 9. Trách nhiệm lưu trữ
 - Phòng Quản lý đào tạo chịu trách nhiệm chính trong việc tiếp nhận, phân loại, lưu trữ an toàn, bảo mật và cập nhật hồ sơ lên hệ thống phần mềm quản lý đào tạo.
 
---------------------------------------------------------------------------------
 CHƯƠNG IV: TRÁCH NHIỆM CÁC ĐƠN VỊ LIÊN QUAN VÀ SINH VIÊN
---------------------------------------------------------------------------------
-
 Điều 10. Trách nhiệm các đơn vị
 1. Phòng Quản lý đào tạo: Chủ trì phổ biến quy định, tiếp nhận và kiểm tra hồ sơ, xác nhận học phần tích lũy, trình Hiệu trưởng ra quyết định, lưu trữ hồ sơ, đối chiếu chuyển đổi học phần tương đương và sắp xếp kế hoạch học tập khi sinh viên quay lại.
 2. Phòng Công tác học sinh - sinh viên: Phối hợp cập nhật thông tin trên phần mềm quản lý HSSV, xét chế độ chính sách, xác minh hoàn cảnh khó khăn/sức khỏe/đặc biệt và hỗ trợ sinh viên hoàn thiện thủ tục.
+
+Điều 10. Trách nhiệm các đơn vị (tiếp)
 3. Phòng Tài chính - Kế toán: Rà soát nghĩa vụ học phí/công nợ trước khi bảo lưu, xử lý học phí thừa hoặc bảo lưu/hoàn trả học phí (nếu đã nộp nhưng chưa học), và thông báo thu học phí khi sinh viên quay lại học.
 4. Các Khoa chuyên ngành: Xác minh lý do bảo lưu, tư vấn lộ trình học tập và đề xuất chuyển đổi tương đương học phần/mô-đun (nếu có) khi sinh viên học lại.
 5. Trách nhiệm của sinh viên: Chủ động tìm hiểu quy định, nộp hồ sơ minh chứng trung thực và chính xác, quay lại học tập đúng thời hạn và hoàn thành các nghĩa vụ học vụ, tài chính.
@@ -110,9 +104,7 @@ CHƯƠNG IV: TRÁCH NHIỆM CÁC ĐƠN VỊ LIÊN QUAN VÀ SINH VIÊN
 Điều 11. Hiệu lực thi hành
 - Có hiệu lực kể từ ngày ký ban hành (06/02/2026). Nếu có vướng mắc, liên hệ Phòng Quản lý đào tạo để được hướng dẫn.
 
---------------------------------------------------------------------------------
 DANH MỤC BIỂU MẪU KÈM THEO QUY ĐỊNH (BL01 - BL05)
---------------------------------------------------------------------------------
 - Mẫu BL01: Đơn đề nghị tạm dừng chương trình và bảo lưu kết quả học tập (đính kèm minh chứng bảo lưu và bảng kết quả học tập).
 - Mẫu BL02: Giấy tiếp nhận hồ sơ bảo lưu (do Phòng Quản lý đào tạo cấp khi tiếp nhận đủ hồ sơ).
 - Mẫu BL03: Đơn đề nghị tiếp tục học tập sau thời gian bảo lưu (đính kèm bản sao Quyết định bảo lưu).
@@ -120,37 +112,29 @@ DANH MỤC BIỂU MẪU KÈM THEO QUY ĐỊNH (BL01 - BL05)
 - Mẫu BL05: Phiếu trình giải quyết công việc (dùng nội bộ để trình Ban Giám hiệu phê duyệt danh sách).
 
 
-================================================================================
 QUY ĐỊNH XÉT, CẤP HỌC BỔNG KHUYẾN KHÍCH HỌC TẬP (KKHT)
 TRƯỜNG CAO ĐẲNG CÔNG THƯƠNG THÀNH PHỐ HỒ CHÍ MINH (HITC)
 (Ban hành kèm theo Quyết định số 330/QĐ-CĐCT ngày 14 tháng 05 năm 2026)
-================================================================================
-
 CĂN CỨ BAN HÀNH:
 - Nghị định số 66/2026/NĐ-CP ngày 02/03/2026 của Chính phủ quy định chi tiết một số điều của Luật Giáo dục.
 - Quyết định số 2043/QĐ-BCT ngày 06/03/2015 của Bộ Công Thương.
 - Hiệu lực thi hành: Kể từ ngày ký (14/05/2026), thay thế Quyết định số 1153/QĐ-CĐCT ngày 22/12/2025.
-
---------------------------------------------------------------------------------
 Điều 1. Quy định chung
---------------------------------------------------------------------------------
 1. Quy định về nguyên tắc, tiêu chuẩn, phân loại và quy trình xét, cấp học bổng khuyến khích học tập (KKHT) theo Nghị định số 66/2026/NĐ-CP.
 2. Áp dụng đối với sinh viên hệ chính quy đang theo học tại Trường Cao đẳng Công Thương TP.HCM.
 
---------------------------------------------------------------------------------
 Điều 2. Nguyên tắc xét, cấp học bổng
---------------------------------------------------------------------------------
 1. Học bổng KKHT được xét, cấp theo từng học kỳ; tổng thời gian cấp tối đa 10 tháng/năm học (mỗi học kỳ 5 tháng), căn cứ số lượng tín chỉ tích lũy phù hợp với khối lượng học tập tiêu chuẩn của chương trình đào tạo.
 2. Dựa trên kết quả học tập và kết quả rèn luyện trong cùng học kỳ; bảo đảm chính xác, công bằng, công khai, minh bạch, kịp thời ngay sau khi có kết quả học tập và rèn luyện.
+
+Điều 2. Nguyên tắc xét, cấp học bổng (tiếp)
 3. Căn cứ quỹ học bổng, Nhà trường xác định số lượng suất cho từng khóa học, ngành học và xét từ loại Xuất sắc trở xuống đến hết suất.
    - Nếu điểm trung bình chung học tập bằng nhau: ưu tiên sinh viên có điểm rèn luyện cao hơn.
    - Nếu cả điểm trung bình chung và điểm rèn luyện bằng nhau: ưu tiên sinh viên có đóng góp hoạt động phong trào, hoạt động Đoàn, sinh viên khuyết tật, có hoàn cảnh khó khăn.
 4. Các trường hợp đặc biệt khác do Hiệu trưởng quyết định.
 5. Sinh viên đang hưởng học bổng chính sách, trợ cấp xã hội, chính sách ưu đãi khác vẫn được xét, cấp học bổng KKHT theo quy định tại Nghị định 66/2026/NĐ-CP.
 
---------------------------------------------------------------------------------
 Điều 3. Tiêu chuẩn, điều kiện xét, cấp học bổng
---------------------------------------------------------------------------------
 Sinh viên được xét, cấp học bổng KKHT khi đáp ứng đầy đủ các điều kiện:
 1. Học đủ số tín chỉ theo đúng chương trình đào tạo trong học kỳ và tối thiểu từ 15 tín chỉ trở lên (KHÔNG tính: tín chỉ được miễn/chuyển điểm; tín chỉ học lại/học cải thiện; các môn Giáo dục Quốc phòng An ninh và Giáo dục thể chất).
 2. Điểm trung bình chung học kỳ từ loại Khá trở lên VÀ kết quả rèn luyện trong học kỳ từ loại Khá trở lên.
@@ -158,9 +142,7 @@ Sinh viên được xét, cấp học bổng KKHT khi đáp ứng đầy đủ c
 4. Hoàn thành nghĩa vụ tài chính theo quy định của Nhà trường (trừ trường hợp có đơn và đã được Ban Giám hiệu xem xét, giải quyết).
 5. Không bị kỷ luật từ mức khiển trách trở lên trong kỳ xét, cấp học bổng.
 
---------------------------------------------------------------------------------
 Điều 4. Xếp loại học bổng
---------------------------------------------------------------------------------
 1. Loại Khá:
    - Học tập: Xuất sắc | Rèn luyện: Khá
    - Học tập: Giỏi | Rèn luyện: Khá
@@ -171,31 +153,27 @@ Sinh viên được xét, cấp học bổng KKHT khi đáp ứng đầy đủ c
 3. Loại Xuất sắc:
    - Học tập: Xuất sắc | Rèn luyện: Xuất sắc
 
---------------------------------------------------------------------------------
 Điều 5. Nguồn và mức học bổng
---------------------------------------------------------------------------------
 1. Nguồn học bổng: Trích lập theo Nghị định số 66/2026/NĐ-CP ngày 02/03/2026 của Chính phủ.
 2. Mức học bổng KKHT:
    - Loại Khá: 100% mức học phí quy định trong kỳ.
    - Loại Giỏi: 105% mức học phí quy định trong kỳ.
    - Loại Xuất sắc: 110% mức học phí quy định trong kỳ.
 
---------------------------------------------------------------------------------
 Điều 6. Hội đồng xét, cấp học bổng
---------------------------------------------------------------------------------
 1. Thành phần Hội đồng:
    - Chủ tịch Hội đồng: Hiệu trưởng hoặc Phó Hiệu trưởng.
    - Thường trực Hội đồng: Trưởng phòng Công tác HSSV, Trưởng phòng Tài chính - Kế toán, Trưởng phòng Quản lý đào tạo.
    - Các ủy viên: Đại diện các khoa, phòng, ban liên quan và đại diện Đoàn Thanh niên hoặc Hội sinh viên.
 2. Nhiệm vụ: Giúp Hiệu trưởng xét học bổng đúng quy định của pháp luật và Nhà trường.
 
---------------------------------------------------------------------------------
 Điều 7. Quy trình xét, cấp học bổng (3 bước)
---------------------------------------------------------------------------------
 - Bước 1: Xác định số lượng, phương thức xét, cấp học bổng
   + Cuối mỗi học kỳ, Phòng Công tác HSSV phối hợp Phòng Tài chính - Kế toán căn cứ quỹ học bổng tham mưu Hiệu trưởng xác định số suất cho từng khóa, ngành.
   + Xây dựng hướng dẫn xét, cấp học bổng và dự thảo quyết định thành lập Hội đồng cấp trường trình Hiệu trưởng phê duyệt.
   + Thông báo số suất được phân bổ và gửi danh sách sinh viên đủ điều kiện về các khoa.
+
+Điều 7. Quy trình xét, cấp học bổng (tiếp)
 - Bước 2: Họp Hội đồng cấp khoa
   + Thành phần: Trưởng/phụ trách khoa; Trưởng bộ môn, cố vấn học tập; Giáo vụ khoa (thư ký).
   + Lập biên bản họp và danh sách đề nghị; công khai danh sách đến các lớp; tiếp nhận, xử lý thắc mắc/khiếu nại (nếu có); gửi biên bản và danh sách về Phòng Công tác HSSV.
@@ -204,11 +182,7 @@ Sinh viên được xét, cấp học bổng KKHT khi đáp ứng đầy đủ c
   + Hội đồng trường họp xét, lập biên bản và danh sách trình Hiệu trưởng quyết định.
   + Công khai danh sách sinh viên được cấp học bổng, tổ chức trao học bổng và lưu trữ hồ sơ.
 
---------------------------------------------------------------------------------
 Điều 8. Tổ chức thực hiện
---------------------------------------------------------------------------------
 1. Có hiệu lực kể từ ngày ký (14/05/2026), thay thế Quyết định số 1153/QĐ-CĐCT ngày 22/12/2025.
 2. Phòng Công tác HSSV, các khoa chuyên ngành và cố vấn học tập có trách nhiệm triển khai đến toàn thể sinh viên chính quy.
 3. Mọi thắc mắc, đề xuất điều chỉnh phản ánh trực tiếp với Trưởng phòng Công tác HSSV để tổng hợp báo cáo Hiệu trưởng xem xét.
-
-
