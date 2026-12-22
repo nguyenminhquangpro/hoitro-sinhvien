@@ -109,3 +109,77 @@ Sinh viên được xem xét khi thuộc 1 trong các trường hợp:
 
 ## 5. Liên hệ
 - Trưởng phòng Công tác HSSV (mọi thắc mắc, đề xuất).
+
+# QUY ĐỊNH ĐÁNH GIÁ KẾT QUẢ RÈN LUYỆN HSSV (HITC - Hệ chính quy, QĐ 925/QĐ-CĐCT)
+
+## 1. Quy định chung & Cách tính điểm
+- Áp dụng: Sinh viên CĐ chính quy (tín chỉ) và HS trung cấp chính quy.
+- Thang điểm: 100 điểm, gồm 5 tiêu chí.
+- Chu kỳ đánh giá: Theo học kỳ (sau khi kết thúc HK liền trước), năm học (TB cộng 2 HK), toàn khóa (TB cộng các năm học).
+- Sử dụng kết quả: Lưu hồ sơ, ghi trên bảng điểm toàn khóa; dùng để xét học bổng KKHT, khen thưởng và chế độ quyền lợi khác.
+
+## 2. Phân loại kết quả rèn luyện
+- Xuất sắc: 90 - 100đ | Tốt: 80 đến <90đ | Khá: 70 đến <80đ | Trung bình: 50 đến <70đ | Yếu: <50đ.
+- Giới hạn xếp loại do kỷ luật:
+  + Khiển trách: tối đa loại Khá.
+  + Cảnh cáo trở lên: tối đa loại Trung bình.
+  + Đình chỉ học tập (trong thời gian đình chỉ) hoặc Buộc thôi học: KHÔNG được đánh giá rèn luyện.
+- Trường hợp đặc biệt:
+  + Bảo lưu/nghỉ tạm thời: đánh giá khi quay lại học.
+  + Tốt nghiệp chậm: tiếp tục đánh giá ở kỳ bổ sung (mức do Hội đồng cấp trường/Hiệu trưởng quyết định).
+  + Học 2 chương trình: đánh giá ở CT1 (có lấy nhận xét CT2); xong CT1 thì đánh giá ở CT2.
+  + Chuyển trường / trao đổi nước ngoài (>=1/2 HK): bảo lưu điểm cũ, quy đổi theo quy định trường.
+
+## 3. Quy trình đánh giá & Quyền khiếu nại
+1. SV tự đánh giá trên phần mềm cá nhân (hoặc phiếu giấy nếu bất khả kháng). LƯU Ý: Không tự đánh giá đúng hạn = 0 điểm.
+2. Cố vấn học tập họp lớp xét duyệt (cần >1/2 lớp đồng ý) -> nhập điểm lên hệ thống.
+3. Hội đồng cấp Khoa họp xét, gửi về Phòng CT HSSV và xử lý thắc mắc/khiếu nại.
+4. Hội đồng cấp Trường họp xét -> Hiệu trưởng ra quyết định công nhận.
+- Khiếu nại: Kết quả phải thông báo trước ít nhất 15 ngày trước khi ra quyết định. Nếu không đồng ý, SV kiến nghị đến Phòng CT HSSV.
+
+## 4. Khung điểm chi tiết (Phụ lục 1 - Tối đa 100đ)
+
+### Mục I: Chấp hành pháp luật & nội quy trường (Tối đa 25đ)
+- Mặc định: 25đ trên phần mềm.
+- Điểm trừ (tổng trừ không quá 25đ; mỗi vi phạm chỉ trừ 1 lần ở mức cao nhất):
+  + Vi phạm pháp luật (có văn bản cơ quan chức năng gửi trường): -20đ/lần.
+  + Kỷ luật Cảnh cáo: -15đ/lần | Khiển trách: -10đ/lần.
+  + Vi phạm nội quy bị lập biên bản (chưa đến mức kỷ luật): -5đ/lần.
+  + Trễ hạn đóng học phí / đóng BHYT bắt buộc / khám sức khỏe: -5đ/lần.
+  + Vắng sinh hoạt Đoàn (đoàn viên) / Đảng (đảng viên) không lý do: -5đ/lần.
+  + Uống rượu bia, hút thuốc trong khuôn viên trường bị lập biên bản: -5đ/lần.
+
+### Mục II: Học tập & NCKH (Tối đa 20đ)
+- Chuyên cần: 100% (10đ) | 90% đến <100% (9đ) | 80% đến <90% (8đ) | <80% (0đ).
+- Kết quả học tập HK: Xuất sắc (8đ) | Giỏi (7đ) | Khá (6đ) | TB (5đ) | Yếu/Kém (0đ).
+- NCKH, khởi nghiệp, hội thi tay nghề, thiết bị tự làm, Olympic, thi học thuật: Cấp Trường (4đ) | Cấp Khoa (2đ).
+- Bài viết đăng báo/tạp chí/kỷ yếu/tham luận: Cấp Trường (4đ/bài) | Cấp Khoa (2đ/bài).
+- Dự hội thảo, tọa đàm, chuyên đề, kỹ năng, khảo sát, thi học thuật: Cấp Trường/Khoa (2đ/buổi).
+- Tinh thần vượt khó (tăng hạng ĐTB HK so với HK trước; hoặc từ Giỏi trở lên giữ nguyên/tăng hạng): +2đ (không áp dụng HK1 năm nhất).
+- Điểm trừ (tổng trừ không quá 20đ):
+  + Vắng sinh hoạt lớp: có lý do (-2đ/lần) | không lý do (-5đ/lần).
+  + Vi phạm quy chế thi giữa kỳ/cuối kỳ: Khiển trách (-10đ/lần) | Cảnh cáo (-15đ/lần) | Đình chỉ thi (-20đ/lần).
+
+### Mục III: Hoạt động chính trị - xã hội, văn hóa, thể thao, phòng chống tệ nạn (Tối đa 20đ)
+- SV khuyết tật được đánh giá phù hợp tình trạng sức khỏe.
+- Tham gia biểu diễn, thi đấu, viết bài, báo cáo (sinh hoạt chính trị, lịch sử, biển đảo, văn nghệ, thể thao, khai giảng...): Cấp Trường (4đ/HĐ) | Cấp Khoa (2đ/HĐ).
+- Hỗ trợ, cổ vũ các HĐ trên: Cấp Trường (2đ) | Cấp Khoa (1đ).
+- Công ích, tình nguyện, xã hội (đền ơn đáp nghĩa, hiến máu, Mùa hè xanh, Xuân tình nguyện, vệ sinh MT, quyên góp từ thiện/thiên tai): 2đ/HĐ.
+- Tuyên truyền phòng chống tội phạm/tệ nạn xã hội; giữ gìn ANTT tại KTX/nơi cư trú: 2đ/HĐ.
+
+### Mục IV: Trách nhiệm công dân trong quan hệ cộng đồng (Tối đa 15đ)
+- Tuyên truyền chủ trương Đảng, pháp luật Nhà nước: tổ chức/viết bài/báo cáo/lan tỏa công nghệ (3đ/lần) | hỗ trợ in ấn, phát hành, cổ vũ (2đ/lần).
+- Hoạt động xã hội được khen thưởng: Cấp Trường/Xã/Phường (6đ/lần) | Tỉnh/TP (7đ/lần) | Trung ương (8đ/lần).
+
+### Mục V: Cán bộ lớp/Đoàn-Hội & Thành tích khen thưởng (Tối đa 20đ)
+- Cán bộ lớp/Đảng/Đoàn/Hội (do lớp đánh giá): Gương mẫu, trách nhiệm, uy tín (tối đa 2đ/HK) + Kỹ năng tổ chức, hiệu quả (tối đa 2đ/HK).
+- Hỗ trợ tích cực hoạt động Khoa/Trường (Lãnh đạo Khoa chấm): tối đa 5đ/HK.
+- Xếp loại đoàn viên: Hoàn thành xuất sắc (3đ) | Hoàn thành tốt (2đ) | Hoàn thành (1đ).
+- Thành tích NCKH, cuộc thi, sáng kiến, khởi nghiệp được khen thưởng: Cấp Trường/Xã/Phường (8đ) | Tỉnh/TP (9đ) | Trung ương/Bộ/Ngành (10đ).
+
+## 5. Lưu ý quan trọng cho sinh viên
+- Cùng 1 hoạt động nhiều cấp: chỉ tính điểm 1 cấp cao nhất.
+- Hoạt động Khoa khác: không được tính điểm (trừ HĐ liên kết hoặc mở rộng toàn trường).
+- Khi tham gia HĐ trong trường: phải đề nghị đơn vị tổ chức điểm danh lên phần mềm.
+- Khi tham gia HĐ bên ngoài trường/địa phương: phải gửi minh chứng cho BCH Đoàn trường cập nhật lên phần mềm trước khi đánh giá.
+- Liên hệ thắc mắc/đề xuất: Phòng Công tác HSSV (Thường trực Hội đồng).
