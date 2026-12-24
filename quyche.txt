@@ -189,16 +189,16 @@ Sinh viên được xem xét khi thuộc 1 trong các trường hợp:
 DC: 20 Tang Nhon Phu, P. Phuoc Long, TP.HCM | DT: 02837313631 | TS: 0915533130 | Web: hitu.edu.vn
 
 #KHOA (Ten | Phong | Lien he)
-- Giao duc dai cuong | ? | ?
-- Ngoai ngu | D1-09 | ngoaingu@hitu.edu.vn | ngoaingu.hitu.edu.vn
-- Kinh te - Tai chinh | ? | ?
-- Quan tri kinh doanh | D1-06| ?
-- Co khi | ? | 02837313631 | cokhi.hitu.edu.vn
-- Dien - Dien tu | D1.04 (Khu D) | 0798186618, 0987226504 | diendientu@hitu.edu.vn | ddt.hitu.edu.vn
-- Cong nghe thong tin | ? | fit-hitu.edu.vn
+- Giao duc dai cuong |D1-03| ?
+- Ngoai ngu |D1-09| ngoaingu@hitu.edu.vn | ngoaingu.hitu.edu.vn
+- Kinh te - Tai chinh |D1-02| ?
+- Quan tri kinh doanh |D1-06| ?
+- Co khi |D1-07| 02837313631 | cokhi.hitu.edu.vn
+- Dien - Dien tu | D1-04 (Khu D) | 0798186618, 0987226504 | diendientu@hitu.edu.vn | ddt.hitu.edu.vn
+- Cong nghe thong tin |D1-01| fit-hitu.edu.vn
 - Du lich | D1-05 | 0915533130 | dulich@hitu.edu.vn | dulich.hitu.edu.vn
-- Cong nghe thoi trang | ? | detmay@hitu.edu.vn | thoitrang.hitu.edu.vn
-- Giao duc the chat quoc phong | ? | ?
+- Cong nghe thoi trang |D1-09| detmay@hitu.edu.vn | thoitrang.hitu.edu.vn
+- Giao duc the chat quoc phong |KTX| ?
 
 #PHONG_BAN_&_TRUNG_TAM (Ten | Lien he)
 - To chuc - Hanh chinh | ?
