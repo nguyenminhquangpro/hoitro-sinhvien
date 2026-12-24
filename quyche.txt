@@ -211,3 +211,17 @@ Trường Cao đẳng Công thương TP.HCM (HITC)
 - TT Ngoai ngu & Tin hoc | ?
 - Ky tuc xa | ?
 - Thu vien | ?
+
+TIEU_DE: Nop ho so xet tot nghiep
+HAN_NOP: gio hanh chinh
+NOI_NOP: VP Khoa, nop truc tiep
+HO_SO:
+- Giay de nghi xet tot nghiep (file dinh kem: Đơn xin xét tốt nghiệp)
+- Photo cong chung: Chung chi Anh van, Tin hoc, CCCD
+LUU_Y: Du mon theo CTDT, khong mon nao < 5 diem
+DIEU_KIEN:
+- Hoan thanh mon bat buoc & tu chon theo CTDT
+- Dong du hoc phi
+- Khong con dang ky mon khi gui don
+- Dat chuan dau ra Tin hoc, Ngoai ngu
+- Du ho so SV, tra het giao trinh da muon (neu co)
