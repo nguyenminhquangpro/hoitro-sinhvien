@@ -224,3 +224,55 @@ DIEU_KIEN:
 - Khong con dang ky mon khi gui don
 - Dat chuan dau ra Tin hoc, Ngoai ngu
 - Du ho so SV, tra het giao trinh da muon (neu co)
+
+# DỮ LIỆU TƯ VẤN SINH VIÊN: NGÀNH ĐÀO TẠO & CHẾ ĐỘ GIẢM HỌC PHÍ
+# Trường: Trường Cao đẳng Công Thương TP.HCM (HITU) - https://hitu.edu.vn/
+# Căn cứ: Thông tư 117/2026/TT-BGDĐT (Hiệu lực từ 08/02/2027, áp dụng cho các khóa tuyển sinh từ ngày này)
+
+[LƯU Ý QUAN TRỌNG CHO BOT KHI TRẢ LỜI SINH VIÊN]
+- Ngành thuộc "Phụ lục I (Nặng nhọc, độc hại, nguy hiểm)" -> Sinh viên trình độ Cao đẳng được giảm 70% học phí theo chính sách giáo dục nghề nghiệp.
+- Ngành thuộc "Phụ lục II (Khó tuyển sinh nhưng xã hội có nhu cầu)" -> Thuộc danh mục ưu tiên theo Thông tư 117/2026/TT-BGDĐT (trả lời sinh viên liên hệ Phòng Tuyển sinh để biết mức hỗ trợ/giảm học phí cụ thể của trường từng năm).
+- Nếu sinh viên hỏi các ngành ở mục III (tên gần giống), bot nhắc sinh viên xác nhận lại mã ngành chính xác với Phòng Đào tạo/Tuyển sinh của trường.
+
+[I. CÁC NGÀNH ĐƯỢC GIẢM 70% HỌC PHÍ (THUỘC PHỤ LỤC I - NẶNG NHỌC, ĐỘC HẠI, NGUY HIỂM)]
+1. Công nghệ Kỹ thuật Điện, Điện tử (Mã: 510301) | Ghi chú: Thuộc PL I - Giảm 70% học phí.
+2. Công nghệ Kỹ thuật Nhiệt (Điện lạnh) (Mã: 510206) | Ghi chú: Thuộc PL I - Giảm 70% học phí.
+3. Công nghệ Thực phẩm (Mã: 540101) | Ghi chú: Thuộc cả PL I và PL II - Giảm 70% học phí.
+4. Công nghệ May (Mã: 540204) | Ghi chú: Thuộc PL I - Giảm 70% học phí.
+5. Công nghệ Chế tạo máy (Mã: 510212) | Ghi chú: Thuộc PL I - Giảm 70% học phí.
+6. Công nghệ Kỹ thuật Cơ khí (Mã: 510201) | Ghi chú: Thuộc cả PL I và PL II - Giảm 70% học phí.
+7. Công nghệ Kỹ thuật Ô tô (Mã: 510205) | Ghi chú: Thuộc PL I - Giảm 70% học phí.
+8. Kỹ thuật Máy lạnh và Điều hòa không khí (Mã: 520205) | Ghi chú: Thuộc PL I - Giảm 70% học phí.
+9. Điện công nghiệp (Mã: 520227) | Ghi chú: Thuộc PL I - Giảm 70% học phí.
+10. Hướng dẫn du lịch (Mã: 810103) | Ghi chú: Thuộc PL I - Giảm 70% học phí.
+
+[II. CÁC NGÀNH THUỘC DANH MỤC KHÓ TUYỂN SINH NHƯNG XÃ HỘI CÓ NHU CẦU (PHỤ LỤC II)]
+1. Công nghệ Kỹ thuật Điện tử, Truyền thông (Mã: 510312) | Ghi chú: Thuộc PL II theo Thông tư 117/2026/TT-BGDĐT.
+2. Quản trị Nhà hàng và Dịch vụ ăn uống (Mã: 810202) | Ghi chú: Thuộc PL II theo Thông tư 117/2026/TT-BGDĐT.
+(Lưu ý: 2 ngành Công nghệ Thực phẩm và Công nghệ Kỹ thuật Cơ khí cũng thuộc PL II và đã được liệt kê ở Mục I vì được hưởng chế độ PL I).
+
+[III. CÁC NGÀNH TÊN GẦN GIỐNG - CẦN HỎI LẠI TRƯỜNG MÃ NGÀNH CHÍNH XÁC]
+1. Công nghệ Kỹ thuật Cơ điện tử | Trong TT 117 có ngành "Cơ điện tử" (Mã: 520263, PL I - Cao đẳng).
+2. Thiết kế đồ họa | Trong TT 117 có ngành "Đồ họa" (Mã: 210104, PL I - Cao đẳng) và "Thiết kế đồ họa" (Mã: 210403, PL II - chỉ áp dụng hệ Trung cấp).
+3. Công nghệ Kỹ thuật Hóa học (nếu trường còn tuyển sinh) | Trong TT 117 có mã 510401 (PL I - Cao đẳng).
+
+[IV. CÁC NGÀNH KHÔNG THUỘC DIỆN GIẢM HỌC PHÍ THEO THÔNG TƯ 117/2026/TT-BGDĐT]
+1. Truyền thông và Mạng máy tính
+2. Công nghệ thông tin
+3. Công nghệ Da giày
+4. Kế toán
+5. Quản trị kinh doanh
+6. Quản trị Khách sạn
+7. Tài chính - Ngân hàng
+8. Tiếng Trung Quốc
+9. Thiết kế thời trang
+10. Thương mại điện tử
+11. Tiếng Hàn Quốc
+12. Logistics
+13. Kinh doanh xuất nhập khẩu
+14. Tiếng Anh (Tiếng Anh thương mại)
+15. Công nghệ Kỹ thuật Điều khiển & Tự động hóa
+
+[THÔNG TIN LIÊN HỆ KHI SINH VIÊN CẦN XÁC NHẬN THÊM]
+- Website: https://hitu.edu.vn/
+- Địa chỉ: Số 20 Tăng Nhơn Phú, Phường Phước Long, TP. Hồ Chí Minh
