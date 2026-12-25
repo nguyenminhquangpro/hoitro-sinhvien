@@ -165,31 +165,57 @@ Hỏi: Hồ sơ, điều kiện và nơi nộp hồ sơ xét tốt nghiệp như
 
 ---
 ## KHỐI 9: NGÀNH ĐÀO TẠO & CHẾ ĐỘ GIẢM HỌC PHÍ (THÔNG TƯ 117/2026/TT-BGDĐT)
-Từ khóa: các ngành đào tạo nhà trường, cac nganh dao tao, trường có những ngành nào, ngành nào giảm học phí, giảm 70% học phí, giảm 100% học phí, phụ lục 1, phụ lục 2, thông tư 117.
-Hỏi: Trường HITU đào tạo những ngành nào? Ngành nào được giảm 70% hoặc 100% học phí?
-Đáp:
-* Lưu ý quan trọng: Thông tư 117/2026/TT-BGDĐT (hiệu lực từ 08/02/2027) chỉ ban hành danh mục ngành, KHÔNG trực tiếp quy định mức % miễn giảm học phí.
-- Không có ngành nào trong Thông tư 117 được tự động giảm 100% học phí chỉ theo tên ngành. (SV thuộc diện chính sách đặc biệt như con thương binh, hộ nghèo... vui lòng liên hệ Phòng CTSV).
-- Các ngành thuộc Phụ lục I (Nặng nhọc, độc hại, nguy hiểm) trình độ Cao đẳng được giảm 70% học phí theo chính sách giáo dục nghề nghiệp.
-- Các ngành thuộc Phụ lục II (Khó tuyển sinh nhưng xã hội có nhu cầu) là danh mục ưu tiên; mức hỗ trợ/giảm cụ thể SV cần liên hệ Phòng Tuyển sinh.
 
-### I. Nhóm ngành GIẢM 70% HỌC PHÍ (Phụ lục I - Nặng nhọc, độc hại, nguy hiểm):
-1. Công nghệ Kỹ thuật Điện, Điện tử (Mã: 510301)
-2. Công nghệ Kỹ thuật Nhiệt / Điện lạnh (Mã: 510206)
-3. Công nghệ Thực phẩm (Mã: 540101) — (Thuộc cả PL I và PL II)
-4. Công nghệ May (Mã: 540204)
-5. Công nghệ Chế tạo máy (Mã: 510212)
-6. Công nghệ Kỹ thuật Cơ khí (Mã: 510201) — (Thuộc cả PL I và PL II)
-7. Công nghệ Kỹ thuật Ô tô (Mã: 510205)
-8. Kỹ thuật Máy lạnh và Điều hòa không khí (Mã: 520205)
-9. Điện công nghiệp (Mã: 520227)
-10. Hướng dẫn du lịch (Mã: 810103)
-11. Cơ điện tử  (Mã: 520263)
-12. Đồ họa  (Mã: 210104)
-13. Công nghệ Kỹ thuật Hóa học (510401)
-### II. Nhóm ngành GIẢM 70% HỌC PHÍ KHÓ TUYỂN SINH NHƯNG XÃ HỘI CÓ NHU CẦU (Phụ lục II):
-1. Công nghệ Kỹ thuật Điện tử, Truyền thông (Mã: 510312)
-2. Quản trị Nhà hàng và Dịch vụ ăn uống (Mã: 810202)
-(Cùng với Công nghệ Thực phẩm và Công nghệ Kỹ thuật Cơ khí đã liệt kê ở Mục I).
-### III. Nhóm ngành KHÔNG thuộc diện giảm học phí theo TT 117/2026:
-Truyền thông và Mạng máy tính; Công nghệ thông tin; Công nghệ Da giày; Kế toán; Quản trị kinh doanh; Quản trị Khách sạn; Tài chính - Ngân hàng; Tiếng Trung Quốc; Thiết kế thời trang; Thương mại điện tử; Tiếng Hàn Quốc; Logistics; Kinh doanh xuất nhập khẩu; Tiếng Anh (Tiếng Anh thương mại); Công nghệ Kỹ thuật Điều khiển & Tự động hóa.
+[TỪ KHÓA TÌM KIẾM]
+các ngành đào tạo nhà trường, cac nganh dao tao, trường có những ngành nào, ngành nào giảm học phí, giảm 70% học phí, giảm 100% học phí, phụ lục 1, phụ lục 2, thông tư 117, cơ điện tử, thiết kế đồ họa.
+
+[NGUYÊN TẮC TRẢ LỜI BẮT BUỘC CHO AI]
+1. Thông tư 117/2026/TT-BGDĐT (hiệu lực từ 08/02/2027) chỉ ban hành danh mục ngành, KHÔNG trực tiếp quy định mức % miễn giảm học phí.
+2. KHÔNG có ngành nào trong Thông tư 117 được tự động giảm 100% học phí chỉ theo tên ngành. (Sinh viên thuộc diện chính sách đặc biệt như con thương binh, hộ nghèo... vui lòng liên hệ Phòng CTSV).
+3. Phụ lục I (Nặng nhọc, độc hại, nguy hiểm) trình độ Cao đẳng: GIẢM 70% HỌC PHÍ theo chính sách giáo dục nghề nghiệp.
+4. Phụ lục II (Khó tuyển sinh nhưng xã hội có nhu cầu): là danh mục ưu tiên; mức hỗ trợ/giảm cụ thể SV cần liên hệ Phòng Tuyển sinh.
+5. CẢNH BÁO NHẦM LẪN MÃ NGÀNH (AI PHẢI ĐỌC KỸ):
+   - Mã 510304 (Công nghệ kỹ thuật cơ điện tử) tại QĐ 1050/QĐ-CĐCT của HITC KHÁC với mã 520263 (Cơ điện tử) trong TT 117/2026. Do đó, sinh viên học mã 510304 KHÔNG được giảm học phí theo TT 117/2026.
+   - Mã 210403 (Thiết kế đồ họa - hệ CĐ) tại QĐ 1050/QĐ-CĐCT của HITC KHÁC với mã 210104 (Đồ họa) ở Phụ lục I; còn ở Phụ lục II mã 210403 chỉ áp dụng hệ Trung cấp (TC). Do đó, sinh viên hệ Cao đẳng học mã 210403 KHÔNG được giảm học phí theo TT 117/2026.
+
+---
+
+### I. DANH SÁCH NGÀNH GIẢM 70% HỌC PHÍ (Phụ lục I - Nặng nhọc, độc hại, nguy hiểm)
+- Công nghệ Kỹ thuật Điện, Điện tử | Mã: 510301 | Trạng thái: GIẢM 70% (PL I)
+- Công nghệ Kỹ thuật Nhiệt / Điện lạnh | Mã: 510206 | Trạng thái: GIẢM 70% (PL I)
+- Công nghệ Thực phẩm | Mã: 540101 | Trạng thái: GIẢM 70% (Thuộc cả PL I và PL II)
+- Công nghệ May | Mã: 540204 | Trạng thái: GIẢM 70% (PL I)
+- Công nghệ Chế tạo máy | Mã: 510212 | Trạng thái: GIẢM 70% (PL I)
+- Công nghệ Kỹ thuật Cơ khí | Mã: 510201 | Trạng thái: GIẢM 70% (Thuộc cả PL I và PL II)
+- Công nghệ Kỹ thuật Ô tô | Mã: 510205 | Trạng thái: GIẢM 70% (PL I)
+- Kỹ thuật Máy lạnh và Điều hòa không khí | Mã: 520205 | Trạng thái: GIẢM 70% (PL I)
+- Điện công nghiệp | Mã: 520227 | Trạng thái: GIẢM 70% (PL I)
+- Hướng dẫn du lịch | Mã: 810103 | Trạng thái: GIẢM 70% (PL I)
+- Cơ điện tử | Mã: 520263 | Trạng thái: GIẢM 70% (PL I - Lưu ý: khác mã 510304)
+- Đồ họa | Mã: 210104 | Trạng thái: GIẢM 70% (PL I - Lưu ý: khác mã 210403)
+- Công nghệ Kỹ thuật Hóa học | Mã: 510401 | Trạng thái: GIẢM 70% (PL I)
+
+### II. DANH SÁCH NGÀNH KHÓ TUYỂN SINH NHƯNG XÃ HỘI CÓ NHU CẦU (Phụ lục II)
+- Công nghệ Kỹ thuật Điện tử, Truyền thông | Mã: 510312 | Trạng thái: Thuộc PL II (Liên hệ Phòng Tuyển sinh)
+- Quản trị Nhà hàng và Dịch vụ ăn uống | Mã: 810202 | Trạng thái: Thuộc PL II (Liên hệ Phòng Tuyển sinh)
+- Công nghệ Thực phẩm | Mã: 540101 | Trạng thái: Thuộc cả PL I và PL II (GIẢM 70%)
+- Công nghệ Kỹ thuật Cơ khí | Mã: 510201 | Trạng thái: Thuộc cả PL I và PL II (GIẢM 70%)
+
+### III. DANH SÁCH NGÀNH KHÔNG THUỘC DIỆN GIẢM HỌC PHÍ THEO TT 117/2026 (Hệ Cao đẳng)
+- Truyền thông và Mạng máy tính | Trạng thái: KHÔNG GIẢM theo TT 117
+- Công nghệ thông tin | Trạng thái: KHÔNG GIẢM theo TT 117
+- Công nghệ Da giày | Trạng thái: KHÔNG GIẢM theo TT 117
+- Kế toán | Trạng thái: KHÔNG GIẢM theo TT 117
+- Quản trị kinh doanh | Trạng thái: KHÔNG GIẢM theo TT 117
+- Quản trị Khách sạn | Trạng thái: KHÔNG GIẢM theo TT 117
+- Tài chính - Ngân hàng | Trạng thái: KHÔNG GIẢM theo TT 117
+- Tiếng Trung Quốc | Trạng thái: KHÔNG GIẢM theo TT 117
+- Thiết kế thời trang | Trạng thái: KHÔNG GIẢM theo TT 117
+- Thương mại điện tử | Trạng thái: KHÔNG GIẢM theo TT 117
+- Tiếng Hàn Quốc | Trạng thái: KHÔNG GIẢM theo TT 117
+- Logistics | Trạng thái: KHÔNG GIẢM theo TT 117
+- Kinh doanh xuất nhập khẩu | Trạng thái: KHÔNG GIẢM theo TT 117
+- Tiếng Anh (Tiếng Anh thương mại) | Trạng thái: KHÔNG GIẢM theo TT 117
+- Công nghệ Kỹ thuật Điều khiển & Tự động hóa | Trạng thái: KHÔNG GIẢM theo TT 117
+- Công nghệ kỹ thuật cơ điện tử (Mã: 510304 - QĐ 1050) | Trạng thái: KHÔNG GIẢM theo TT 117 (vì TT 117 chỉ có mã 520263 - Cơ điện tử)
+- Thiết kế đồ họa (Mã: 210403 - Hệ CĐ - QĐ 1050) | Trạng thái: KHÔNG GIẢM theo TT 117 (vì PL I chỉ có mã 210104 - Đồ họa; PL II chỉ áp dụng hệ TC)
