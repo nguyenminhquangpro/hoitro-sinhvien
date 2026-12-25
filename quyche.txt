@@ -169,15 +169,6 @@ Hỏi: Hồ sơ, điều kiện và nơi nộp hồ sơ xét tốt nghiệp như
 [TỪ KHÓA TÌM KIẾM]
 các ngành đào tạo nhà trường, các ngành đào tạo, cac nganh dao tao, trường có những ngành nào, ngành nào giảm học phí, giảm 70% học phí, giảm 100% học phí, thông tư 117, cơ điện tử, thiết kế đồ họa.
 
-[NGUYÊN TẮC TRẢ LỜI BẮT BUỘC CHO AI]
-1. Thông tư 117/2026/TT-BGDĐT (hiệu lực từ 08/02/2027) chỉ ban hành danh mục ngành, KHÔNG trực tiếp quy định mức % miễn giảm học phí.
-2. KHÔNG có ngành nào trong Thông tư 117 được tự động giảm 100% học phí chỉ theo tên ngành. (Sinh viên thuộc diện chính sách đặc biệt như con thương binh, hộ nghèo... vui lòng liên hệ Phòng CTSV).
-3. Phụ lục I (Nặng nhọc, độc hại, nguy hiểm) trình độ Cao đẳng: GIẢM 70% HỌC PHÍ theo chính sách giáo dục nghề nghiệp.
-4. Phụ lục II (Khó tuyển sinh nhưng xã hội có nhu cầu): là danh mục ưu tiên; mức hỗ trợ/giảm cụ thể SV cần liên hệ Phòng Tuyển sinh.
-5. CẢNH BÁO NHẦM LẪN MÃ NGÀNH (AI PHẢI ĐỌC KỸ):
-   - Mã 510304 (Công nghệ kỹ thuật cơ điện tử) tại QĐ 1050/QĐ-CĐCT của HITC KHÁC với mã 520263 (Cơ điện tử) trong TT 117/2026. Do đó, sinh viên học mã 510304 KHÔNG được giảm học phí theo TT 117/2026.
-   - Mã 210403 (Thiết kế đồ họa - hệ CĐ) tại QĐ 1050/QĐ-CĐCT của HITC KHÁC với mã 210104 (Đồ họa) ở Phụ lục I; còn ở Phụ lục II mã 210403 chỉ áp dụng hệ Trung cấp (TC). Do đó, sinh viên hệ Cao đẳng học mã 210403 KHÔNG được giảm học phí theo TT 117/2026.
-
 ### I. DANH SÁCH NGÀNH GIẢM 70% HỌC PHÍ (Phụ lục I - Nặng nhọc, độc hại, nguy hiểm)
 - Công nghệ Kỹ thuật Điện, Điện tử | Mã: 510301 | Trạng thái: GIẢM 70% (PL I)
 - Công nghệ Kỹ thuật Nhiệt / Điện lạnh | Mã: 510206 | Trạng thái: GIẢM 70% (PL I)
