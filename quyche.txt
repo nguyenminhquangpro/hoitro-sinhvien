@@ -201,16 +201,15 @@ Trường Cao đẳng Công thương TP.HCM (HITC)
 - Giao duc the chat quoc phong |KTX| ?
 
 #PHONG_BAN_&_TRUNG_TAM (Ten | Lien he)
-- To chuc - Hanh chinh | ?
-- Quan ly Dao tao | 02837312370 | daotao@hitu.edu.vn
-- Tai chinh Ke toan | ?
-- Quan tri thiet bi | ?
-- Cong tac Sinh vien (CTSV) | 02862881352 | ctsv@hitu.edu.vn | qlsv.hitu.edu.vn
-- QLKH & HTDT | ?
-- TT Khao thi & DBCL | ?
-- TT Ngoai ngu & Tin hoc | ?
-- Ky tuc xa | ?
-- Thu vien | ?
+- To chuc - Hanh chinh | Tầng trệt khu A|
+- Quan ly Dao tao | Tầng trệt khu A| 02837312370 | daotao@hitu.edu.vn
+- Tai chinh Ke toan | Tầng trệt khu A|
+- Quan tri thiet bi |Tầng trệt khu A|
+- Cong tac Sinh vien (CTSV)| Bên cạnh sau thư viện| 02862881352 | ctsv@hitu.edu.vn | qlsv.hitu.edu.vn
+- QLKH & HTDT |Tầng trệt khu B|
+- TT Khao thi & DBCL | 
+- TT Ngoai ngu & Tin hoc |Bên cạnh cổng phụ trường|
+
 
 TIEU_DE: Nop ho so xet tot nghiep
 HAN_NOP: gio hanh chinh
