@@ -48,6 +48,8 @@ button:disabled{opacity:.55;cursor:not-allowed}
 .msg{max-width:90%;padding:12px 16px;border-radius:16px;white-space:pre-wrap;overflow-wrap:anywhere;background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:0 1px 3px #10283f12;font-size:16px;line-height:1.65}
 .msg.user{align-self:flex-end;background:var(--blue);color:#fff;border:0;border-bottom-right-radius:4px}
 .msg.bot{align-self:flex-start;border-bottom-left-radius:4px}
+.msg strong{font-weight:700;color:var(--navy)}
+.msg.user strong{color:#fff}
 .msg a{color:#004e80;text-decoration:underline;text-underline-offset:3px;font-weight:600}
 .msg.user a{color:#fff}
 
@@ -166,7 +168,13 @@ button:disabled{opacity:.55;cursor:not-allowed}
             <p>Đặt câu hỏi về quy chế, thủ tục và biểu mẫu nhập câu hỏi của bạn.</p>
           </div>
         </div>
-        <div class="quick" id="quick" style="display:none"></div>
+        <div class="quick" id="quick">
+          <button type="button" class="chip" data-q="Chuẩn đầu ra ngoại ngữ của HITC là bao nhiêu?">Chuẩn đầu ra ngoại ngữ</button>
+          <button type="button" class="chip" data-q="Thủ tục và điều kiện bảo lưu kết quả học tập như thế nào?">Thủ tục bảo lưu</button>
+          <button type="button" class="chip" data-q="Điều kiện xét và mức học bổng khuyến khích học tập (KKHT)?">Học bổng KKHT</button>
+          <button type="button" class="chip" data-q="Những ngành nào được giảm 70% học phí theo Thông tư 117?">Ngành giảm 70% học phí</button>
+          <button type="button" class="chip" data-q="Hồ sơ và nơi nộp xét tốt nghiệp ở đâu?">Hồ sơ xét tốt nghiệp</button>
+        </div>
         <footer class="compose">
           <div id="micStatus" class="micstatus" role="status"></div>
           <div class="bar">
@@ -233,18 +241,29 @@ function setBusy(state){
   document.querySelectorAll(".chip").forEach(b=>b.disabled=state);
 }
 
+// Parse Markdown cơ bản (**đậm**, *nghiêng*, [Tên](url) và URL thuần)
 function renderText(el,text){
   const s=String(text);
-  const re=/\[([^\]\n]+)\]\((https?:\/\/[^\s)]+)\)|https?:\/\/[^\s<>"']+/g;
+  const re=/\[([^\]\n]+)\]\((https?:\/\/[^\s)]+)\)|https?:\/\/[^\s<>"']+|\*\*([^*\n]+)\*\*|\*([^*\n]+)\*/g;
   let last=0;
   for(const m of s.matchAll(re)){
     el.append(document.createTextNode(s.slice(last,m.index)));
-    const a=document.createElement("a");
-    a.href=m[2]||m[0].replace(/[.,;]+$/,"");
-    a.textContent=m[1]||"Mở tài liệu ↗";
-    a.target="_blank";
-    a.rel="noopener noreferrer";
-    el.append(a);
+    if(m[1]||m[0].startsWith("http")){
+      const a=document.createElement("a");
+      a.href=m[2]||m[0].replace(/[.,;]+$/,"");
+      a.textContent=m[1]||"Mở tài liệu ↗";
+      a.target="_blank";
+      a.rel="noopener noreferrer";
+      el.append(a);
+    }else if(m[3]){
+      const b=document.createElement("strong");
+      b.textContent=m[3];
+      el.append(b);
+    }else if(m[4]){
+      const em=document.createElement("em");
+      em.textContent=m[4];
+      el.append(em);
+    }
     last=m.index+m[0].length;
   }
   el.append(document.createTextNode(s.slice(last)));
@@ -254,6 +273,7 @@ function speakableText(s){
   return String(s)
     .replace(/\[([^\]\n]+)\]\(https?:\/\/[^\s)]+\)/g,"$1")
     .replace(/https?:\/\/[^\s<>"']+/g,"đường dẫn đính kèm")
+    .replace(/\*\*|\*/g,"")
     .replace(/\s+/g," ")
     .trim();
 }
