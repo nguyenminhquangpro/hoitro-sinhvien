@@ -167,7 +167,7 @@ Hỏi: Hồ sơ, điều kiện và nơi nộp hồ sơ xét tốt nghiệp như
 ## KHỐI 9: NGÀNH ĐÀO TẠO & CHẾ ĐỘ GIẢM HỌC PHÍ (THÔNG TƯ 117/2026/TT-BGDĐT)
 
 [TỪ KHÓA TÌM KIẾM]
-các ngành đào tạo nhà trường, cac nganh dao tao, trường có những ngành nào, ngành nào giảm học phí, giảm 70% học phí, giảm 100% học phí, phụ lục 1, phụ lục 2, thông tư 117, cơ điện tử, thiết kế đồ họa.
+các ngành đào tạo nhà trường, cac nganh dao tao, trường có những ngành nào, ngành nào giảm học phí, giảm 70% học phí, giảm 100% học phí, thông tư 117, cơ điện tử, thiết kế đồ họa.
 
 [NGUYÊN TẮC TRẢ LỜI BẮT BUỘC CHO AI]
 1. Thông tư 117/2026/TT-BGDĐT (hiệu lực từ 08/02/2027) chỉ ban hành danh mục ngành, KHÔNG trực tiếp quy định mức % miễn giảm học phí.
@@ -217,5 +217,5 @@ các ngành đào tạo nhà trường, cac nganh dao tao, trường có những
 - Kinh doanh xuất nhập khẩu | Trạng thái: KHÔNG GIẢM theo TT 117
 - Tiếng Anh (Tiếng Anh thương mại) | Trạng thái: KHÔNG GIẢM theo TT 117
 - Công nghệ Kỹ thuật Điều khiển & Tự động hóa | Trạng thái: KHÔNG GIẢM theo TT 117
-- Công nghệ kỹ thuật cơ điện tử (Mã: 510304 - QĐ 1050) | Trạng thái: KHÔNG GIẢM theo TT 117 (vì TT 117 chỉ có mã 520263 - Cơ điện tử)
-- Thiết kế đồ họa (Mã: 210403 - Hệ CĐ - QĐ 1050) | Trạng thái: KHÔNG GIẢM theo TT 117 (vì PL I chỉ có mã 210104 - Đồ họa; PL II chỉ áp dụng hệ TC)
+- Công nghệ kỹ thuật cơ điện tử | Trạng thái: KHÔNG GIẢM theo TT 117 
+- Thiết kế đồ họa  | Trạng thái: KHÔNG GIẢM theo TT 117 
