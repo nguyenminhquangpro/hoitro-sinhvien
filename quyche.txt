@@ -167,42 +167,43 @@ Hỏi: Hồ sơ, điều kiện và nơi nộp hồ sơ xét tốt nghiệp như
 ## KHỐI 9: NGÀNH ĐÀO TẠO & CHẾ ĐỘ GIẢM HỌC PHÍ (THÔNG TƯ 117/2026/TT-BGDĐT)
 # HITC - 29 CHUYÊN NGÀNH CAO ĐẲNG CHÍNH QUY 2026
 Căn cứ: QĐ 1050/QĐ-CĐCT (17/12/2026) & Thông tư 117/2026/TT-BGDĐT.
-Quy tắc: Chỉ dùng dữ liệu này để trả lời. Tổng: 29 ngành (14 giảm 70%, 15 không giảm).
+Trang chủ tuyển sinh: https://tuyensinh.hitc.edu.vn/ | Trang tổng hợp các khối ngành: https://tuyensinh.hitc.edu.vn/khoi-nganh
+Quy tắc: Chỉ dùng dữ liệu này để trả lời. Tổng: 29 ngành (14 giảm 70%, 15 không giảm). Khi sinh viên hỏi về ngành, hãy cung cấp kèm link giới thiệu tương ứng.
 
 ## GIẢM 70% HỌC PHÍ (14 ngành - Phụ lục I & II)
-Định dạng: Mã | Tên ngành | Lưu ý
-510201 | Công nghệ kỹ thuật cơ khí
-510212 | Công nghệ chế tạo máy
-510205 | Công nghệ kỹ thuật ô tô
-510206 | Công nghệ kỹ thuật nhiệt
-510301 | Công nghệ kỹ thuật điện, điện tử
-510304 | Công nghệ kỹ thuật cơ điện tử
-510303 | Công nghệ kỹ thuật điều khiển và tự động hóa
-510312 | Công nghệ kỹ thuật điện tử, truyền thông | Phụ lục II, liên hệ Phòng Tuyển sinh
-520227 | Điện công nghiệp
-520205 | Kỹ thuật máy lạnh và điều hòa không khí
-540101 | Công nghệ thực phẩm | Phụ lục I & II
-540204 | Công nghệ may
-540206 | Công nghệ da giày
-810103 | Hướng dẫn du lịch
+Định dạng: Mã | Tên ngành | Link giới thiệu | Lưu ý
+510201 | Công nghệ kỹ thuật cơ khí | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-co-khi.html
+510212 | Công nghệ chế tạo máy | https://tuyensinh.hitc.edu.vn/cong-nghe-che-tao-may.html
+510205 | Công nghệ kỹ thuật ô tô | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-o-to.html
+510206 | Công nghệ kỹ thuật nhiệt | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-nhiet.html
+510301 | Công nghệ kỹ thuật điện, điện tử | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-dien-dien-tu.html
+510304 | Công nghệ kỹ thuật cơ điện tử | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-co-dien-tu.html
+510303 | Công nghệ kỹ thuật điều khiển và tự động hóa | https://tuyensinh.hitc.edu.vn/cnkt-dieu-khien-va-tu-dong-hoa.html
+510312 | Công nghệ kỹ thuật điện tử, truyền thông | https://tuyensinh.hitc.edu.vn/cnkt-dien-tu-truyen-thong.html | Phụ lục II, liên hệ Phòng Tuyển sinh
+520227 | Điện công nghiệp | https://tuyensinh.hitc.edu.vn/dien-cong-nghiep.html
+520205 | Kỹ thuật máy lạnh và điều hòa không khí | https://tuyensinh.hitc.edu.vn/ky-thuat-may-lanh-va-dieu-hoa-khong-khi.html
+540101 | Công nghệ thực phẩm | https://tuyensinh.hitc.edu.vn/cong-nghe-thuc-pham.html | Phụ lục I & II
+540204 | Công nghệ may | https://tuyensinh.hitc.edu.vn/cong-nghe-may.html
+540206 | Công nghệ da giày | https://tuyensinh.hitc.edu.vn/cong-nghe-da-giay.html
+810103 | Hướng dẫn du lịch | https://tuyensinh.hitc.edu.vn/huong-dan-du-lich.html
 
 ## KHÔNG GIẢM HỌC PHÍ (15 ngành)
-Định dạng: Mã | Tên ngành | Lưu ý
-210403 | Thiết kế đồ họa
-210404 | Thiết kế thời trang
-220201 | Ngôn ngữ Anh
-220210 | Ngôn ngữ Hàn Quốc
-220204 | Ngôn ngữ Trung Quốc
-340123 | Logistics và quản lý chuỗi cung ứng
-340122 | Thương mại điện tử
-340102 | Kinh doanh xuất nhập khẩu
-340201 | Tài chính - Ngân hàng
-340301 | Kế toán
-340445 | Quản trị kinh doanh
-480102 | Mạng máy tính và truyền thông dữ liệu
-480201 | Công nghệ thông tin
-810201 | Quản trị khách sạn
-810202 | Quản trị nhà hàng và dịch vụ ăn uống | Phụ lục II, liên hệ Phòng Tuyển sinh
+Định dạng: Mã | Tên ngành | Link giới thiệu | Lưu ý
+210403 | Thiết kế đồ họa | https://tuyensinh.hitc.edu.vn/thiet-ke-do-hoa.html
+210404 | Thiết kế thời trang | https://tuyensinh.hitc.edu.vn/thiet-ke-thoi-trang.html
+220201 | Ngôn ngữ Anh | https://tuyensinh.hitc.edu.vn/tieng-anh.html
+220210 | Ngôn ngữ Hàn Quốc | https://tuyensinh.hitc.edu.vn/khoi-nganh-ngoai-ngu.html (trang danh mục Khối Ngoại ngữ)
+220204 | Ngôn ngữ Trung Quốc | https://tuyensinh.hitc.edu.vn/tieng-trung-quoc.html
+340123 | Logistics và quản lý chuỗi cung ứng | https://tuyensinh.hitc.edu.vn/logistics.html
+340122 | Thương mại điện tử | https://tuyensinh.hitc.edu.vn/thuong-mai-dien-tu.html
+340102 | Kinh doanh xuất nhập khẩu | https://tuyensinh.hitc.edu.vn/kinh-doanh-xuat-nhap-khau.html
+340201 | Tài chính - Ngân hàng | https://tuyensinh.hitc.edu.vn/tai-chinh-ngan-hang.html
+340301 | Kế toán | https://tuyensinh.hitc.edu.vn/ke-toan.html
+340445 | Quản trị kinh doanh | https://qtkd.hitu.edu.vn (Website Khoa QTKD) hoặc https://tuyensinh.hitc.edu.vn/khoi-nganh
+480102 | Mạng máy tính và truyền thông dữ liệu | https://tuyensinh.hitc.edu.vn/truyen-thong-va-mang-may-tinh.html
+480201 | Công nghệ thông tin | https://tuyensinh.hitc.edu.vn/cong-nghe-thong-tin.html
+810201 | Quản trị khách sạn | https://tuyensinh.hitc.edu.vn/quan-tri-khach-san.html
+810202 | Quản trị nhà hàng và dịch vụ ăn uống | https://tuyensinh.hitc.edu.vn/quan-tri-nha-hang-va-dich-vu-an-uong.html | Phụ lục II, liên hệ Phòng Tuyển sinh
 
 
 === THÔNG TIN CHUNG VỀ TRƯỜNG CAO ĐẲNG CÔNG THƯƠNG TP.HCM (HITC) ===
