@@ -208,7 +208,7 @@ Quy tắc: Chỉ dùng dữ liệu này để trả lời. Tổng: 29 ngành (14
 ---
 ## KHỐI 10: CHƯƠNG TRÌNH ĐÀO TẠO (CTĐT) KHOA ĐIỆN - ĐIỆN TỬ (K47-K50)
 Từ khóa: chương trình đào tạo, chuong trinh dao tao, ctdt, k47, k48, k49, k50, khóa 47, khóa 48, khóa 49, khóa 50, điện điện tử, tự động hóa, đk&tđh, máy lạnh, nhiệt lạnh, điều hòa không khí, điện công nghiệp, đcn, cnkt nhiệt, điện tử truyền thông, đtvt, đttt.
-Quy tắc: Khớp chính xác NGÀNH và KHÓA rồi trả nguyên văn link Drive. Tuyệt đối không dùng link khóa khác thay thế. Ngành Kỹ thuật máy lạnh & ĐHKK K47 chưa có dữ liệu (thiếu STT 15).
+Quy tắc: Khớp đúng NGÀNH & KHÓA, trả nguyên văn link Drive. Không tự thay bằng khóa khác. Nếu không tìm thấy (gồm KTML&ĐHKK K47 bị thiếu STT 15 hoặc ngành/khóa khác chưa có trong danh sách), báo rõ chưa có link trực tiếp và hướng dẫn sinh viên tự tra cứu tại thư mục chung: https://drive.google.com/drive/folders/1fnB0m8X3ZKDoEsB_K3hBhqIiOaqw083H.
 Viết tắt ngành: CNKT = Công nghệ kỹ thuật | Điện - Điện tử = CNKT Kỹ Thuật Điện Điện Tử | Tự động hóa = CNKT Điều khiển và Tự động hóa | Nhiệt lạnh = Kỹ thuật máy lạnh & Điều hòa không khí | ĐCN = Điện Công Nghiệp | Nhiệt = CNKT Nhiệt | ĐTTT = CNKT Điện Tử - Truyền thông.
 
 Định dạng: Khóa | Ngành | Link CTĐT
