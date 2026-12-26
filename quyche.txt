@@ -205,13 +205,13 @@ Từ khóa: ngành đào tạo, mã ngành, đổi mã ngành, đổi tên ngàn
 - 510205 | Công nghệ kỹ thuật ô tô | GIẢM 70% | Cũ: 510202 (CNKT ô tô) & 510216 (Công nghệ ô tô) | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-o-to.html | Phụ lục I
 - 510206 | Công nghệ kỹ thuật nhiệt | GIẢM 70% | Cũ: 510211 - Công nghệ kỹ thuật nhiệt | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-nhiet.html | Phụ lục I
 - 510301 | Công nghệ kỹ thuật điện, điện tử | GIẢM 70% | Cũ: 510303 - Công nghệ kỹ thuật điện, điện tử | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-dien-dien-tu.html | Phụ lục I
-- 510312 | Công nghệ kỹ thuật điện tử, truyền thông | GIẢM 70% | Cũ: 510312 (CNKT điện tử, truyền thông & CNKT điện tử - viễn thông) | https://tuyensinh.hitc.edu.vn/cnkt-dien-tu-truyen-thong.html | Phụ lục II (khó tuyển sinh)
+- 510312 | Công nghệ kỹ thuật điện tử, truyền thông | GIẢM 70% | Cũ: 510312 (CNKT điện tử, truyền thông & CNKT điện tử - viễn thông) | https://tuyensinh.hitc.edu.vn/cnkt-dien-tu-truyen-thong.html | Phụ lục II 
 - 520227 | Điện công nghiệp | GIẢM 70% | Giữ nguyên | https://tuyensinh.hitc.edu.vn/dien-cong-nghiep.html | Phụ lục I
 - 520205 | Kỹ thuật máy lạnh và điều hòa không khí | GIẢM 70% | Giữ nguyên | https://tuyensinh.hitc.edu.vn/ky-thuat-may-lanh-va-dieu-hoa-khong-khi.html | Phụ lục I
 - 540101 | Công nghệ thực phẩm | GIẢM 70% | Cũ: 540103 - Công nghệ thực phẩm | https://tuyensinh.hitc.edu.vn/cong-nghe-thuc-pham.html | Phụ lục I & II
 - 540204 | Công nghệ may | GIẢM 70% | Giữ nguyên | https://tuyensinh.hitc.edu.vn/cong-nghe-may.html | Phụ lục I
 - 810103 | Hướng dẫn du lịch | GIẢM 70% | Giữ nguyên | https://tuyensinh.hitc.edu.vn/huong-dan-du-lich.html | Phụ lục I
-- 810202 | Quản trị nhà hàng và dịch vụ ăn uống | GIẢM 70% | Cũ: 810205 (QT nhà hàng & DV ăn uống / Nghiệp vụ nhà hàng, khách sạn) | https://tuyensinh.hitc.edu.vn/quan-tri-nha-hang-va-dich-vu-an-uong.html | Phụ lục II (khó tuyển sinh)
+- 810202 | Quản trị nhà hàng và dịch vụ ăn uống | GIẢM 70% | Cũ: 810205 (QT nhà hàng & DV ăn uống / Nghiệp vụ nhà hàng, khách sạn) | https://tuyensinh.hitc.edu.vn/quan-tri-nha-hang-va-dich-vu-an-uong.html | Phụ lục II 
 
 ### B. NHÓM 17 NGÀNH CAO ĐẲNG KHÔNG GIẢM HỌC PHÍ (Theo Thông tư 117/2026/TT-BGDĐT)
 Định dạng: Mã mới | Tên ngành mới | Ưu đãi | Mã/Tên cũ (trước 01/12/2026) | Link giới thiệu | Ghi chú
