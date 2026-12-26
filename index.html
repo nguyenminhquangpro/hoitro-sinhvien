@@ -201,50 +201,56 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
 .lbl-sm{display:none}
 
 /* Layout */
-.layout{flex:1;min-height:0;display:grid;grid-template-columns:232px minmax(0,1fr);overflow:hidden}
-.sidebar{
-  align-self:stretch;
-  background:var(--sidebar-bg);
-  border-right:1px solid var(--line);
-  padding:20px 14px;
-  overflow:auto;
-  display:flex;
-  flex-direction:column;
-}
-.eyebrow{
-  font-size:11px;
-  letter-spacing:.08em;
-  text-transform:uppercase;
-  font-weight:700;
-  color:var(--muted);
-  margin:0 0 10px;
-  padding:0 6px;
-}
-.nav{display:flex;flex-direction:column;gap:6px}
-.nav button{
-  font-size:14.5px;
-  font-weight:500;
+.layout{flex:1;min-height:0;display:flex;flex-direction:column;overflow:hidden}
+
+/* Header dropdown menu (3 dots) */
+.menu-wrap{position:relative;flex:none}
+.more-menu{
+  position:absolute;
+  top:calc(100% + 8px);
+  right:0;
+  min-width:236px;
+  background:var(--surface);
   color:var(--ink);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:6px;
+  box-shadow:var(--shadow-lg);
+  z-index:40;
+  display:none;
+  flex-direction:column;
+  gap:2px;
+  animation:menu-in .14s ease-out;
+}
+.more-menu.show{display:flex}
+@keyframes menu-in{from{opacity:0;transform:translateY(-4px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+.menu-item{
+  width:100%;
+  border:0;
   background:transparent;
-  border:1px solid transparent;
-  border-radius:11px;
-  padding:11px 13px;
-  min-height:44px;
+  color:var(--ink);
+  border-radius:9px;
+  padding:10px 12px;
+  font-size:14px;
+  font-weight:500;
   text-align:left;
   display:flex;
   align-items:center;
   gap:10px;
+  min-height:40px;
+  white-space:nowrap;
 }
-.nav button svg{width:18px;height:18px;flex:none;opacity:.78}
-.nav button:hover{background:var(--blue-soft);color:var(--ink)}
-.nav button[aria-selected=true]{
-  background:var(--blue);
-  color:#fff;
-  font-weight:600;
-  box-shadow:0 3px 10px rgba(10,93,168,.24);
-}
-.nav button[aria-selected=true] svg{opacity:1}
-.mobile-nav{display:none}
+.menu-item svg{width:17px;height:17px;flex:none;opacity:.82}
+.menu-item:hover{background:var(--blue-soft);color:var(--blue)}
+[data-theme="dark"] .menu-item:hover{color:var(--link)}
+.menu-item.primary-item{color:var(--blue);font-weight:600}
+[data-theme="dark"] .menu-item.primary-item{color:var(--link)}
+.menu-item.danger{color:var(--danger)}
+.menu-item.danger:hover{background:var(--danger-bg);color:var(--danger)}
+.menu-sep{height:1px;background:var(--line-soft);margin:4px 6px}
+.help-list{margin:0 0 18px;padding-left:18px;font-size:14.2px;color:var(--muted);line-height:1.65}
+.help-list li{margin:4px 0}
+.help-list strong{color:var(--ink)}
 
 /* Main */
 .main{flex:1;min-width:0;min-height:0;background:var(--chat-bg);display:flex;flex-direction:column;overflow:hidden;position:relative}
@@ -845,40 +851,7 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   .lbl-lg{display:none}
   .lbl-sm{display:inline}
 
-  .layout{display:flex;flex-direction:column}
-  .sidebar{display:none}
-
-  .mobile-nav{
-    display:flex;
-    flex:none;
-    flex-direction:row;
-    padding:4px 12px;
-    gap:4px;
-    background:var(--sidebar-bg);
-    border-bottom:1px solid var(--line);
-  }
-  .mobile-nav button{
-    flex:1;
-    justify-content:center;
-    min-height:33px;
-    padding:4px 10px;
-    font-size:13.5px;
-    font-weight:500;
-    border-radius:8px;
-    border-color:transparent;
-    background:transparent;
-    color:var(--muted);
-  }
-  .mobile-nav button[aria-selected=true]{
-    background:var(--blue-soft);
-    color:var(--blue);
-    border-color:var(--chip-border);
-    box-shadow:none;
-    font-weight:600;
-  }
-  [data-theme="dark"] .mobile-nav button[aria-selected=true]{
-    color:var(--link);
-  }
+  .more-menu{min-width:220px}
 
   .chat{padding:14px 12px;gap:12px}
   .welcome{
@@ -932,7 +905,6 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
 @media(max-height:520px){
   .top{padding:5px 12px}
   .logo{width:32px;height:32px}
-  .mobile-nav{padding:4px 10px}
   .compose-foot{display:none}
 }
 </style>
@@ -952,28 +924,42 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
       <button class="top-btn" id="newChat" type="button" title="Bắt đầu cuộc trò chuyện mới" aria-label="Cuộc trò chuyện mới">
         <span class="lbl-lg">+ Cuộc trò chuyện mới</span><span class="lbl-sm">+ Mới</span>
       </button>
+      <div class="menu-wrap">
+        <button class="top-btn top-icon" id="moreBtn" type="button" title="Menu tùy chọn" aria-label="Menu tùy chọn" aria-haspopup="menu" aria-expanded="false" aria-controls="moreMenu">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <circle cx="12" cy="5" r="2"/>
+            <circle cx="12" cy="12" r="2"/>
+            <circle cx="12" cy="19" r="2"/>
+          </svg>
+        </button>
+        <div class="more-menu" id="moreMenu" role="menu">
+          <button class="menu-item primary-item" id="menuToggleTab" type="button" role="menuitem">
+            <svg id="menuToggleIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span id="menuToggleLabel">Hộp thư góp ý</span>
+          </button>
+          <button class="menu-item" id="menuExport" type="button" role="menuitem">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Xuất cuộc trò chuyện (.txt)</span>
+          </button>
+          <button class="menu-item" id="menuTheme" type="button" role="menuitem">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <span id="menuThemeLabel">Chế độ tối</span>
+          </button>
+          <button class="menu-item" id="menuHelp" type="button" role="menuitem">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            <span>Hướng dẫn &amp; lưu ý</span>
+          </button>
+          <div class="menu-sep" role="separator"></div>
+          <button class="menu-item danger" id="menuClear" type="button" role="menuitem">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/></svg>
+            <span>Xóa lịch sử trò chuyện</span>
+          </button>
+        </div>
+      </div>
     </div>
   </header>
 
   <div class="layout">
-    <aside class="sidebar">
-      <p class="eyebrow">Chức năng</p>
-      <nav class="nav" aria-label="Chức năng">
-        <button type="button" data-tab="chat" aria-selected="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-          Hỏi đáp thông minh
-        </button>
-        <button type="button" data-tab="feedback" aria-selected="false">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-          Hộp thư góp ý
-        </button>
-      </nav>
-    </aside>
-
-    <nav class="nav mobile-nav" aria-label="Chức năng di động">
-      <button type="button" data-tab="chat" aria-selected="true">Hỏi đáp</button>
-      <button type="button" data-tab="feedback" aria-selected="false">Góp ý</button>
-    </nav>
 
     <main class="main">
       <section class="panel" id="chatPanel">
@@ -1118,6 +1104,22 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   </div>
 </div>
 
+
+<div class="modal-backdrop" id="helpModal" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
+  <div class="modal" style="max-width:460px">
+    <h3 id="helpTitle">Hướng dẫn &amp; lưu ý</h3>
+    <ul class="help-list">
+      <li><strong>Chuyển nhanh Hỏi đáp / Góp ý:</strong> nhấn nút <strong>⋮</strong> ở góc trên bên phải.</li>
+      <li><strong>Đính kèm tài liệu:</strong> hỗ trợ ảnh, PDF, TXT, MD, CSV, JSON (tối đa 3 MB, 3 tệp mỗi phiên). Có thể kéo thả hoặc dán ảnh trực tiếp vào ô nhập.</li>
+      <li><strong>Giọng nói &amp; đọc to:</strong> bấm micro để nói tiếng Việt, hoặc bấm <em>Đọc to</em> dưới mỗi câu trả lời.</li>
+      <li><strong>Lưu ý bảo mật:</strong> không gửi mật khẩu hay thông tin nhạy cảm; có thể ẩn danh khi gửi góp ý.</li>
+    </ul>
+    <div class="modal-actions">
+      <button type="button" class="primary" id="helpClose" style="min-height:38px;padding:8px 18px">Đã hiểu</button>
+    </div>
+  </div>
+</div>
+
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
@@ -1184,6 +1186,8 @@ function showToast(msg){
 
 function renderThemeIcon(){
   const dark=document.documentElement.getAttribute("data-theme")==="dark";
+  const mtl=$("menuThemeLabel");
+  if(mtl)mtl.textContent=dark?"Chế độ sáng":"Chế độ tối";
   $("themeIcon").innerHTML=dark
     ? '<circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>'
     : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
@@ -1805,16 +1809,83 @@ function addTyping(){
   return row;
 }
 
+let currentTabFeedback=false;
+const ICON_MENU_CHAT='<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>';
+const ICON_MENU_MAIL='<path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>';
+
+function closeMoreMenu(){
+  $("moreMenu").classList.remove("show");
+  $("moreBtn").setAttribute("aria-expanded","false");
+}
+function toggleMoreMenu(){
+  const open=$("moreMenu").classList.toggle("show");
+  $("moreBtn").setAttribute("aria-expanded",String(open));
+}
+$("moreBtn").onclick=e=>{e.stopPropagation();toggleMoreMenu();};
+document.addEventListener("click",e=>{
+  if(!e.target.closest(".menu-wrap"))closeMoreMenu();
+});
+
 function tab(feedback){
-  $("chatPanel").hidden=feedback;
-  $("feedbackPanel").hidden=!feedback;
-  document.querySelectorAll("[data-tab]").forEach(b=>b.setAttribute("aria-selected",String((b.dataset.tab==="feedback")===feedback)));
-  if(feedback){
+  currentTabFeedback=Boolean(feedback);
+  $("chatPanel").hidden=currentTabFeedback;
+  $("feedbackPanel").hidden=!currentTabFeedback;
+  $("menuToggleLabel").textContent=currentTabFeedback?"Hỏi đáp thông minh":"Hộp thư góp ý";
+  $("menuToggleIcon").innerHTML=currentTabFeedback?ICON_MENU_CHAT:ICON_MENU_MAIL;
+  if(currentTabFeedback){
     stopSpeech();
     if(recognition&&listening)recognition.abort();
   }
 }
-document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>tab(b.dataset.tab==="feedback"));
+$("menuToggleTab").onclick=()=>{
+  closeMoreMenu();
+  tab(!currentTabFeedback);
+};
+$("menuTheme").onclick=()=>{
+  closeMoreMenu();
+  $("themeToggle").click();
+};
+$("menuHelp").onclick=()=>{
+  closeMoreMenu();
+  $("helpModal").classList.add("show");
+  $("helpClose").focus();
+};
+$("helpClose").onclick=()=>$("helpModal").classList.remove("show");
+$("helpModal").onclick=e=>{if(e.target===$("helpModal"))$("helpModal").classList.remove("show");};
+$("menuClear").onclick=()=>{
+  closeMoreMenu();
+  openConfirm();
+};
+$("menuExport").onclick=()=>{
+  closeMoreMenu();
+  if(!history.length){
+    showToast("Chưa có nội dung trò chuyện để xuất.");
+    return;
+  }
+  const lines=["LỊCH SỬ HỎI ĐÁP - CỔNG HỖ TRỢ SINH VIÊN HITC",""];
+  history.forEach(item=>{
+    const who=item.role==="user"?"Sinh viên":"Trợ lý HITC";
+    const time=item.ts?(" ("+item.ts+")"):"";
+    lines.push(who+time+":");
+    lines.push(item.text);
+    if(item.fileNames&&item.fileNames.length){
+      lines.push("[Tệp đính kèm: "+item.fileNames.join(", ")+"]");
+    }
+    lines.push("");
+  });
+  const blob=new Blob([lines.join("\n")],{type:"text/plain;charset=utf-8"});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement("a");
+  const d=new Date();
+  const stamp=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+  a.href=url;
+  a.download="lich-su-hitc-"+stamp+".txt";
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+  showToast("Đã xuất lịch sử trò chuyện (.txt)");
+};
 
 function openConfirm(){
   if(history.length===0&&sessionFiles.length===0&&!busy){
@@ -1830,7 +1901,7 @@ function closeConfirm(){
 $("newChat").onclick=openConfirm;
 $("confirmCancel").onclick=closeConfirm;
 $("confirmModal").onclick=e=>{if(e.target===$("confirmModal"))closeConfirm();};
-document.addEventListener("keydown",e=>{if(e.key==="Escape")closeConfirm();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeConfirm();closeMoreMenu();$("helpModal").classList.remove("show");}});
 
 function doNewChat(){
   closeConfirm();
