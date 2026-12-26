@@ -465,6 +465,7 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
 .md h3{font-size:15.5px}
 .md ul,.md ol{margin:6px 0 12px;padding-left:22px}
 .md li{margin:5px 0;padding-left:2px}
+.md li > ul,.md li > ol{margin:5px 0 6px;padding-left:18px}
 .md strong{font-weight:700;color:var(--ink)}
 .md a{color:var(--link);text-decoration:underline;text-underline-offset:3px;font-weight:600}
 .md code{
@@ -1388,9 +1389,47 @@ chatPanel.addEventListener("drop",e=>{
   dropOverlay.classList.remove("show");
   if(e.dataTransfer?.files?.length)addFilesToRam(e.dataTransfer.files);
 });
+function normalizeLatex(text){
+  const map=Object.assign(Object.create(null),{
+    rightarrow:"→",to:"→",longrightarrow:"→",
+    leftarrow:"←",gets:"←",longleftarrow:"←",
+    leftrightarrow:"↔",longleftrightarrow:"↔",
+    Rightarrow:"⇒",implies:"⇒",Longrightarrow:"⇒",
+    Leftarrow:"⇐",Longleftarrow:"⇐",
+    Leftrightarrow:"⇔",iff:"⇔",Longleftrightarrow:"⇔",
+    uparrow:"↑",downarrow:"↓",
+    ge:"≥",geq:"≥",le:"≤",leq:"≤",
+    ne:"≠",neq:"≠",approx:"≈",equiv:"≡",
+    times:"×",cdot:"·",div:"÷",pm:"±",mp:"∓",
+    infty:"∞",dots:"…",ldots:"…",cdots:"⋯",
+    degree:"°"
+  });
+  const replaceCmds=str=>str
+    .replace(/\\{1,2}(?:text|mathrm|textbf|textit|mathbf)\{([^{}]*)\}/g,"$1")
+    .replace(/\\{1,2}%/g,"%")
+    .replace(/\\[,;!]/g," ")
+    .replace(/\\{1,2}([a-zA-Z]+)(?![a-zA-Z])/g,(m,cmd)=>map[cmd]||m);
+
+  // Bỏ qua mã nội dòng `...` và đường dẫn URL
+  return String(text).replace(
+    /`[^`\n]+`|https?:\/\/[^\s<>"')]+|\$([^$\n]+)\$|(\\{1,2}[a-zA-Z]+(?![a-zA-Z]))/g,
+    (m,mathInner,bareCmd)=>{
+      if(m.startsWith("`")||m.startsWith("http"))return m;
+      if(mathInner!==undefined){
+        const conv=replaceCmds(mathInner).trim();
+        return conv!==mathInner.trim()?conv:m; // Giữ nguyên nếu chỉ là tiền tệ như $100
+      }
+      if(bareCmd!==undefined){
+        const cmd=bareCmd.replace(/^\\+/,"");
+        return cmd!=="to"&&map[cmd]?map[cmd]:m;
+      }
+      return m;
+    }
+  );
+}
 
 function renderInline(el,text){
-  const s=String(text);
+  const s=normalizeLatex(text);
   const re=/`([^`\n]+)`|\[([^\]\n]+)\]\((https?:\/\/[^\s)]+)\)|https?:\/\/[^\s<>"'][^\s<>"')]*|\*\*([^*\n]+)\*\*|\*([^*\n]+)\*/g;
   let last=0;
   for(const m of s.matchAll(re)){
@@ -1545,10 +1584,16 @@ function renderMarkdown(container,raw){
 }
 
 function speakableText(s){
-  return String(s)
+  const stripped=String(s)
     .replace(/```[\s\S]*?```/g," đoạn mã ")
     .replace(/\[([^\]\n]+)\]\(https?:\/\/[^\s)]+\)/g,"$1")
-    .replace(/https?:\/\/[^\s<>"']+/g,"đường dẫn đính kèm")
+    .replace(/https?:\/\/[^\s<>"']+/g,"đường dẫn đính kèm");
+  return normalizeLatex(stripped)
+    .replace(/[→⇒]/g,", sau đó ")
+    .replace(/≥/g," lớn hơn hoặc bằng ")
+    .replace(/≤/g," nhỏ hơn hoặc bằng ")
+    .replace(/≠/g," khác ")
+    .replace(/×/g," nhân ")
     .replace(/[#*_`|]/g," ")
     .replace(/\s+/g," ")
     .trim();
