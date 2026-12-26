@@ -206,7 +206,7 @@ Quy tắc: Chỉ dùng dữ liệu này để trả lời. Tổng: 29 ngành (14
 810202 | Quản trị nhà hàng và dịch vụ ăn uống | https://tuyensinh.hitc.edu.vn/quan-tri-nha-hang-va-dich-vu-an-uong.html | Phụ lục II, liên hệ Phòng Tuyển sinh
 
 ---
-## KHỐI 10: CHƯƠNG TRÌNH ĐÀO TẠO (CTĐT) KHOA ĐIỆN - ĐIỆN TỬ (K47-K50)
+## KHỐI 10: CHƯƠNG TRÌNH ĐÀO TẠO CÁC NGÀNH
 Từ khóa: chương trình đào tạo, chuong trinh dao tao, ctdt, k47, k48, k49, k50, khóa 47, khóa 48, khóa 49, khóa 50, điện điện tử, tự động hóa, đk&tđh, máy lạnh, nhiệt lạnh, điều hòa không khí, điện công nghiệp, đcn, cnkt nhiệt, điện tử truyền thông, đtvt, đttt.
 Quy tắc: Khớp đúng NGÀNH & KHÓA, trả nguyên văn link Drive. Không tự thay bằng khóa khác. Nếu không tìm thấy (gồm KTML&ĐHKK K47 bị thiếu STT 15 hoặc ngành/khóa khác chưa có trong danh sách), báo rõ chưa có link trực tiếp và hướng dẫn sinh viên tự tra cứu tại thư mục chung: https://drive.google.com/drive/folders/1fnB0m8X3ZKDoEsB_K3hBhqIiOaqw083H.
 Viết tắt ngành: CNKT = Công nghệ kỹ thuật | Điện - Điện tử = CNKT Kỹ Thuật Điện Điện Tử | Tự động hóa = CNKT Điều khiển và Tự động hóa | Nhiệt lạnh = Kỹ thuật máy lạnh & Điều hòa không khí | ĐCN = Điện Công Nghiệp | Nhiệt = CNKT Nhiệt | ĐTTT = CNKT Điện Tử - Truyền thông.
