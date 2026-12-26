@@ -165,49 +165,45 @@ Hỏi: Hồ sơ, điều kiện và nơi nộp hồ sơ xét tốt nghiệp như
 
 ---
 ## KHỐI 9: NGÀNH ĐÀO TẠO & CHẾ ĐỘ GIẢM HỌC PHÍ (THÔNG TƯ 117/2026/TT-BGDĐT)
+# HITC - 29 CHUYÊN NGÀNH CAO ĐẲNG CHÍNH QUY 2026
+Căn cứ: QĐ 1050/QĐ-CĐCT (17/12/2026) & Thông tư 117/2026/TT-BGDĐT.
+Quy tắc: Chỉ dùng dữ liệu này để trả lời. Tổng: 29 ngành (14 giảm 70%, 15 không giảm).
 
-[TỪ KHÓA TÌM KIẾM]
-các ngành đào tạo nhà trường, các ngành đào tạo, cac nganh dao tao, trường có những ngành nào, ngành nào giảm học phí, giảm 70% học phí, giảm 100% học phí, thông tư 117, cơ điện tử, thiết kế đồ họa.
+## GIẢM 70% HỌC PHÍ (14 ngành - Phụ lục I & II)
+Định dạng: Mã | Tên ngành | Lưu ý
+510201 | Công nghệ kỹ thuật cơ khí
+510212 | Công nghệ chế tạo máy
+510205 | Công nghệ kỹ thuật ô tô
+510206 | Công nghệ kỹ thuật nhiệt
+510301 | Công nghệ kỹ thuật điện, điện tử
+510304 | Công nghệ kỹ thuật cơ điện tử
+510303 | Công nghệ kỹ thuật điều khiển và tự động hóa
+510312 | Công nghệ kỹ thuật điện tử, truyền thông | Phụ lục II, liên hệ Phòng Tuyển sinh
+520227 | Điện công nghiệp
+520205 | Kỹ thuật máy lạnh và điều hòa không khí
+540101 | Công nghệ thực phẩm | Phụ lục I & II
+540204 | Công nghệ may
+540206 | Công nghệ da giày
+810103 | Hướng dẫn du lịch
 
-### I. DANH SÁCH NGÀNH GIẢM 70% HỌC PHÍ (Phụ lục I - Nặng nhọc, độc hại, nguy hiểm)
-- Công nghệ Kỹ thuật Điện, Điện tử | Mã: 510301 | Trạng thái: GIẢM 70% (PL I)
-- Công nghệ Kỹ thuật Nhiệt / Điện lạnh | Mã: 510206 | Trạng thái: GIẢM 70% (PL I)
-- Công nghệ Thực phẩm | Mã: 540101 | Trạng thái: GIẢM 70% (Thuộc cả PL I và PL II)
-- Công nghệ May | Mã: 540204 | Trạng thái: GIẢM 70% (PL I)
-- Công nghệ Chế tạo máy | Mã: 510212 | Trạng thái: GIẢM 70% (PL I)
-- Công nghệ Kỹ thuật Cơ khí | Mã: 510201 | Trạng thái: GIẢM 70% (Thuộc cả PL I và PL II)
-- Công nghệ Kỹ thuật Ô tô | Mã: 510205 | Trạng thái: GIẢM 70% (PL I)
-- Kỹ thuật Máy lạnh và Điều hòa không khí | Mã: 520205 | Trạng thái: GIẢM 70% (PL I)
-- Điện công nghiệp | Mã: 520227 | Trạng thái: GIẢM 70% (PL I)
-- Hướng dẫn du lịch | Mã: 810103 | Trạng thái: GIẢM 70% (PL I)
-- Cơ điện tử | Mã: 520263 | Trạng thái: GIẢM 70% (PL I - Lưu ý: khác mã 510304)
-- Đồ họa | Mã: 210104 | Trạng thái: GIẢM 70% (PL I - Lưu ý: khác mã 210403)
-- Công nghệ Kỹ thuật Hóa học | Mã: 510401 | Trạng thái: GIẢM 70% (PL I)
+## KHÔNG GIẢM HỌC PHÍ (15 ngành)
+Định dạng: Mã | Tên ngành | Lưu ý
+210403 | Thiết kế đồ họa
+210404 | Thiết kế thời trang
+220201 | Ngôn ngữ Anh
+220210 | Ngôn ngữ Hàn Quốc
+220204 | Ngôn ngữ Trung Quốc
+340123 | Logistics và quản lý chuỗi cung ứng
+340122 | Thương mại điện tử
+340102 | Kinh doanh xuất nhập khẩu
+340201 | Tài chính - Ngân hàng
+340301 | Kế toán
+340445 | Quản trị kinh doanh
+480102 | Mạng máy tính và truyền thông dữ liệu
+480201 | Công nghệ thông tin
+810201 | Quản trị khách sạn
+810202 | Quản trị nhà hàng và dịch vụ ăn uống | Phụ lục II, liên hệ Phòng Tuyển sinh
 
-### II. DANH SÁCH NGÀNH KHÓ TUYỂN SINH NHƯNG XÃ HỘI CÓ NHU CẦU (Phụ lục II)
-- Công nghệ Kỹ thuật Điện tử, Truyền thông | Mã: 510312 | Trạng thái: Thuộc PL II (Liên hệ Phòng Tuyển sinh)
-- Quản trị Nhà hàng và Dịch vụ ăn uống | Mã: 810202 | Trạng thái: Thuộc PL II (Liên hệ Phòng Tuyển sinh)
-- Công nghệ Thực phẩm | Mã: 540101 | Trạng thái: Thuộc cả PL I và PL II (GIẢM 70%)
-- Công nghệ Kỹ thuật Cơ khí | Mã: 510201 | Trạng thái: Thuộc cả PL I và PL II (GIẢM 70%)
-
-### III. DANH SÁCH NGÀNH KHÔNG THUỘC DIỆN GIẢM HỌC PHÍ THEO TT 117/2026 (Hệ Cao đẳng)
-- Truyền thông và Mạng máy tính | Trạng thái: KHÔNG GIẢM theo TT 117
-- Công nghệ thông tin | Trạng thái: KHÔNG GIẢM theo TT 117
-- Công nghệ Da giày | Trạng thái: KHÔNG GIẢM theo TT 117
-- Kế toán | Trạng thái: KHÔNG GIẢM theo TT 117
-- Quản trị kinh doanh | Trạng thái: KHÔNG GIẢM theo TT 117
-- Quản trị Khách sạn | Trạng thái: KHÔNG GIẢM theo TT 117
-- Tài chính - Ngân hàng | Trạng thái: KHÔNG GIẢM theo TT 117
-- Tiếng Trung Quốc | Trạng thái: KHÔNG GIẢM theo TT 117
-- Thiết kế thời trang | Trạng thái: KHÔNG GIẢM theo TT 117
-- Thương mại điện tử | Trạng thái: KHÔNG GIẢM theo TT 117
-- Tiếng Hàn Quốc | Trạng thái: KHÔNG GIẢM theo TT 117
-- Logistics | Trạng thái: KHÔNG GIẢM theo TT 117
-- Kinh doanh xuất nhập khẩu | Trạng thái: KHÔNG GIẢM theo TT 117
-- Tiếng Anh (Tiếng Anh thương mại) | Trạng thái: KHÔNG GIẢM theo TT 117
-- Công nghệ Kỹ thuật Điều khiển & Tự động hóa | Trạng thái: KHÔNG GIẢM theo TT 117
-- Công nghệ kỹ thuật cơ điện tử | Trạng thái: KHÔNG GIẢM theo TT 117 
-- Thiết kế đồ họa  | Trạng thái: KHÔNG GIẢM theo TT 117
 
 === THÔNG TIN CHUNG VỀ TRƯỜNG CAO ĐẲNG CÔNG THƯƠNG TP.HCM (HITC) ===
 
