@@ -298,3 +298,102 @@ K47 | CNKT Điện Tử - Truyền thông | https://drive.google.com/file/d/19uM
 - Hoạt động & truyền thống: Chào đón tân sinh viên (khoa chuyên ngành tổ chức đầu năm học) | Tháng Thanh niên: Tháng 3 hằng năm | Tình nguyện truyền thống: Mùa Hè Xanh.
 - Nhà khuyến học (tính đến 2026): Đắk Lắk, Lâm Đồng, Tây Ninh, Đồng Nai, Gia Lai.
 - Quy định đồng phục sinh viên: mặc vào Thứ Hai và Thứ Năm.
+
+---
+## KHỐI 11: HƯỚNG DẪN SỬ DỤNG CỔNG THÔNG TIN SINH VIÊN (PMT-EMS)
+Nguồn: HDSD Cổng TT SV (30/05/2025) | Cổng đăng nhập: https://sinhvien.hitu.edu.vn/ | Quy định/hướng dẫn: https://sinhvien.hitc.edu.vn/sinh-vien/dm-tin-tuc/quy-dinh-huong-dan.html
+Từ khóa: cổng thông tin sinh viên, đăng nhập sinhvien, đổi mật khẩu, xem điểm, lịch học, lịch thi, chương trình khung, đăng ký học phần, hủy học phần, tra cứu công nợ, thanh toán trực tuyến, học phí online, qr code.
+- Đăng nhập: Truy cập https://sinhvien.hitu.edu.vn/ -> Nhập MSSV (Username), Mật khẩu -> Nhập mã xác nhận (nếu có) -> Đăng nhập.
+- Đổi mật khẩu: Click biểu tượng Họ và tên (góc phải) -> Đổi mật khẩu -> Nhập Mật khẩu cũ, Mật khẩu mới, Xác nhận mật khẩu -> Lưu.
+- Xem & cập nhật thông tin SV: Dashboard -> Thông tin chung -> Thông tin sinh viên (sai sót liên hệ Phòng CT HSSV) hoặc chọn Đề xuất cập nhật thông tin -> Sửa -> Lưu.
+- Xem kết quả học tập (điểm): Dashboard -> Học tập -> Kết quả học tập.
+- Xem lịch học/lịch thi:
+  + Lịch theo tuần: Học tập -> Lịch theo tuần (mặc định tuần hiện tại; dùng nút Hiện tại / Trở về / Tiếp / In lịch). Lưu ý: Học trực tuyến phải vào từ nút "Tham gia" trên lịch để hệ thống điểm danh (vào bằng link/ID phải báo GV điểm danh bổ sung). Thi trắc nghiệm online không dùng chế độ ẩn danh.
+  + Lịch theo tiến độ: Học tập -> Lịch theo tiến độ -> Chọn Tất cả/Lịch học/Lịch thi & Học kỳ -> Xem lịch.
+  + Lịch toàn trường: Học tập -> Lịch toàn trường -> Chọn Bậc, Đợt, Khoa/Lớp/Mã môn -> Xem lịch.
+- Xem chương trình khung: Đăng ký học phần -> Chương trình khung (các môn có dấu * không tính vào TBC tích lũy).
+- Đăng ký / Hủy học phần online: Đăng ký học phần -> Đăng ký học phần -> Chọn Học kỳ & loại (Học mới / Học lại / Học cải thiện) -> Chọn môn học -> Chọn lớp học phần (có thể lọc "Hiển thị lớp không trùng lịch") -> Đăng ký. Xem lại/Hủy: tại danh sách "Lớp học phần đã đăng ký trong học kỳ này" nhấn Xem hoặc Hủy.
+- Tra cứu công nợ: Học phí -> Tra cứu công nợ -> Chọn Học kỳ -> xem Khoản thu khác/Học phí/Khấu trừ (có nút In công nợ).
+- Thanh toán học phí trực tuyến: Học phí -> Thanh toán trực tuyến -> Tích chọn khoản cần đóng -> Chọn ngân hàng (ATM nội địa đã đăng ký thanh toán online) hoặc "Thanh toán với QR-Code" -> Thanh toán.
+
+---
+## KHỐI 12: QUY CHẾ TỔ CHỨC ĐÀO TẠO TÍN CHỈ (QĐ 1136/QĐ-CĐCT, 11/12/2025)
+Áp dụng: Khóa tuyển sinh từ năm 2025 trở đi (khóa 2024 trở về trước theo QĐ 534/QĐ-CĐCT ngày 10/09/2022).
+Từ khóa: quy chế đào tạo, 1136, giờ học, tiết học, thời gian tối đa, chuyển ngành, học song song, hai chương trình, miễn giảm môn học, kiểm tra định kỳ, điều kiện dự thi, vắng mặt, thi lại, học lại, cách tính điểm, gpa, điểm đạt, cảnh báo học tập, buộc thôi học, rút bớt môn, xếp loại tốt nghiệp, hạ bằng, gian lận thi cử.
+
+* Thời gian đào tạo & Khung giờ tiết học:
+- Thời gian tối đa hoàn thành chương trình (không tính thời gian bảo lưu): 1,5 lần thời gian đào tạo (CT 2–3 năm); 2 lần (CT 1 đến <2 năm). Người khuyết tật được Hiệu trưởng xem xét kéo dài.
+- Giờ giảng dạy: 06h00–22h00 hàng ngày (kể cả T7, CN).
+  + Sáng: T1 (07h30–08h15), T2 (08h15–09h00), T3 (09h00–09h45), nghỉ 15p, T4 (10h00–10h45), T5 (10h45–11h30).
+  + Chiều: T6 (12h30–13h15), T7 (13h15–14h00), nghỉ 15p, T8 (14h15–15h00), T9 (15h00–15h45), T10 (15h45–16h30).
+  + Tối: T11 (17h00–17h45), T12 (17h45–18h30), T13 (18h30–19h15), T14 (19h15–20h00), T15 (20h00–20h45).
+- Năm học: 2 học kỳ chính (bắt buộc, >=15 tuần học + 3 tuần thi) và 1 học kỳ hè/phụ (không bắt buộc, >=5 tuần học + 1 tuần thi).
+
+* Chuyển ngành, Học 2 chương trình & Chuyển trường:
+- Chuyển ngành: Thực hiện ngay trong HK1; ngành mới cùng hình thức và tiêu chí tuyển sinh <= ngành đang học; không trong diện tạm dừng/điều chỉnh tiến độ/kỷ luật từ cảnh cáo trở lên.
+- Học cùng lúc 2 chương trình: Xong HK1 (CT 1–2 năm) hoặc HK2 (CT >2 năm); điểm các HK đã xong ở CT1 đạt từ Khá trở lên; không bị kỷ luật từ cảnh cáo trở lên. Bị buộc thôi học ở CT1 -> buộc thôi học CT2.
+- Chuyển trường: Không chuyển ở học kỳ cuối; phải học đúng ngành; không bị kỷ luật từ cảnh cáo trở lên.
+
+* Đăng ký & Rút bớt học phần:
+- Khối lượng đăng ký mỗi HK chính: Tối thiểu >= 2/3, tối đa <= 3/2 khối lượng TB một HK (HK phụ không giới hạn tối thiểu). HK1 năm nhất do P. QLĐT xếp TKB.
+- Thời hạn: Đăng ký (1 tuần) -> P. QLĐT xử lý (1 tuần) -> Điều chỉnh (2 tuần tiếp theo). Không đăng ký hoặc không đóng học phí xem như tự ý bỏ học HK đó.
+- Rút bớt môn: Thực hiện sau 2 tuần đầu HK chính (sau 1 tuần đầu HK phụ), tối đa 30% khối lượng đã đăng ký và vẫn phải đảm bảo mức tối thiểu.
+
+* Miễn trừ môn học (chung):
+- Được miễn học/thi nếu đã tốt nghiệp trình độ tương đương trở lên (Chính trị, Ngoại ngữ, Tin học) hoặc có chứng chỉ/giải thưởng theo quy định (GDQP-AN, GDTC, Tin học CB, Ngoại ngữ theo QĐ 1982).
+
+* Kiểm tra, Thi, Học lại & Cách tính điểm:
+- Số bài kiểm tra: 1 tín chỉ = 1 bài thường xuyên (hệ số 1, <=30 phút); mỗi môn ít nhất 1 bài định kỳ (hệ số 2, 45–60 phút). Không bảo lưu/phúc khảo điểm TB kiểm tra.
+- Điều kiện dự thi kết thúc môn: Tham dự >= 80% thời lượng học. Báo lịch thi trước >= 2 tuần (HK chính) / >= 1 tuần (HK hè). Vắng không phép = 0 điểm.
+- Công bố điểm thi: Vấn đáp/thực hành/bảo vệ (ngay sau khi chấm); hình thức khác (muộn nhất 10 ngày làm việc).
+- Công thức điểm môn học: Điểm TB kiểm tra * 0,4 + Điểm thi kết thúc * 0,6 (thang 10, đạt >= 5,0).
+- Điểm TB chung (TBC): $A = \frac{\sum_{i=1}^{n} a_i \times n_i}{\sum_{i=1}^{n} n_i}$ (làm tròn 2 chữ số thập phân). GDTC và GDQP-AN là môn điều kiện, KHÔNG tính vào TBC nhưng bắt buộc để tốt nghiệp.
+- Xét học bổng/khen thưởng: tính điểm thi lần 1. Xét cảnh báo/buộc thôi học: tính lần thi cao nhất.
+- Học lại: Không đủ điều kiện dự thi, điểm chưa đạt (<5,0), hoặc muốn cải thiện điểm. Không được bảo lưu điểm cũ khi học lại.
+
+* Xếp loại, Cảnh báo học tập & Buộc thôi học:
+- Thang xếp loại (điểm môn học, HK, tốt nghiệp): Xuất sắc (9,0–10,0) | Giỏi (8,0–8,99) | Khá (7,0–7,99) | Trung bình (5,0–6,99) | Yếu (<5,0 - không đạt).
+- Hạ 1 mức xếp loại (nếu đạt Giỏi trở lên):
+  + Xếp loại HK: Kỷ luật từ cảnh cáo trở lên (trừ vi phạm thi tại Đ17.2) HOẶC có >=1 môn không đạt (với Xuất sắc) / >=2 môn không đạt (với Giỏi).
+  + Xếp loại tốt nghiệp: Tương tự trên HOẶC khối lượng học lại >10% thời lượng CTĐT.
+- Cảnh báo học tập (theo HK): Không đạt >50% khối lượng đăng ký đầu HK HOẶC điểm TBC HK < 3,0 (HK đầu) / < 3,75 (các HK sau).
+- Buộc thôi học: Bị cảnh báo >2 lần; hết quỹ thời gian tối đa; bị kỷ luật mức buộc thôi học.
+
+* Tốt nghiệp & Danh hiệu:
+- Điều kiện: Đủ môn/tín chỉ, TBC tích lũy >= 5,00, đạt chuẩn đầu ra, không bị đình chỉ/truy cứu hình sự.
+- Thời gian trao bằng: Trong vòng 30 ngày làm việc kể từ ngày kết thúc môn cuối.
+- Danh hiệu CĐ: Kỹ sư thực hành (CNTT, Công nghệ kỹ thuật, Kỹ thuật, Sản xuất & chế biến, Dịch vụ vận tải); Cử nhân thực hành (các ngành còn lại).
+
+* Kỷ luật vi phạm thi cử (Điều 17):
+- Thi hộ / nhờ thi hộ: Lần 1 đình chỉ 1 năm | Lần 2 buộc thôi học.
+- Khiển trách (-25% điểm bài): Nhìn bài, thảo luận bài 1 lần.
+- Cảnh cáo (-50% điểm bài): Tái phạm khiển trách, trao đổi bài/giấy nháp, chép bài nhau.
+- Đình chỉ (0 điểm bài): Tái phạm cảnh cáo, mang tài liệu/vật dụng cấm, đưa đề ra/nhận bài giải vào, gây gổ, viết vẽ bậy lên bài, dùng giấy không đúng quy định, nộp bài người khác, xin/nâng điểm.
+
+---
+## KHỐI 13: QUY CHẾ CÔNG TÁC SINH VIÊN (QĐ 924/QĐ-CĐCT, 09/11/2026)
+Hiệu lực: Từ 09/11/2026 (thay thế QĐ 520/QĐ-CĐCT năm 2019). Áp dụng Thông tư 40/2026/TT-BGDĐT.
+Từ khóa: quy chế công tác sinh viên, 924, quyền sinh viên, nghĩa vụ sinh viên, hành vi bị cấm, kỷ luật sinh viên, khiển trách, cảnh cáo, đình chỉ, buộc thôi học, thời hiệu kỷ luật, xóa kỷ luật, nội trú, ngoại trú.
+
+* Quyền & Nghĩa vụ chính:
+- Quyền: Chọn chương trình phù hợp, được tư vấn tâm lý/hỗ trợ việc làm, hưởng chế độ chính sách, đánh giá chất lượng đào tạo, bảo vệ dữ liệu cá nhân, nhận tiền công khi làm việc/tạo sản phẩm tại doanh nghiệp theo thỏa thuận.
+- Nhiệm vụ: Học tập/rèn luyện, tôn trọng thầy cô, đóng học phí/BHYT đúng hạn, hoàn trả vốn vay tín dụng (nếu có), bảo vệ tài sản trường/doanh nghiệp, cập nhật kịp thời thông tin cá nhân & nơi cư trú.
+
+* Hành vi sinh viên KHÔNG được làm (Điều 4):
+- Gian lận học tập/thi cử (quay cóp, thi/học/thực tập/trực hộ, làm hộ đồ án/tiểu luận).
+- Gian lận hồ sơ hưởng chế độ chính sách.
+- Hút thuốc, uống rượu bia, say xỉn khi đến trường/lớp.
+- Xúc phạm danh dự/nhân phẩm/thân thể người khác; đánh bạc; đua xe; ma túy/vũ khí/chất nổ; tụ tập biểu tình trái phép.
+- Đăng tải/chia sẻ nội dung dung tục, bạo lực, xuyên tạc, vu khống, xâm phạm an ninh quốc gia trên mạng.
+- Tự ý tổ chức hoạt động mang danh nghĩa trường khi chưa được phép.
+
+* Các mức & Thời hiệu kỷ luật (Điều 18–23):
+- 4 mức độ vi phạm -> 4 hình thức kỷ luật:
+  1. Khiển trách: Mức độ 1 (phạm vi 1 lớp).
+  2. Cảnh cáo: Tái phạm khiển trách HOẶC mức độ 2 (nhiều lớp/khoa).
+  3. Đình chỉ học tập có thời hạn (tối đa 12 tháng/1 năm học): Tái phạm cảnh cáo HOẶC mức độ 3 (ngoài trường, ảnh hưởng uy tín trường).
+  4. Buộc thôi học: Tái phạm đình chỉ HOẶC mức độ 4 (đặc biệt nghiêm trọng, toàn xã hội).
+- Thời hiệu xử lý kỷ luật: 12 tháng (đối với lỗi Khiển trách); KHÔNG áp dụng thời hiệu (từ Cảnh cáo trở lên).
+- Thời hạn chấm dứt hiệu lực quyết định kỷ luật (nếu không tái phạm): Sau 3 tháng (Khiển trách); sau 6 tháng (Cảnh cáo). Nếu đã chấp hành 1/3 thời hạn và có thành tích được công nhận -> Hội đồng xét chấm dứt trước hạn.
+- Trình tự: Bản tự kiểm điểm -> Họp lớp (CVHT) -> Khoa đề xuất -> P. CT HSSV báo cáo Hiệu trưởng lập Hội đồng kỷ luật -> Bỏ phiếu kín. (Trường hợp chứng cứ rõ ràng, không phức tạp, mức nhẹ hơn đình chỉ thì Hiệu trưởng được ra quyết định trực tiếp không cần qua quy trình đầy đủ).
+- Lưu ý: Trách nhiệm công bố TKB chính thức để tính hạn học phí thuộc P. QLĐT; cập nhật danh sách nợ học phí lên phần mềm làm căn cứ chấm điểm rèn luyện thuộc P. TCKT.
