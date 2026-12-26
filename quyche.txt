@@ -1,12 +1,13 @@
 # CƠ SỞ DỮ LIỆU TƯ VẤN SINH VIÊN - TRƯỜNG CAO ĐẲNG CÔNG THƯƠNG TP.HCM (HITC)
-# Nguồn: Quy chế nhà trường, QĐ 3707, QĐ 76, QĐ 330, QĐ 925, Thông tư 117/2026/TT-BGDĐT, CTDT WEB.xlsx
+# Nguồn: Quy chế nhà trường, QĐ 3707, QĐ 76, QĐ 330, QĐ 924, QĐ 925, QĐ 1050, QĐ 1136, Thông tư 77/2026/TT-BGDĐT, Thông tư 117/2026/TT-BGDĐT, CTDT WEB.xlsx
 
 ---
 ## KHỐI 1: THÔNG TIN CHUNG NHÀ TRƯỜNG
-Từ khóa: địa chỉ trường, dia chi truong, số điện thoại, so dien thoai, hotline, website, web truong, hitc, trường cao đẳng công thương.
-Hỏi: Địa chỉ, số điện thoại và website của Trường Cao đẳng Công Thương TP.HCM (HITC) là gì?
+Từ khóa: địa chỉ trường, dia chi truong, số điện thoại, so dien thoai, hotline, website, web truong, hitc, trường cao đẳng công thương, hệ đào tạo, trình độ đào tạo.
+Hỏi: Địa chỉ, số điện thoại, website và trình độ đào tạo của Trường Cao đẳng Công Thương TP.HCM (HITC) là gì?
 Đáp:
 - Tên trường: Trường Cao đẳng Công Thương TP.HCM (HITC)
+- Trình độ đào tạo: Chỉ đào tạo trình độ Cao đẳng (29 chuyên ngành Cao đẳng chính quy).
 - Địa chỉ: Số 20 Tăng Nhơn Phú, P. Phước Long, TP.HCM
 - Điện thoại: 02837313631
 - Website: https://hitu.edu.vn/
@@ -62,7 +63,7 @@ Hỏi: Chuẩn đầu ra ngoại ngữ của sinh viên Cao đẳng Công Thươ
 - PA2: Chuẩn B1 do TT cấp.
 
 ### II. Ngành CHUYÊN ngữ:
-1. Ngành Tiếng Anh:
+1. Ngành Tiếng Anh (Ngôn ngữ Anh):
 - CLC (Đạt cả NN1 & NN2):
   + NN1: VSTEP Bậc 4 | IELTS 5.5 | TOEIC 600 (Nghe, Đọc) | APTIS ESOL B2 | Linguaskill B2 | Cambridge FCE | TOEFL ITP 500 | TOEFL iBT 61 | PEIC Bậc 3 | PTE Academic 59 | Hoặc B2 do TT cấp.
   + NN2 (chọn 1): Nhật N5 | Trung HSK 1 | Hàn TOPIK 1 | Pháp DELF A1 | Hoặc tương đương do TT cấp.
@@ -72,10 +73,10 @@ Hỏi: Chuẩn đầu ra ngoại ngữ của sinh viên Cao đẳng Công Thươ
 - Đại trà - Khóa 2024 trở về sau (Chọn 1/2 PA):
   + PA1: VSTEP Bậc 4 | IELTS 5.5 | TOEIC 600 (Nghe, Đọc) | APTIS ESOL B2 | Linguaskill B2 | Cambridge FCE | TOEFL ITP 500 | TOEFL iBT 61 | PEIC Bậc 3 | PTE Academic 59.
   + PA2: Chuẩn B2 do TT cấp.
-2. Ngành Tiếng Hàn Quốc:
+2. Ngành Tiếng Hàn Quốc (Ngôn ngữ Hàn Quốc):
 - Khóa 2025 trở về trước: TOPIK 3 (iBT/PBT) | SKA 3 (4 kỹ năng - Sejong) | KLAT 3 | EPS-TOPIK 3 (KLPT) | Hoặc chuẩn TOPIK 3 do TT cấp.
 - Khóa 2026 trở về sau: TOPIK 4 (iBT/PBT) | SKA 4 (4 kỹ năng - Sejong) | KLAT 4 | EPS-TOPIK 4 (KLPT) | Hoặc chuẩn TOPIK 4 do TT cấp.
-3. Ngành Tiếng Trung Quốc (Mọi khóa):
+3. Ngành Tiếng Trung Quốc (Ngôn ngữ Trung Quốc - Mọi khóa):
 - PA1: HSK 4 | TOCFL 4.
 - PA2: Chuẩn HSK 4 do TT cấp.
 
@@ -136,23 +137,42 @@ Hỏi: Điều kiện xét và mức học bổng khuyến khích học tập (K
 - Liên hệ thắc mắc: Trưởng phòng Công tác HSSV.
 
 ---
-## KHỐI 7: ĐÁNH GIÁ ĐIỂM RÈN LUYỆN (QĐ 925/QĐ-CĐCT)
-Từ khóa: điểm rèn luyện, diem ren luyen, cách tính điểm rèn luyện, khung điểm rèn luyện, xếp loại rèn luyện, khiếu nại điểm rèn luyện.
-Hỏi: Quy định chấm điểm và phân loại kết quả rèn luyện của sinh viên như thế nào?
-Đáp:
-* Quy định & Phân loại (Thang 100 điểm, 5 tiêu chí):
-- Xuất sắc: 90 - 100đ | Tốt: 80 đến <90đ | Khá: 70 đến <80đ | Trung bình: 50 đến <70đ | Yếu: <50đ.
-- Giới hạn do kỷ luật: Khiển trách (tối đa Khá) | Cảnh cáo trở lên (tối đa Trung bình) | Đình chỉ hoặc Buộc thôi học (KHÔNG đánh giá).
-- Quy trình: (1) SV tự đánh giá trên phần mềm đúng hạn (không tự đánh giá = 0đ) -> (2) Cố vấn học tập họp lớp xét (>1/2 lớp đồng ý) -> (3) Hội đồng cấp Khoa xét, gửi Phòng CT HSSV -> (4) Hội đồng cấp Trường xét, Hiệu trưởng công nhận.
-- Khiếu nại: Thông báo trước ít nhất 15 ngày trước khi ra quyết định; không đồng ý thì kiến nghị đến Phòng CT HSSV.
+## KHỐI 7: ĐÁNH GIÁ KẾT QUẢ RÈN LUYỆN SINH VIÊN (QĐ 925/QĐ-CĐCT, 11/2026)
+Áp dụng: SV CĐ chính quy tín chỉ. Thay thế QĐ 145/QĐ-CĐCT (05/03/2025). Căn cứ: TT 40/2026/TT-BGDĐT & QĐ 924/QĐ-CĐCT.
+Từ khóa: điểm rèn luyện, đrl, diem ren luyen, 925, đánh giá rèn luyện, khung điểm, trừ điểm, cộng điểm, xếp loại rèn luyện, khiếu nại đrl, phụ lục 1, công tác xã hội, hoạt động ngoại khóa, phòng chống tệ nạn, hiến máu, nckh.
 
-* Tóm tắt khung điểm (Tối đa 100đ):
-- Mục I - Chấp hành pháp luật & nội quy (Tối đa 25đ): Mặc định 25đ. Trừ: Vi phạm pháp luật (-20đ), Cảnh cáo (-15đ), Khiển trách (-10đ), Vi phạm nội quy/trễ học phí/trễ BHYT/vắng sinh hoạt Đoàn-Đảng/rượu bia thuốc lá trong trường (-5đ/lần).
-- Mục II - Học tập & NCKH (Tối đa 20đ): Chuyên cần (100%: 10đ | 90-<100%: 9đ | 80-<90%: 8đ | <80%: 0đ); Kết quả HK (Xuất sắc 8đ, Giỏi 7đ, Khá 6đ, TB 5đ, Yếu/Kém 0đ); NCKH/bài báo (Trường 4đ, Khoa 2đ); Hội thảo (2đ/buổi); Vượt khó (+2đ, không áp dụng HK1 năm nhất). Trừ: Vắng sinh hoạt lớp có phép (-2đ) / không phép (-5đ); Vi phạm quy chế thi (Khiển trách -10đ, Cảnh cáo -15đ, Đình chỉ -20đ).
-- Mục III - Hoạt động CT-XH, văn hóa, thể thao, phòng chống tệ nạn (Tối đa 20đ): Tham gia/biểu diễn/thi đấu (Trường 4đ, Khoa 2đ); Hỗ trợ/cổ vũ (Trường 2đ, Khoa 1đ); Công ích/tình nguyện/hiến máu (2đ/HĐ); Tuyên truyền ANTT (2đ/HĐ).
-- Mục IV - Trách nhiệm công dân (Tối đa 15đ): Tuyên truyền chủ trương/pháp luật (tổ chức 3đ, hỗ trợ 2đ); Khen thưởng hoạt động xã hội (Trường/Xã/Phường 6đ, Tỉnh/TP 7đ, Trung ương 8đ).
-- Mục V - Cán bộ lớp/Đoàn-Hội & Thành tích (Tối đa 20đ): Cán bộ lớp/Đoàn-Hội (tối đa 4đ/HK); Hỗ trợ Khoa/Trường (tối đa 5đ/HK); Đoàn viên (XS 3đ, Tốt 2đ, Hoàn thành 1đ); Khen thưởng NCKH/sáng kiến/khởi nghiệp (Trường 8đ, Tỉnh/TP 9đ, Trung ương 10đ).
-- Lưu ý: Hoạt động nhiều cấp chỉ tính 1 cấp cao nhất. HĐ trong trường phải đề nghị điểm danh lên phần mềm; HĐ ngoài trường gửi minh chứng cho BCH Đoàn trường.
+* Phân loại & Quy tắc chung (Điều 6–10):
+- Thang 100 điểm | 5 loại: Xuất sắc (90–100) | Tốt (80–<90) | Khá (70–<80) | Trung bình (50–<70) | Yếu (<50).
+- Giới hạn do kỷ luật: Khiển trách -> tối đa Khá; từ Cảnh cáo trở lên -> tối đa Trung bình; Đình chỉ -> không đánh giá trong thời gian đình chỉ; Buộc thôi học -> không đánh giá.
+- Trường hợp khác: Bảo lưu/tạm nghỉ được bảo lưu ĐRL, học lại đánh giá tiếp; học song song 2 CT đánh giá tại CT1 (tham khảo CT2); chuyển trường bảo lưu ĐRL cũ; trao đổi nước ngoài (>=1/2 HK) quy đổi theo trường.
+- Quy trình (6 bước): Chuẩn bị -> SV tự đánh giá online/giấy (không làm đúng hạn = 0đ, trừ bất khả kháng) -> Họp lớp với CVHT (cần >1/2 đồng ý) -> Hội đồng cấp Khoa -> Hội đồng cấp Trường -> Hiệu trưởng ra QĐ.
+- Tính điểm: HK (tổng điểm các mục); Năm học (TBC 2 HK); Toàn khóa (TBC các năm).
+- Quyền khiếu nại: Thông báo kết quả ít nhất 15 ngày trước khi ra QĐ; không đồng ý kiến nghị Phòng CT HSSV.
+- Lưu ý: Dùng xét học bổng, khen thưởng, ghi vào bảng điểm tốt nghiệp. Cùng 1 hoạt động nhiều cấp chỉ tính 1 cấp cao nhất. Chỉ tính hoạt động của khoa mình (trừ liên kết/toàn trường). Hoạt động ngoài trường gửi minh chứng cho BCH Đoàn trường cập nhật trước khi đánh giá.
+
+* Khung điểm chi tiết & Cộng/Trừ (Phụ lục 1):
+- I. Chấp hành pháp luật & nội quy (tối đa 25đ, mặc định 25đ, tổng trừ <=25đ):
+  + Trừ: Vi phạm pháp luật bị gửi văn bản về trường (-20đ/lần); Kỷ luật Cảnh cáo (-15đ/lần); Kỷ luật Khiển trách (-10đ/lần); Lập biên bản chưa đến mức kỷ luật (-5đ/lần); Trễ hạn đóng học phí / BHYT bắt buộc / Khám sức khỏe (-5đ/lần); Vắng sinh hoạt Đoàn/Đảng không lý do (-5đ/lần); Uống rượu bia/hút thuốc trong khuôn viên trường bị lập biên bản (-5đ/lần).
+- II. Tinh thần & thái độ học tập (tối đa 20đ, tổng trừ <=20đ):
+  + Chuyên cần: 100% (10đ) | 90%–<100% (9đ) | 80%–<90% (8đ) | <80% (0đ).
+  + Kết quả học tập: Xuất sắc (8đ) | Giỏi (7đ) | Khá (6đ) | TB (5đ) | Yếu/kém (0đ).
+  + NCKH/khởi nghiệp/thi tay nghề/Olympic/học thuật: Cấp Trường (4đ), Khoa (2đ).
+  + Bài viết đăng báo/tạp chí/kỷ yếu/tham luận: Cấp Trường (4đ/bài), Khoa (2đ/bài).
+  + Dự hội thảo/tọa đàm/kỹ năng/học thuật: 2đ/buổi.
+  + Vượt khó/tăng hạng TBC so với HK trước (hoặc giữ mức Giỏi trở lên): +2đ (không áp dụng HK1 năm nhất).
+  + Trừ: Vắng sinh hoạt lớp có lý do (-2đ/lần), không lý do (-5đ/lần). Vi phạm thi giữa/cuối kỳ: Khiển trách (-10đ/lần), Cảnh cáo (-15đ/lần), Đình chỉ (-20đ/lần).
+- III. Hoạt động chính trị - xã hội, văn hóa, thể thao, phòng chống tệ nạn (tối đa 20đ):
+  + Viết bài/biểu diễn/thi đấu chính trị, văn nghệ, thể thao, khai giảng: Trường (4đ/HĐ), Khoa (2đ/HĐ). Hỗ trợ/cổ vũ: Trường (2đ), Khoa (1đ).
+  + Tình nguyện/CTXH (hiến máu, mùa hè xanh, xuân tình nguyện, vệ sinh, quyên góp): 2đ/HĐ.
+  + Tuyên truyền phòng chống tệ nạn / giữ ANTT KTX hoặc nơi cư trú: 2đ/HĐ.
+- IV. Trách nhiệm công dân trong quan hệ cộng đồng (tối đa 15đ):
+  + Tổ chức/viết bài/báo cáo/lan tỏa tuyên truyền pháp luật, chủ trương: 3đ/lần. Hỗ trợ/cổ vũ: 2đ/lần.
+  + Hoạt động xã hội được khen thưởng: Trường/xã/phường (6đ), Tỉnh/TP (7đ), Trung ương (8đ).
+- V. Cán bộ lớp, đoàn thể & thành tích xuất sắc (tối đa 20đ):
+  + Cán bộ lớp/Đoàn/Hội (tối đa 4đ/HK): Trách nhiệm/tín nhiệm (<=2đ) + Kỹ năng/hiệu quả (<=2đ).
+  + Hỗ trợ tích cực HĐ Khoa/Trường (Lãnh đạo khoa ghi nhận): <=5đ/HK.
+  + Xếp loại Đoàn viên: Hoàn thành xuất sắc (3đ) | Hoàn thành tốt (2đ) | Hoàn thành (1đ).
+  + Khen thưởng NCKH/cuộc thi/khởi nghiệp/sáng kiến: Trường/xã/phường (8đ), Tỉnh/TP (9đ), TW/Bộ/Ngành (10đ).
 
 ---
 ## KHỐI 8: NỘP HỒ SƠ XÉT TỐT NGHIỆP
@@ -164,46 +184,57 @@ Hỏi: Hồ sơ, điều kiện và nơi nộp hồ sơ xét tốt nghiệp như
 - Điều kiện: Đủ môn theo CTĐT (không môn nào dưới 5 điểm), hoàn thành môn bắt buộc & tự chọn, đóng đủ học phí, không còn đăng ký môn khi gửi đơn, đạt chuẩn đầu ra Tin học & Ngoại ngữ, đủ hồ sơ SV và trả hết giáo trình đã mượn (nếu có).
 
 ---
-## KHỐI 9: NGÀNH ĐÀO TẠO & CHẾ ĐỘ GIẢM HỌC PHÍ (THÔNG TƯ 117/2026/TT-BGDĐT)
-# HITC - 29 CHUYÊN NGÀNH CAO ĐẲNG CHÍNH QUY 2026
-Căn cứ: QĐ 1050/QĐ-CĐCT (17/12/2026) & Thông tư 117/2026/TT-BGDĐT.
+## KHỐI 9: DANH MỤC 29 NGÀNH ĐÀO TẠO CAO ĐẲNG, MÃ NGÀNH & ƯU ĐÃI GIẢM HỌC PHÍ
+Căn cứ: Quyết định 1050/QĐ-CĐCT (17/12/2026), Thông tư 77/2026/TT-BGDĐT (hiệu lực từ 01/12/2026) & Thông tư 117/2026/TT-BGDĐT (hiệu lực từ 08/02/2027).
 Trang chủ tuyển sinh: https://tuyensinh.hitc.edu.vn/ | Trang tổng hợp các khối ngành: https://tuyensinh.hitc.edu.vn/khoi-nganh
-Quy tắc: Chỉ dùng dữ liệu này để trả lời. Tổng: 29 ngành (14 giảm 70%, 15 không giảm). Khi sinh viên hỏi về ngành, hãy cung cấp kèm link giới thiệu tương ứng.
+Quy định chuyển tiếp:
+- HITC CHỈ đào tạo trình độ Cao đẳng (29 ngành).
+- Các lớp tuyển sinh trước ngày 01/12/2026 tiếp tục đào tạo & cấp bằng theo mã/tên ngành cũ (Thông tư 26/2020/TT-BLĐTBXH). Các khóa tuyển sinh từ năm 2027 áp dụng mã/tên mới theo QĐ 1050/QĐ-CĐCT.
+- Các khóa tuyển sinh trước ngày 08/02/2027 tiếp tục áp dụng chế độ giảm học phí theo TT 05/2023/TT-BLĐTBXH & TT 37/2017/TT-BLĐTBXH.
+- Tổng số: 29 ngành đào tạo trình độ Cao đẳng (12 ngành giảm 70% học phí | 17 ngành không giảm học phí theo TT 117/2026/TT-BGDĐT).
+Từ khóa: ngành đào tạo, mã ngành, đổi mã ngành, đổi tên ngành, giảm học phí, ưu đãi học phí, miễn giảm học phí, thông tư 117, thông tư 77, qđ 1050, học phí các ngành.
 
-## GIẢM 70% HỌC PHÍ (14 ngành - Phụ lục I & II)
-Định dạng: Mã | Tên ngành | Link giới thiệu | Lưu ý
-510201 | Công nghệ kỹ thuật cơ khí | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-co-khi.html
-510212 | Công nghệ chế tạo máy | https://tuyensinh.hitc.edu.vn/cong-nghe-che-tao-may.html
-510205 | Công nghệ kỹ thuật ô tô | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-o-to.html
-510206 | Công nghệ kỹ thuật nhiệt | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-nhiet.html
-510301 | Công nghệ kỹ thuật điện, điện tử | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-dien-dien-tu.html
-510304 | Công nghệ kỹ thuật cơ điện tử | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-co-dien-tu.html
-510303 | Công nghệ kỹ thuật điều khiển và tự động hóa | https://tuyensinh.hitc.edu.vn/cnkt-dieu-khien-va-tu-dong-hoa.html
-510312 | Công nghệ kỹ thuật điện tử, truyền thông | https://tuyensinh.hitc.edu.vn/cnkt-dien-tu-truyen-thong.html | Phụ lục II, liên hệ Phòng Tuyển sinh
-520227 | Điện công nghiệp | https://tuyensinh.hitc.edu.vn/dien-cong-nghiep.html
-520205 | Kỹ thuật máy lạnh và điều hòa không khí | https://tuyensinh.hitc.edu.vn/ky-thuat-may-lanh-va-dieu-hoa-khong-khi.html
-540101 | Công nghệ thực phẩm | https://tuyensinh.hitc.edu.vn/cong-nghe-thuc-pham.html | Phụ lục I & II
-540204 | Công nghệ may | https://tuyensinh.hitc.edu.vn/cong-nghe-may.html
-540206 | Công nghệ da giày | https://tuyensinh.hitc.edu.vn/cong-nghe-da-giay.html
-810103 | Hướng dẫn du lịch | https://tuyensinh.hitc.edu.vn/huong-dan-du-lich.html
+### Quy tắc trả lời cho AI:
+1. Khi sinh viên hỏi về một ngành bất kỳ, hãy trả lời rõ: Tên ngành mới, Mã ngành mới, Trạng thái giảm học phí (CÓ 70% hoặc KHÔNG), Mã/Tên cũ (nếu có thay đổi), và đính kèm Link giới thiệu.
+2. Khi sinh viên hỏi "Ngành nào được giảm học phí?", hãy liệt kê chính xác danh sách 12 ngành mục A bên dưới.
 
-## KHÔNG GIẢM HỌC PHÍ (15 ngành)
-Định dạng: Mã | Tên ngành | Link giới thiệu | Lưu ý
-210403 | Thiết kế đồ họa | https://tuyensinh.hitc.edu.vn/thiet-ke-do-hoa.html
-210404 | Thiết kế thời trang | https://tuyensinh.hitc.edu.vn/thiet-ke-thoi-trang.html
-220201 | Ngôn ngữ Anh | https://tuyensinh.hitc.edu.vn/tieng-anh.html
-220210 | Ngôn ngữ Hàn Quốc | https://tuyensinh.hitc.edu.vn/khoi-nganh-ngoai-ngu.html (trang danh mục Khối Ngoại ngữ)
-220204 | Ngôn ngữ Trung Quốc | https://tuyensinh.hitc.edu.vn/tieng-trung-quoc.html
-340123 | Logistics và quản lý chuỗi cung ứng | https://tuyensinh.hitc.edu.vn/logistics.html
-340122 | Thương mại điện tử | https://tuyensinh.hitc.edu.vn/thuong-mai-dien-tu.html
-340102 | Kinh doanh xuất nhập khẩu | https://tuyensinh.hitc.edu.vn/kinh-doanh-xuat-nhap-khau.html
-340201 | Tài chính - Ngân hàng | https://tuyensinh.hitc.edu.vn/tai-chinh-ngan-hang.html
-340301 | Kế toán | https://tuyensinh.hitc.edu.vn/ke-toan.html
-340445 | Quản trị kinh doanh | https://qtkd.hitu.edu.vn (Website Khoa QTKD) hoặc https://tuyensinh.hitc.edu.vn/khoi-nganh
-480102 | Mạng máy tính và truyền thông dữ liệu | https://tuyensinh.hitc.edu.vn/truyen-thong-va-mang-may-tinh.html
-480201 | Công nghệ thông tin | https://tuyensinh.hitc.edu.vn/cong-nghe-thong-tin.html
-810201 | Quản trị khách sạn | https://tuyensinh.hitc.edu.vn/quan-tri-khach-san.html
-810202 | Quản trị nhà hàng và dịch vụ ăn uống | https://tuyensinh.hitc.edu.vn/quan-tri-nha-hang-va-dich-vu-an-uong.html | Phụ lục II, liên hệ Phòng Tuyển sinh
+### A. NHÓM 12 NGÀNH CAO ĐẲNG ĐƯỢC GIẢM 70% HỌC PHÍ (Theo Thông tư 117/2026/TT-BGDĐT)
+Định dạng: Mã mới | Tên ngành mới | Ưu đãi | Mã/Tên cũ (trước 01/12/2026) | Link giới thiệu | Ghi chú
+- 510201 | Công nghệ kỹ thuật cơ khí | GIẢM 70% | Giữ nguyên | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-co-khi.html | Phụ lục I & II
+- 510212 | Công nghệ chế tạo máy | GIẢM 70% | Giữ nguyên | https://tuyensinh.hitc.edu.vn/cong-nghe-che-tao-may.html | Phụ lục I
+- 510205 | Công nghệ kỹ thuật ô tô | GIẢM 70% | Cũ: 510202 (CNKT ô tô) & 510216 (Công nghệ ô tô) | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-o-to.html | Phụ lục I
+- 510206 | Công nghệ kỹ thuật nhiệt | GIẢM 70% | Cũ: 510211 - Công nghệ kỹ thuật nhiệt | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-nhiet.html | Phụ lục I
+- 510301 | Công nghệ kỹ thuật điện, điện tử | GIẢM 70% | Cũ: 510303 - Công nghệ kỹ thuật điện, điện tử | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-dien-dien-tu.html | Phụ lục I
+- 510312 | Công nghệ kỹ thuật điện tử, truyền thông | GIẢM 70% | Cũ: 510312 (CNKT điện tử, truyền thông & CNKT điện tử - viễn thông) | https://tuyensinh.hitc.edu.vn/cnkt-dien-tu-truyen-thong.html | Phụ lục II (khó tuyển sinh)
+- 520227 | Điện công nghiệp | GIẢM 70% | Giữ nguyên | https://tuyensinh.hitc.edu.vn/dien-cong-nghiep.html | Phụ lục I
+- 520205 | Kỹ thuật máy lạnh và điều hòa không khí | GIẢM 70% | Giữ nguyên | https://tuyensinh.hitc.edu.vn/ky-thuat-may-lanh-va-dieu-hoa-khong-khi.html | Phụ lục I
+- 540101 | Công nghệ thực phẩm | GIẢM 70% | Cũ: 540103 - Công nghệ thực phẩm | https://tuyensinh.hitc.edu.vn/cong-nghe-thuc-pham.html | Phụ lục I & II
+- 540204 | Công nghệ may | GIẢM 70% | Giữ nguyên | https://tuyensinh.hitc.edu.vn/cong-nghe-may.html | Phụ lục I
+- 810103 | Hướng dẫn du lịch | GIẢM 70% | Giữ nguyên | https://tuyensinh.hitc.edu.vn/huong-dan-du-lich.html | Phụ lục I
+- 810202 | Quản trị nhà hàng và dịch vụ ăn uống | GIẢM 70% | Cũ: 810205 (QT nhà hàng & DV ăn uống / Nghiệp vụ nhà hàng, khách sạn) | https://tuyensinh.hitc.edu.vn/quan-tri-nha-hang-va-dich-vu-an-uong.html | Phụ lục II (khó tuyển sinh)
+
+### B. NHÓM 17 NGÀNH CAO ĐẲNG KHÔNG GIẢM HỌC PHÍ (Theo Thông tư 117/2026/TT-BGDĐT)
+Định dạng: Mã mới | Tên ngành mới | Ưu đãi | Mã/Tên cũ (trước 01/12/2026) | Link giới thiệu | Ghi chú
+- 210403 | Thiết kế đồ họa | KHÔNG GIẢM | Cũ: 210402 - Thiết kế đồ họa | https://tuyensinh.hitc.edu.vn/thiet-ke-do-hoa.html | Không áp dụng giảm học phí cho trình độ Cao đẳng
+- 210404 | Thiết kế thời trang | KHÔNG GIẢM | Cũ: 540206 - Thiết kế thời trang | https://tuyensinh.hitc.edu.vn/thiet-ke-thoi-trang.html | Chuyển từ nhóm 5402 sang 2104
+- 220201 | Ngôn ngữ Anh | KHÔNG GIẢM | Cũ: 220206 - Tiếng Anh | https://tuyensinh.hitc.edu.vn/tieng-anh.html |
+- 220210 | Ngôn ngữ Hàn Quốc | KHÔNG GIẢM | Cũ: 220211 - Tiếng Hàn Quốc | https://tuyensinh.hitc.edu.vn/khoi-nganh-ngoai-ngu.html | Trang danh mục Khối Ngoại ngữ
+- 220204 | Ngôn ngữ Trung Quốc | KHÔNG GIẢM | Cũ: 220209 - Tiếng Trung Quốc | https://tuyensinh.hitc.edu.vn/tieng-trung-quoc.html |
+- 340123 | Logistics và quản lý chuỗi cung ứng | KHÔNG GIẢM | Cũ: 340113 - Logistics | https://tuyensinh.hitc.edu.vn/logistics.html |
+- 340122 | Thương mại điện tử | KHÔNG GIẢM | Giữ nguyên | https://tuyensinh.hitc.edu.vn/thuong-mai-dien-tu.html |
+- 340102 | Kinh doanh xuất nhập khẩu | KHÔNG GIẢM | Giữ nguyên | https://tuyensinh.hitc.edu.vn/kinh-doanh-xuat-nhap-khau.html |
+- 340201 | Tài chính - Ngân hàng | KHÔNG GIẢM | Cũ: 340202 - Tài chính - Ngân hàng | https://tuyensinh.hitc.edu.vn/tai-chinh-ngan-hang.html |
+- 340301 | Kế toán | KHÔNG GIẢM | Giữ nguyên | https://tuyensinh.hitc.edu.vn/ke-toan.html |
+- 340445 | Quản trị kinh doanh | KHÔNG GIẢM | Cũ: 340404 - Quản trị kinh doanh | https://qtkd.hitu.edu.vn | Website Khoa QTKD hoặc https://tuyensinh.hitc.edu.vn/khoi-nganh
+- 480102 | Mạng máy tính và truyền thông dữ liệu | KHÔNG GIẢM | Cũ: 480104 - Truyền thông và mạng máy tính | https://tuyensinh.hitc.edu.vn/truyen-thong-va-mang-may-tinh.html |
+- 480201 | Công nghệ thông tin | KHÔNG GIẢM | Cũ: 480201 (CNTT) & 480202 (CNTT - ứng dụng phần mềm) | https://tuyensinh.hitc.edu.vn/cong-nghe-thong-tin.html |
+- 510304 | Công nghệ kỹ thuật cơ điện tử | KHÔNG GIẢM | Giữ nguyên | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-co-dien-tu.html | Không có trong PL I/II (PL I chỉ có mã 520263 - Cơ điện tử)
+- 510303 | Công nghệ kỹ thuật điều khiển và tự động hóa | KHÔNG GIẢM | Cũ: 510303 (CNKT điều khiển & tự động hóa) & 510305 (CNKT điều khiển tự động) | https://tuyensinh.hitc.edu.vn/cnkt-dieu-khien-va-tu-dong-hoa.html | Không có trong PL I/II
+- 540206 | Công nghệ da giày | KHÔNG GIẢM | Cũ: 540210 - Công nghệ da giày | https://tuyensinh.hitc.edu.vn/cong-nghe-da-giay.html | Không có trong PL I/II (nhóm 5402 chỉ có 540204 & 540205)
+- 810201 | Quản trị khách sạn | KHÔNG GIẢM | Giữ nguyên | https://tuyensinh.hitc.edu.vn/quan-tri-khach-san.html |
+
+### C. CẤU TRÚC MÃ NGÀNH CAO ĐẲNG (THEO THÔNG TƯ 77/2026/TT-BGDĐT)
+- Mã ngành trình độ Cao đẳng gồm 06 chữ số (2 số đầu: lĩnh vực; 2 số giữa: nhóm ngành; 2 số cuối: ngành/nghề).
 
 ---
 ## KHỐI 10: CHƯƠNG TRÌNH ĐÀO TẠO CÁC NGÀNH
@@ -243,7 +274,7 @@ K47 | CNKT Điện Tử - Truyền thông | https://drive.google.com/file/d/19uM
 - Thành lập: 1976 | Tên đầu tiên: Trường Nghiệp vụ Kỹ thuật Công nghiệp nhẹ | Trực thuộc: Bộ Công nghiệp nhẹ | Bậc đào tạo ban đầu: Trung cấp chuyên nghiệp, Công nhân kỹ thuật, đào tạo & bồi dưỡng cán bộ quản lý ngành Công nghiệp nhẹ.
 - 1991: Đổi tên thành Trường Kinh tế Kỹ thuật Công nghiệp nhẹ Thủ Đức (trực thuộc Bộ Công nghiệp nhẹ).
 - 2000: Nâng cấp lên Cao đẳng, đổi tên thành Trường Cao đẳng Kinh tế Kỹ thuật Công nghiệp II (trực thuộc Bộ Công nghiệp) | Bậc đào tạo: Trung cấp, Cao đẳng, Cao đẳng Liên thông.
-- 2009: Đổi tên thành Trường Cao đẳng Công Thương TP.HCM (HITC) | Số lần đổi tên đến nay: 3 lần | Cơ quan chủ quản hiện nay: Bộ Công Thương | Trình độ đào tạo hiện nay: Cao đẳng.
+- 2009: Đổi tên thành Trường Cao đẳng Công Thương TP.HCM (HITC) | Số lần đổi tên đến nay: 3 lần | Cơ quan chủ quản hiện nay: Bộ Công Thương | Trình độ đào tạo hiện nay: CHỈ đào tạo trình độ Cao đẳng.
 - Cơ quan quản lý về đào tạo qua các giai đoạn: Khi mới thành lập = Bộ Đại học và Trung học Chuyên nghiệp | Khi nâng cấp lên Cao đẳng = Bộ Giáo dục và Đào tạo | Giai đoạn đại dịch COVID-19 = Bộ Lao động - Thương binh và Xã hội.
 - Xưởng sản xuất từng có: Xưởng bia, Xưởng nhuộm, Xưởng dệt.
 - Logo: màu chủ đạo Xanh dương và Trắng | Triết lý giáo dục: Kỹ năng – Tay nghề – Sáng tạo – Hội nhập.
@@ -264,6 +295,7 @@ K47 | CNKT Điện Tử - Truyền thông | https://drive.google.com/file/d/19uM
 - Hiệu trưởng khi nâng cấp thành Trường Cao đẳng (cũng là Hiệu trưởng nữ duy nhất đến nay): Cô Phạm Thị Khánh.
 - Hiệu trưởng đầu tiên của Trường Cao đẳng Công Thương TP.HCM: Thầy Lê Thanh Bình.
 - Hiệu trưởng hiện tại của Trường Cao đẳng Công Thương TP.HCM: Thầy Bùi Mạnh Tuân.
+
 [Tổ chức, Quy mô đào tạo & Nhân sự]
 - Tổng số đơn vị (khoa, phòng, trung tâm, cơ sở): 21 đơn vị (gồm 10 khoa [trong đó 8 khoa chuyên ngành] và 10 phòng/trung tâm).
 - Số viên chức, người lao động: ~350 người | Lưu lượng SV Cao đẳng chính quy: ~10.000 SV.
@@ -372,111 +404,7 @@ Từ khóa: quy chế đào tạo, 1136, giờ học, tiết học, thời gian 
 
 ---
 ## KHỐI 13: QUY CHẾ CÔNG TÁC SINH VIÊN (QĐ 924/QĐ-CĐCT, 09/11/2026)
-Hiệu lực: Từ 09/11/2026 (thay thế QĐ 520/QĐ-CĐCT năm 2019). Áp dụng Thông tư 40/2026/TT-BGDĐT.
-Từ khóa: quy chế công tác sinh viên, 924, quyền sinh viên, nghĩa vụ sinh viên, hành vi bị cấm, kỷ luật sinh viên, khiển trách, cảnh cáo, đình chỉ, buộc thôi học, thời hiệu kỷ luật, xóa kỷ luật, nội trú, ngoại trú.
-
-* Quyền & Nghĩa vụ chính:
-- Quyền: Chọn chương trình phù hợp, được tư vấn tâm lý/hỗ trợ việc làm, hưởng chế độ chính sách, đánh giá chất lượng đào tạo, bảo vệ dữ liệu cá nhân, nhận tiền công khi làm việc/tạo sản phẩm tại doanh nghiệp theo thỏa thuận.
-- Nhiệm vụ: Học tập/rèn luyện, tôn trọng thầy cô, đóng học phí/BHYT đúng hạn, hoàn trả vốn vay tín dụng (nếu có), bảo vệ tài sản trường/doanh nghiệp, cập nhật kịp thời thông tin cá nhân & nơi cư trú.
-
-* Hành vi sinh viên KHÔNG được làm (Điều 4):
-- Gian lận học tập/thi cử (quay cóp, thi/học/thực tập/trực hộ, làm hộ đồ án/tiểu luận).
-- Gian lận hồ sơ hưởng chế độ chính sách.
-- Hút thuốc, uống rượu bia, say xỉn khi đến trường/lớp.
-- Xúc phạm danh dự/nhân phẩm/thân thể người khác; đánh bạc; đua xe; ma túy/vũ khí/chất nổ; tụ tập biểu tình trái phép.
-- Đăng tải/chia sẻ nội dung dung tục, bạo lực, xuyên tạc, vu khống, xâm phạm an ninh quốc gia trên mạng.
-- Tự ý tổ chức hoạt động mang danh nghĩa trường khi chưa được phép.
-
-* Các mức & Thời hiệu kỷ luật (Điều 18–23):
-- 4 mức độ vi phạm -> 4 hình thức kỷ luật:
-  1. Khiển trách: Mức độ 1 (phạm vi 1 lớp).
-  2. Cảnh cáo: Tái phạm khiển trách HOẶC mức độ 2 (nhiều lớp/khoa).
-  3. Đình chỉ học tập có thời hạn (tối đa 12 tháng/1 năm học): Tái phạm cảnh cáo HOẶC mức độ 3 (ngoài trường, ảnh hưởng uy tín trường).
-  4. Buộc thôi học: Tái phạm đình chỉ HOẶC mức độ 4 (đặc biệt nghiêm trọng, toàn xã hội).
-- Thời hiệu xử lý kỷ luật: 12 tháng (đối với lỗi Khiển trách); KHÔNG áp dụng thời hiệu (từ Cảnh cáo trở lên).
-- Thời hạn chấm dứt hiệu lực quyết định kỷ luật (nếu không tái phạm): Sau 3 tháng (Khiển trách); sau 6 tháng (Cảnh cáo). Nếu đã chấp hành 1/3 thời hạn và có thành tích được công nhận -> Hội đồng xét chấm dứt trước hạn.
-- Trình tự: Bản tự kiểm điểm -> Họp lớp (CVHT) -> Khoa đề xuất -> P. CT HSSV báo cáo Hiệu trưởng lập Hội đồng kỷ luật -> Bỏ phiếu kín. (Trường hợp chứng cứ rõ ràng, không phức tạp, mức nhẹ hơn đình chỉ thì Hiệu trưởng được ra quyết định trực tiếp không cần qua quy trình đầy đủ).
-- Lưu ý: Trách nhiệm công bố TKB chính thức để tính hạn học phí thuộc P. QLĐT; cập nhật danh sách nợ học phí lên phần mềm làm căn cứ chấm điểm rèn luyện thuộc P. TCKT.
-
-
----
-## KHỐI 14: KÝ TÚC XÁ - NỘI QUY PHÒNG Ở & PHÍ NỘI TRÚ (QĐ 78/QĐ-CĐCT, 12/02/2025)
-Từ khóa: ký túc xá, ktx, phí ktx, giá phòng ktx, nội trú, nội quy phòng ở, khu A, khu B, khu C, khu D, tiền điện nước ktx, đun nấu, gửi đồ hè, 78/qđ-cđct.
-
-* Mức phí nội trú năm học 2025–2026 (áp dụng 01/09/2025 – 31/08/2026):
-- Khu A (3 tầng), Khu B (5 tầng), Khu C (5 tầng): 350.000đ/tháng/SV.
-- Khu D (9 tầng): 450.000đ/tháng/SV.
-- Cách thu: Đóng 1 lần/năm, thu 10 tháng/năm/SV (miễn 2 tháng nghỉ hè & Tết Nguyên đán).
-
-* Nội quy phòng ở (Phòng Quản lý KTX):
-- Điều 1 (Lưu trú): Có biên lai đóng lệ phí, ở đúng tên/lớp/khóa/phòng được bố trí; cấm tự ý chuyển phòng hoặc chuyển nhượng chỗ ở khi chưa được P. QLKTX đồng ý; chuyển ra ngoại trú phải báo cán bộ quản lý KTX.
-- Điều 2 (Cơ sở vật chất & Điện nước): Cấm đưa xe đạp vào phòng, đun nấu/dùng vật dụng tự chế, treo rèm, mắc võng. Dùng điện nước tiết kiệm, đóng đủ tiền hàng tháng, bảo quản tài sản phòng. Sự cố chập cháy điện/tắc cống phải báo ngay cán bộ trực KTX và tự chịu phí sửa chữa (cấm tự ý gọi thợ vào phòng).
-- Điều 3 (An ninh, Vệ sinh & Tệ nạn): Cấm uống rượu bia, gây ồn ào; giữ phòng và công trình phụ sạch sẽ, đổ rác đúng nơi quy định. Cấm tự ý đưa người ngoài vào phòng (người nhà/bạn bè lưu trú phải xin phép cán bộ KTX). Tự bảo quản tư trang. Cấm đánh bài, mại dâm, ma túy, chất cháy nổ, mang động vật vào phòng. Tắt đèn/khóa cửa khi ngủ; về hè gửi đồ tại kho KTX (không để tư trang tại phòng) và bàn giao phòng phục vụ tuyển sinh.
-- Điều 4 (Đánh giá & Xử lý): Xây dựng phòng ở kiểu mẫu 4 tốt (Vệ sinh tốt – Đoàn kết tốt – Học tập tốt – Chấp hành nội quy tốt). Thực hiện tốt được ở tiếp; vi phạm sẽ không được ở KTX và bị xem xét kỷ luật tùy mức độ.
-
-
-## KHỐI 15: TUYỂN SINH LIÊN THÔNG ĐẠI HỌC 2026 (XÉT TUYỂN QUANH NĂM)
-Nguồn: Phòng QLKH & HTĐT (Phòng B12) | Cập nhật: 24/12/2026
-Từ khóa: liên thông đại học, lien thong dai hoc, 2026, văn bằng 2, vừa làm vừa học, đào tạo từ xa, hợp tác đào tạo, phòng b12, qlkh, ueh, hcmute, đại học công nghệ kỹ thuật, sư phạm kỹ thuật, uth, iuh, ou, ufm, dttx, zalo liên thông.
-Hình thức: Vừa làm vừa học (VLVH) và Đào tạo từ xa (ĐTTX).
-
-- 1. ĐH Kinh tế TP.HCM (UEH): Kế toán, Quản trị kinh doanh.
-- 2. ĐH Công nghệ Kỹ thuật TP.HCM (ĐH Sư phạm Kỹ thuật TP.HCM cũ - HCMUTE):
-  + Từ xa: CNKT Điện - Điện tử, Công nghệ chế tạo máy, CNKT Ô tô, CNKT Nhiệt, CNTT, Công nghệ May, Kế toán.
-  + VLVH: CNKT Điện - Điện tử, CNKT Cơ điện tử, Công nghệ chế tạo máy, CNKT Điện tử – Viễn thông, CNKT Ô tô, CNTT, CNKT Điều khiển & Tự động hóa, CNKT Nhiệt, Kế toán.
-- 3. ĐH Giao thông Vận tải TP.HCM (UTH): CNTT, Logistics & QL chuỗi cung ứng, Điện công nghiệp, Kỹ thuật điện tử – viễn thông, Tự động hóa công nghiệp, Cơ khí ô tô.
-- 4. ĐH Công nghiệp TP.HCM (IUH): CNKT Điện - Điện tử, CNKT Điện tử – Viễn thông, CNKT Cơ khí, CNKT Cơ điện tử, CNKT Ô tô, CNKT Nhiệt, Công nghệ dệt may, CNTT, Công nghệ thực phẩm, Kế toán, Tài chính – Ngân hàng, Quản trị kinh doanh, Quản trị dịch vụ Du lịch & Lữ hành, Thương mại điện tử, Ngôn ngữ Anh.
-- 5. ĐH Mở TP.HCM (OU - Từ xa truyền thống): Quản trị kinh doanh, Kinh doanh quốc tế, Marketing, Kế toán, Logistics & QL chuỗi cung ứng, Tài chính – Ngân hàng, Ngôn ngữ Anh, CNTT, Du lịch.
-- 6. ĐH Tài chính – Marketing (UFM - VLVH & ĐTTX): Quản trị kinh doanh, Kế toán, Tài chính – Ngân hàng.
-
-- Liên hệ tư vấn (Phòng QLKH & HTĐT - Phòng B12, số 20 Tăng Nhơn Phú, P. Phước Long, TP.HCM):
-  + Hotline: 0902 66 88 27 | Email: smac@hitc.edu.vn
-  + Zalo tư vấn: https://zalo.me/tslienthonghitc
-  + Website: https://dttx.hitu.edu.vn/
-  + Fanpage: https://www.facebook.com/TuyenSinhLienThong.CongThuong/
-
-
----
-## KHỐI 16: ĐÁNH GIÁ KẾT QUẢ RÈN LUYỆN SINH VIÊN (QĐ 925/QĐ-CĐCT, 11/2026)
-Áp dụng: SV CĐ chính quy tín chỉ (TC áp dụng tương tự). Thay thế QĐ 145/QĐ-CĐCT (05/03/2025). Căn cứ: TT 40/2026/TT-BGDĐT & QĐ 924/QĐ-CĐCT.
-Từ khóa: điểm rèn luyện, đrl, 925, đánh giá rèn luyện, khung điểm, trừ điểm, cộng điểm, xếp loại rèn luyện, khiếu nại đrl, phụ lục 1, công tác xã hội, hoạt động ngoại khóa, phòng chống tệ nạn, hiến máu, nckh.
-
-* Phân loại & Quy tắc chung (Điều 6–10):
-- Thang 100 điểm | 5 loại: Xuất sắc (90–100) | Tốt (80–<90) | Khá (70–<80) | Trung bình (50–<70) | Yếu (<50).
-- Giới hạn do kỷ luật: Khiển trách -> tối đa Khá; từ Cảnh cáo trở lên -> tối đa Trung bình; Đình chỉ -> không đánh giá trong thời gian đình chỉ; Buộc thôi học -> không đánh giá.
-- Trường hợp khác: Bảo lưu/tạm nghỉ được bảo lưu ĐRL, học lại đánh giá tiếp; học song song 2 CT đánh giá tại CT1 (tham khảo CT2); chuyển trường bảo lưu ĐRL cũ; trao đổi nước ngoài (>=1/2 HK) quy đổi theo trường.
-- Quy trình (6 bước): Chuẩn bị -> SV tự đánh giá online/giấy (không làm đúng hạn = 0đ, trừ bất khả kháng) -> Họp lớp với CVHT (cần >1/2 đồng ý) -> Hội đồng cấp Khoa -> Hội đồng cấp Trường -> Hiệu trưởng ra QĐ.
-- Tính điểm: HK (tổng điểm các mục); Năm học (TBC 2 HK); Toàn khóa (TBC các năm).
-- Quyền khiếu nại: Thông báo kết quả ít nhất 15 ngày trước khi ra QĐ; không đồng ý kiến nghị Phòng CT HSSV.
-- Lưu ý: Dùng xét học bổng, khen thưởng, ghi vào bảng điểm tốt nghiệp. Cùng 1 hoạt động nhiều cấp chỉ tính 1 cấp cao nhất. Chỉ tính hoạt động của khoa mình (trừ liên kết/toàn trường). Hoạt động ngoài trường gửi minh chứng cho BCH Đoàn trường cập nhật trước khi đánh giá.
-
-* Khung điểm chi tiết & Cộng/Trừ (Phụ lục 1):
-- I. Chấp hành pháp luật & nội quy (tối đa 25đ, mặc định 25đ, tổng trừ <=25đ):
-  + Trừ: Vi phạm pháp luật bị gửi văn bản về trường (-20đ/lần); Kỷ luật Cảnh cáo (-15đ/lần); Kỷ luật Khiển trách (-10đ/lần); Lập biên bản chưa đến mức kỷ luật (-5đ/lần); Trễ hạn đóng học phí / BHYT bắt buộc / Khám sức khỏe (-5đ/lần); Vắng sinh hoạt Đoàn/Đảng không lý do (-5đ/lần); Uống rượu bia/hút thuốc trong khuôn viên trường bị lập biên bản (-5đ/lần).
-- II. Tinh thần & thái độ học tập (tối đa 20đ, tổng trừ <=20đ):
-  + Chuyên cần: 100% (10đ) | 90%–<100% (9đ) | 80%–<90% (8đ) | <80% (0đ).
-  + Kết quả học tập: Xuất sắc (8đ) | Giỏi (7đ) | Khá (6đ) | TB (5đ) | Yếu/kém (0đ).
-  + NCKH/khởi nghiệp/thi tay nghề/Olympic/học thuật: Cấp Trường (4đ), Khoa (2đ).
-  + Bài viết đăng báo/tạp chí/kỷ yếu/tham luận: Cấp Trường (4đ/bài), Khoa (2đ/bài).
-  + Dự hội thảo/tọa đàm/kỹ năng/học thuật: 2đ/buổi.
-  + Vượt khó/tăng hạng TBC so với HK trước (hoặc giữ mức Giỏi trở lên): +2đ (không áp dụng HK1 năm nhất).
-  + Trừ: Vắng sinh hoạt lớp có lý do (-2đ/lần), không lý do (-5đ/lần). Vi phạm thi giữa/cuối kỳ: Khiển trách (-10đ/lần), Cảnh cáo (-15đ/lần), Đình chỉ (-20đ/lần).
-- III. Hoạt động chính trị - xã hội, văn hóa, thể thao, phòng chống tệ nạn (tối đa 20đ):
-  + Viết bài/biểu diễn/thi đấu chính trị, văn nghệ, thể thao, khai giảng: Trường (4đ/HĐ), Khoa (2đ/HĐ). Hỗ trợ/cổ vũ: Trường (2đ), Khoa (1đ).
-  + Tình nguyện/CTXH (hiến máu, mùa hè xanh, xuân tình nguyện, vệ sinh, quyên góp): 2đ/HĐ.
-  + Tuyên truyền phòng chống tệ nạn / giữ ANTT KTX hoặc nơi cư trú: 2đ/HĐ.
-- IV. Trách nhiệm công dân trong quan hệ cộng đồng (tối đa 15đ):
-  + Tổ chức/viết bài/báo cáo/lan tỏa tuyên truyền pháp luật, chủ trương: 3đ/lần. Hỗ trợ/cổ vũ: 2đ/lần.
-  + Hoạt động xã hội được khen thưởng: Trường/xã/phường (6đ), Tỉnh/TP (7đ), Trung ương (8đ).
-- V. Cán bộ lớp, đoàn thể & thành tích xuất sắc (tối đa 20đ):
-  + Cán bộ lớp/Đoàn/Hội (tối đa 4đ/HK): Trách nhiệm/tín nhiệm (<=2đ) + Kỹ năng/hiệu quả (<=2đ).
-  + Hỗ trợ tích cực HĐ Khoa/Trường (Lãnh đạo khoa ghi nhận): <=5đ/HK.
-  + Xếp loại Đoàn viên: Hoàn thành xuất sắc (3đ) | Hoàn thành tốt (2đ) | Hoàn thành (1đ).
-  + Khen thưởng NCKH/cuộc thi/khởi nghiệp/sáng kiến: Trường/xã/phường (8đ), Tỉnh/TP (9đ), TW/Bộ/Ngành (10đ).
-
----
-## KHỐI 17: QUY CHẾ CÔNG TÁC SINH VIÊN (QĐ 924/QĐ-CĐCT, 09/11/2026)
-Hiệu lực: 09/11/2026 (thay thế QĐ 520/QĐ-CĐCT năm 2019). Căn cứ: TT 40/2026/TT-BGDĐT.
+Hiệu lực: Từ 09/11/2026 (thay thế QĐ 520/QĐ-CĐCT năm 2019). Căn cứ: TT 40/2026/TT-BGDĐT.
 Từ khóa: quy chế công tác sinh viên, 924, quyền sinh viên, nghĩa vụ sinh viên, hành vi bị cấm, kỷ luật sinh viên, khiển trách, cảnh cáo, đình chỉ, buộc thôi học, thời hiệu kỷ luật, xóa kỷ luật, nội trú, ngoại trú.
 
 * Quyền & Nghĩa vụ chính (Điều 3):
@@ -501,4 +429,39 @@ Từ khóa: quy chế công tác sinh viên, 924, quyền sinh viên, nghĩa v�
 - Thời hạn chấm dứt hiệu lực QĐ kỷ luật (nếu không tái phạm): Sau 3 tháng (Khiển trách); sau 6 tháng (Cảnh cáo). Đã chấp hành 1/3 thời hạn + có thành tích được công nhận -> Hội đồng xét chấm dứt trước hạn.
 - Trình tự: Tự kiểm điểm -> Họp lớp (CVHT) -> Khoa đề xuất -> P. CT HSSV báo Hiệu trưởng lập Hội đồng kỷ luật -> Bỏ phiếu kín. (Chứng cứ rõ ràng, không phức tạp, mức nhẹ hơn đình chỉ thì Hiệu trưởng được ra QĐ trực tiếp).
 - Phối hợp: P. QLĐT công bố TKB chính thức (mốc tính hạn học phí) & cập nhật điểm học tập; P. TCKT cập nhật danh sách nợ học phí lên phần mềm làm căn cứ chấm ĐRL.
-  
+
+---
+## KHỐI 14: KÝ TÚC XÁ - NỘI QUY PHÒNG Ở & PHÍ NỘI TRÚ (QĐ 78/QĐ-CĐCT, 12/02/2025)
+Từ khóa: ký túc xá, ktx, phí ktx, giá phòng ktx, nội trú, nội quy phòng ở, khu A, khu B, khu C, khu D, tiền điện nước ktx, đun nấu, gửi đồ hè, 78/qđ-cđct.
+
+* Mức phí nội trú năm học 2025–2026 (áp dụng 01/09/2025 – 31/08/2026):
+- Khu A (3 tầng), Khu B (5 tầng), Khu C (5 tầng): 350.000đ/tháng/SV.
+- Khu D (9 tầng): 450.000đ/tháng/SV.
+- Cách thu: Đóng 1 lần/năm, thu 10 tháng/năm/SV (miễn 2 tháng nghỉ hè & Tết Nguyên đán).
+
+* Nội quy phòng ở (Phòng Quản lý KTX):
+- Điều 1 (Lưu trú): Có biên lai đóng lệ phí, ở đúng tên/lớp/khóa/phòng được bố trí; cấm tự ý chuyển phòng hoặc chuyển nhượng chỗ ở khi chưa được P. QLKTX đồng ý; chuyển ra ngoại trú phải báo cán bộ quản lý KTX.
+- Điều 2 (Cơ sở vật chất & Điện nước): Cấm đưa xe đạp vào phòng, đun nấu/dùng vật dụng tự chế, treo rèm, mắc võng. Dùng điện nước tiết kiệm, đóng đủ tiền hàng tháng, bảo quản tài sản phòng. Sự cố chập cháy điện/tắc cống phải báo ngay cán bộ trực KTX và tự chịu phí sửa chữa (cấm tự ý gọi thợ vào phòng).
+- Điều 3 (An ninh, Vệ sinh & Tệ nạn): Cấm uống rượu bia, gây ồn ào; giữ phòng và công trình phụ sạch sẽ, đổ rác đúng nơi quy định. Cấm tự ý đưa người ngoài vào phòng (người nhà/bạn bè lưu trú phải xin phép cán bộ KTX). Tự bảo quản tư trang. Cấm đánh bài, mại dâm, ma túy, chất cháy nổ, mang động vật vào phòng. Tắt đèn/khóa cửa khi ngủ; về hè gửi đồ tại kho KTX (không để tư trang tại phòng) và bàn giao phòng phục vụ tuyển sinh.
+- Điều 4 (Đánh giá & Xử lý): Xây dựng phòng ở kiểu mẫu 4 tốt (Vệ sinh tốt – Đoàn kết tốt – Học tập tốt – Chấp hành nội quy tốt). Thực hiện tốt được ở tiếp; vi phạm sẽ không được ở KTX và bị xem xét kỷ luật tùy mức độ.
+
+---
+## KHỐI 15: TUYỂN SINH LIÊN THÔNG ĐẠI HỌC 2026 (XÉT TUYỂN QUANH NĂM)
+Nguồn: Phòng QLKH & HTĐT (Phòng B12) | Cập nhật: 24/12/2026
+Từ khóa: liên thông đại học, lien thong dai hoc, 2026, văn bằng 2, vừa làm vừa học, đào tạo từ xa, hợp tác đào tạo, phòng b12, qlkh, ueh, hcmute, đại học công nghệ kỹ thuật, sư phạm kỹ thuật, uth, iuh, ou, ufm, dttx, zalo liên thông.
+Hình thức: Vừa làm vừa học (VLVH) và Đào tạo từ xa (ĐTTX).
+
+- 1. ĐH Kinh tế TP.HCM (UEH): Kế toán, Quản trị kinh doanh.
+- 2. ĐH Công nghệ Kỹ thuật TP.HCM (ĐH Sư phạm Kỹ thuật TP.HCM cũ - HCMUTE):
+  + Từ xa: CNKT Điện - Điện tử, Công nghệ chế tạo máy, CNKT Ô tô, CNKT Nhiệt, CNTT, Công nghệ May, Kế toán.
+  + VLVH: CNKT Điện - Điện tử, CNKT Cơ điện tử, Công nghệ chế tạo máy, CNKT Điện tử – Viễn thông, CNKT Ô tô, CNTT, CNKT Điều khiển & Tự động hóa, CNKT Nhiệt, Kế toán.
+- 3. ĐH Giao thông Vận tải TP.HCM (UTH): CNTT, Logistics & QL chuỗi cung ứng, Điện công nghiệp, Kỹ thuật điện tử – viễn thông, Tự động hóa công nghiệp, Cơ khí ô tô.
+- 4. ĐH Công nghiệp TP.HCM (IUH): CNKT Điện - Điện tử, CNKT Điện tử – Viễn thông, CNKT Cơ khí, CNKT Cơ điện tử, CNKT Ô tô, CNKT Nhiệt, Công nghệ dệt may, CNTT, Công nghệ thực phẩm, Kế toán, Tài chính – Ngân hàng, Quản trị kinh doanh, Quản trị dịch vụ Du lịch & Lữ hành, Thương mại điện tử, Ngôn ngữ Anh.
+- 5. ĐH Mở TP.HCM (OU - Từ xa truyền thống): Quản trị kinh doanh, Kinh doanh quốc tế, Marketing, Kế toán, Logistics & QL chuỗi cung ứng, Tài chính – Ngân hàng, Ngôn ngữ Anh, CNTT, Du lịch.
+- 6. ĐH Tài chính – Marketing (UFM - VLVH & ĐTTX): Quản trị kinh doanh, Kế toán, Tài chính – Ngân hàng.
+
+- Liên hệ tư vấn (Phòng QLKH & HTĐT - Phòng B12, số 20 Tăng Nhơn Phú, P. Phước Long, TP.HCM):
+  + Hotline: 0902 66 88 27 | Email: smac@hitc.edu.vn
+  + Zalo tư vấn: https://zalo.me/tslienthonghitc
+  + Website: https://dttx.hitu.edu.vn/
+  + Fanpage: https://www.facebook.com/TuyenSinhLienThong.CongThuong/
