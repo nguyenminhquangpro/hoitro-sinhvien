@@ -434,3 +434,71 @@ Hình thức: Vừa làm vừa học (VLVH) và Đào tạo từ xa (ĐTTX).
   + Zalo tư vấn: https://zalo.me/tslienthonghitc
   + Website: https://dttx.hitu.edu.vn/
   + Fanpage: https://www.facebook.com/TuyenSinhLienThong.CongThuong/
+
+
+---
+## KHỐI 16: ĐÁNH GIÁ KẾT QUẢ RÈN LUYỆN SINH VIÊN (QĐ 925/QĐ-CĐCT, 11/2026)
+Áp dụng: SV CĐ chính quy tín chỉ (TC áp dụng tương tự). Thay thế QĐ 145/QĐ-CĐCT (05/03/2025). Căn cứ: TT 40/2026/TT-BGDĐT & QĐ 924/QĐ-CĐCT.
+Từ khóa: điểm rèn luyện, đrl, 925, đánh giá rèn luyện, khung điểm, trừ điểm, cộng điểm, xếp loại rèn luyện, khiếu nại đrl, phụ lục 1, công tác xã hội, hoạt động ngoại khóa, phòng chống tệ nạn, hiến máu, nckh.
+
+* Phân loại & Quy tắc chung (Điều 6–10):
+- Thang 100 điểm | 5 loại: Xuất sắc (90–100) | Tốt (80–<90) | Khá (70–<80) | Trung bình (50–<70) | Yếu (<50).
+- Giới hạn do kỷ luật: Khiển trách -> tối đa Khá; từ Cảnh cáo trở lên -> tối đa Trung bình; Đình chỉ -> không đánh giá trong thời gian đình chỉ; Buộc thôi học -> không đánh giá.
+- Trường hợp khác: Bảo lưu/tạm nghỉ được bảo lưu ĐRL, học lại đánh giá tiếp; học song song 2 CT đánh giá tại CT1 (tham khảo CT2); chuyển trường bảo lưu ĐRL cũ; trao đổi nước ngoài (>=1/2 HK) quy đổi theo trường.
+- Quy trình (6 bước): Chuẩn bị -> SV tự đánh giá online/giấy (không làm đúng hạn = 0đ, trừ bất khả kháng) -> Họp lớp với CVHT (cần >1/2 đồng ý) -> Hội đồng cấp Khoa -> Hội đồng cấp Trường -> Hiệu trưởng ra QĐ.
+- Tính điểm: HK (tổng điểm các mục); Năm học (TBC 2 HK); Toàn khóa (TBC các năm).
+- Quyền khiếu nại: Thông báo kết quả ít nhất 15 ngày trước khi ra QĐ; không đồng ý kiến nghị Phòng CT HSSV.
+- Lưu ý: Dùng xét học bổng, khen thưởng, ghi vào bảng điểm tốt nghiệp. Cùng 1 hoạt động nhiều cấp chỉ tính 1 cấp cao nhất. Chỉ tính hoạt động của khoa mình (trừ liên kết/toàn trường). Hoạt động ngoài trường gửi minh chứng cho BCH Đoàn trường cập nhật trước khi đánh giá.
+
+* Khung điểm chi tiết & Cộng/Trừ (Phụ lục 1):
+- I. Chấp hành pháp luật & nội quy (tối đa 25đ, mặc định 25đ, tổng trừ <=25đ):
+  + Trừ: Vi phạm pháp luật bị gửi văn bản về trường (-20đ/lần); Kỷ luật Cảnh cáo (-15đ/lần); Kỷ luật Khiển trách (-10đ/lần); Lập biên bản chưa đến mức kỷ luật (-5đ/lần); Trễ hạn đóng học phí / BHYT bắt buộc / Khám sức khỏe (-5đ/lần); Vắng sinh hoạt Đoàn/Đảng không lý do (-5đ/lần); Uống rượu bia/hút thuốc trong khuôn viên trường bị lập biên bản (-5đ/lần).
+- II. Tinh thần & thái độ học tập (tối đa 20đ, tổng trừ <=20đ):
+  + Chuyên cần: 100% (10đ) | 90%–<100% (9đ) | 80%–<90% (8đ) | <80% (0đ).
+  + Kết quả học tập: Xuất sắc (8đ) | Giỏi (7đ) | Khá (6đ) | TB (5đ) | Yếu/kém (0đ).
+  + NCKH/khởi nghiệp/thi tay nghề/Olympic/học thuật: Cấp Trường (4đ), Khoa (2đ).
+  + Bài viết đăng báo/tạp chí/kỷ yếu/tham luận: Cấp Trường (4đ/bài), Khoa (2đ/bài).
+  + Dự hội thảo/tọa đàm/kỹ năng/học thuật: 2đ/buổi.
+  + Vượt khó/tăng hạng TBC so với HK trước (hoặc giữ mức Giỏi trở lên): +2đ (không áp dụng HK1 năm nhất).
+  + Trừ: Vắng sinh hoạt lớp có lý do (-2đ/lần), không lý do (-5đ/lần). Vi phạm thi giữa/cuối kỳ: Khiển trách (-10đ/lần), Cảnh cáo (-15đ/lần), Đình chỉ (-20đ/lần).
+- III. Hoạt động chính trị - xã hội, văn hóa, thể thao, phòng chống tệ nạn (tối đa 20đ):
+  + Viết bài/biểu diễn/thi đấu chính trị, văn nghệ, thể thao, khai giảng: Trường (4đ/HĐ), Khoa (2đ/HĐ). Hỗ trợ/cổ vũ: Trường (2đ), Khoa (1đ).
+  + Tình nguyện/CTXH (hiến máu, mùa hè xanh, xuân tình nguyện, vệ sinh, quyên góp): 2đ/HĐ.
+  + Tuyên truyền phòng chống tệ nạn / giữ ANTT KTX hoặc nơi cư trú: 2đ/HĐ.
+- IV. Trách nhiệm công dân trong quan hệ cộng đồng (tối đa 15đ):
+  + Tổ chức/viết bài/báo cáo/lan tỏa tuyên truyền pháp luật, chủ trương: 3đ/lần. Hỗ trợ/cổ vũ: 2đ/lần.
+  + Hoạt động xã hội được khen thưởng: Trường/xã/phường (6đ), Tỉnh/TP (7đ), Trung ương (8đ).
+- V. Cán bộ lớp, đoàn thể & thành tích xuất sắc (tối đa 20đ):
+  + Cán bộ lớp/Đoàn/Hội (tối đa 4đ/HK): Trách nhiệm/tín nhiệm (<=2đ) + Kỹ năng/hiệu quả (<=2đ).
+  + Hỗ trợ tích cực HĐ Khoa/Trường (Lãnh đạo khoa ghi nhận): <=5đ/HK.
+  + Xếp loại Đoàn viên: Hoàn thành xuất sắc (3đ) | Hoàn thành tốt (2đ) | Hoàn thành (1đ).
+  + Khen thưởng NCKH/cuộc thi/khởi nghiệp/sáng kiến: Trường/xã/phường (8đ), Tỉnh/TP (9đ), TW/Bộ/Ngành (10đ).
+
+---
+## KHỐI 17: QUY CHẾ CÔNG TÁC SINH VIÊN (QĐ 924/QĐ-CĐCT, 09/11/2026)
+Hiệu lực: 09/11/2026 (thay thế QĐ 520/QĐ-CĐCT năm 2019). Căn cứ: TT 40/2026/TT-BGDĐT.
+Từ khóa: quy chế công tác sinh viên, 924, quyền sinh viên, nghĩa vụ sinh viên, hành vi bị cấm, kỷ luật sinh viên, khiển trách, cảnh cáo, đình chỉ, buộc thôi học, thời hiệu kỷ luật, xóa kỷ luật, nội trú, ngoại trú.
+
+* Quyền & Nghĩa vụ chính (Điều 3):
+- Quyền: Chọn/chuyển chương trình hoặc chuyển trường; hỗ trợ tâm lý, việc làm, an toàn vệ sinh lao động; hưởng chế độ chính sách; đánh giá chất lượng đào tạo; bảo vệ dữ liệu cá nhân; nhận tiền công khi làm việc tạo sản phẩm tại DN theo thỏa thuận; cấp văn bằng/chứng chỉ.
+- Nhiệm vụ: Học tập/rèn luyện; tôn trọng thầy cô; tuân thủ nội quy/pháp luật; đóng học phí/BHYT đúng hạn, hoàn trả vốn vay tín dụng; bảo vệ tài sản trường/DN; cập nhật kịp thời thông tin cá nhân & nơi cư trú.
+
+* Hành vi sinh viên KHÔNG được làm (Điều 4):
+- Gian lận học tập/thi cử (quay cóp, mang tài liệu, xin điểm, học/thi/thực tập/trực hộ, làm hộ đồ án/tiểu luận).
+- Gian lận hồ sơ hưởng chế độ chính sách.
+- Hút thuốc, uống rượu bia, say xỉn khi đến trường/lớp.
+- Xúc phạm danh dự/nhân phẩm/thân thể người khác; đánh bạc; đua xe; vũ khí/chất cháy nổ/ma túy; tụ tập biểu tình trái phép.
+- Đăng tải/chia sẻ nội dung dung tục, bạo lực, xuyên tạc, vu khống, xâm phạm an ninh quốc gia trên mạng.
+- Tự ý tổ chức hoạt động mang danh nghĩa trường khi chưa được phép.
+
+* Các mức & Thời hiệu kỷ luật (Điều 17–23):
+- 4 mức độ -> 4 hình thức:
+  1. Khiển trách: Mức độ 1 (phạm vi 1 lớp).
+  2. Cảnh cáo: Tái phạm khiển trách HOẶC mức độ 2 (nhiều lớp/khoa).
+  3. Đình chỉ học tập có thời hạn (tối đa 12 tháng/1 năm học): Tái phạm cảnh cáo HOẶC mức độ 3 (ngoài trường, ảnh hưởng uy tín trường).
+  4. Buộc thôi học: Tái phạm đình chỉ HOẶC mức độ 4 (đặc biệt nghiêm trọng, toàn xã hội).
+- Thời hiệu xử lý: 12 tháng (với lỗi Khiển trách); KHÔNG áp dụng thời hiệu (từ Cảnh cáo trở lên).
+- Thời hạn chấm dứt hiệu lực QĐ kỷ luật (nếu không tái phạm): Sau 3 tháng (Khiển trách); sau 6 tháng (Cảnh cáo). Đã chấp hành 1/3 thời hạn + có thành tích được công nhận -> Hội đồng xét chấm dứt trước hạn.
+- Trình tự: Tự kiểm điểm -> Họp lớp (CVHT) -> Khoa đề xuất -> P. CT HSSV báo Hiệu trưởng lập Hội đồng kỷ luật -> Bỏ phiếu kín. (Chứng cứ rõ ràng, không phức tạp, mức nhẹ hơn đình chỉ thì Hiệu trưởng được ra QĐ trực tiếp).
+- Phối hợp: P. QLĐT công bố TKB chính thức (mốc tính hạn học phí) & cập nhật điểm học tập; P. TCKT cập nhật danh sách nợ học phí lên phần mềm làm căn cứ chấm ĐRL.
+  
