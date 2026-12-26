@@ -149,8 +149,8 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
 }
 .logo{
   flex:none;
-  width:44px;
-  height:44px;
+  width:42px;
+  height:42px;
   padding:2px;
   display:grid;
   place-items:center;
@@ -162,7 +162,7 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
 .logo img{width:100%;height:100%;object-fit:contain;border-radius:50%;display:block}
 .brand{flex:1;min-width:0}
 .brand h1{
-  font-size:19.5px;
+  font-size:19px;
   font-weight:700;
   line-height:1.25;
   letter-spacing:-.01em;
@@ -174,7 +174,7 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
 .brand p{
   margin:1px 0 0;
   color:#d9e7f5;
-  font-size:13px;
+  font-size:12.8px;
   font-weight:400;
   white-space:nowrap;
   overflow:hidden;
@@ -332,6 +332,7 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   color:var(--ink);
   margin:2px 0 0;
   line-height:1.3;
+  text-wrap:balance;
 }
 .welcome-desc{
   margin:0 0 20px;
@@ -363,21 +364,22 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   box-shadow:var(--shadow-md);
 }
 .sg-ico{
-  width:36px;
-  height:36px;
-  border-radius:10px;
-  background:var(--notice-bg);
+  width:38px;
+  height:38px;
+  border-radius:11px;
+  background:var(--chip-bg);
   border:1px solid var(--line-soft);
+  color:var(--blue);
   display:grid;
   place-items:center;
-  font-size:17px;
   flex:none;
 }
-.sg-text strong{display:block;font-size:14.5px;font-weight:600;margin-bottom:2px;color:var(--ink)}
-.sg-text span{display:block;font-size:13px;color:var(--muted);line-height:1.45}
+[data-theme="dark"] .sg-ico{color:var(--link)}
+.sg-ico svg{width:19px;height:19px;display:block}
+.sg-text strong{display:block;font-size:14.5px;font-weight:600;color:var(--ink)}
 
 /* Message rows */
-.msg-row{display:flex;gap:10px;max-width:86%;align-items:flex-end;animation:msg-in .18s ease-out}
+.msg-row{display:flex;gap:10px;max-width:86%;align-items:flex-start;animation:msg-in .18s ease-out}
 @keyframes msg-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){.msg-row{animation:none}}
 .msg-row.user{align-self:flex-end;flex-direction:row-reverse;max-width:78%}
@@ -391,15 +393,14 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   place-items:center;
   font-size:11.5px;
   font-weight:700;
-  margin-bottom:22px;
+  margin-top:2px;
   box-shadow:var(--shadow-sm);
 }
-.msg-row.is-typing .msg-avatar{margin-bottom:0}
 .msg-row.bot .msg-avatar{background:linear-gradient(135deg,#dceefd,#b8d8f7);overflow:hidden}
 .msg-row.bot .msg-avatar svg{width:26px;height:26px;display:block}
 .msg-row.user .msg-avatar{background:var(--navy);color:#fff}
 [data-theme="dark"] .msg-row.user .msg-avatar{background:#274669}
-.msg-col{display:flex;flex-direction:column;gap:5px;min-width:0;max-width:100%}
+.msg-col{display:flex;flex-direction:column;gap:4px;min-width:0;max-width:100%}
 .msg-row.user .msg-col{align-items:flex-end}
 .msg-row.bot .msg-col{align-items:flex-start}
 
@@ -419,11 +420,11 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   background:linear-gradient(135deg,var(--blue),var(--blue-2));
   color:#fff;
   border:0;
-  border-bottom-right-radius:5px;
+  border-top-right-radius:5px;
   white-space:pre-wrap;
   line-height:1.6;
 }
-.msg.bot{border-bottom-left-radius:5px}
+.msg.bot{border-top-left-radius:5px}
 .msg.error{
   border-color:var(--danger-border);
   background:var(--danger-bg);
@@ -447,6 +448,7 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   text-overflow:ellipsis;
   white-space:nowrap;
 }
+.msg-file-tag svg{width:13px;height:13px;flex:none}
 
 /* Markdown typography */
 .md > *:first-child{margin-top:0}
@@ -501,24 +503,34 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
 .md tbody tr:nth-child(even) td{background:var(--row-alt)}
 .md th{background:var(--chip-bg);font-weight:600;color:var(--ink)}
 
-/* Meta + actions */
-.msg-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:0 2px}
-.msg-time{font-size:12px;color:var(--muted)}
-.msg-actions{display:flex;gap:6px;flex-wrap:wrap}
+/* Meta + subtle actions */
+.msg-meta{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:0 4px}
+.msg-time{font-size:11.5px;color:var(--muted);opacity:.85}
+.msg-actions{display:flex;gap:2px;flex-wrap:wrap;align-items:center}
 .msg-act{
-  border:1px solid var(--line);
-  background:var(--surface);
+  border:0;
+  background:transparent;
   color:var(--muted);
-  border-radius:8px;
-  padding:3px 10px;
+  border-radius:7px;
+  padding:3px 7px;
   font-size:12px;
   font-weight:500;
-  min-height:28px;
+  min-height:26px;
   line-height:1.2;
+  display:inline-flex;
+  align-items:center;
+  gap:4px;
 }
-.msg-act:hover{color:var(--link);border-color:var(--chip-border);background:var(--chip-bg)}
-.msg-act.active{color:var(--danger);border-color:var(--danger-border);background:var(--danger-bg)}
-.msg-act.retry{color:var(--link);border-color:var(--chip-border);background:var(--chip-bg);font-weight:600}
+.msg-act svg{width:13.5px;height:13.5px;flex:none;opacity:.85}
+.msg-act:hover{color:var(--link);background:var(--chip-bg)}
+.msg-act.active{color:var(--danger);background:var(--danger-bg)}
+.msg-act.retry{
+  color:var(--link);
+  background:var(--chip-bg);
+  border:1px solid var(--chip-border);
+  font-weight:600;
+  padding:3px 10px;
+}
 
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .typing{display:inline-flex;align-items:center;gap:6px;padding:14px 18px}
@@ -532,7 +544,7 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
 .scroll-btn{
   position:absolute;
   right:max(24px,calc((100% - 880px)/2));
-  bottom:116px;
+  bottom:82px;
   width:38px;
   height:38px;
   border-radius:50%;
@@ -547,36 +559,6 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
 .scroll-btn.show{display:grid}
 .scroll-btn:hover{background:var(--chip-bg);color:var(--link)}
 
-/* Quick chips */
-.quick{
-  flex:none;
-  display:none;
-  flex-wrap:nowrap;
-  overflow-x:auto;
-  gap:8px;
-  padding:9px max(24px,calc((100% - 880px)/2)) 2px;
-  background:var(--surface);
-  border-top:1px solid var(--line);
-  scrollbar-width:thin;
-  -webkit-overflow-scrolling:touch;
-  scroll-snap-type:x proximity;
-}
-.quick.show{display:flex}
-.chip{
-  flex:none;
-  white-space:nowrap;
-  scroll-snap-align:start;
-  font-size:13px;
-  font-weight:500;
-  padding:6px 13px;
-  min-height:33px;
-  border-radius:999px;
-  border:1px solid var(--chip-border);
-  color:var(--chip-ink);
-  background:var(--chip-bg);
-}
-.chip:hover{border-color:var(--blue-2);filter:brightness(.97)}
-
 /* Composer */
 .compose{
   flex:none;
@@ -584,7 +566,6 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   background:var(--surface);
   border-top:1px solid var(--line);
 }
-.quick.show + .compose{border-top:0;padding-top:7px}
 .micstatus{font-size:12.5px;color:var(--danger);font-weight:600;margin-bottom:5px}
 .micstatus:empty{display:none;margin:0}
 
@@ -610,6 +591,7 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   font-weight:500;
   max-width:100%;
 }
+.file-pill svg{width:14px;height:14px;flex:none;opacity:.85}
 .file-pill-name{max-width:210px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .file-pill-meta{font-weight:400;opacity:.78;font-size:11.5px;white-space:nowrap}
 .file-pill button{
@@ -675,7 +657,7 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   background:linear-gradient(135deg,var(--blue),var(--blue-2));
   color:#fff;
   border-radius:11px;
-  padding:9px 17px;
+  padding:9px 16px;
   font-weight:600;
   font-size:14.5px;
   min-height:40px;
@@ -686,6 +668,7 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   gap:6px;
 }
 .action:hover,.primary:hover{background:var(--blue-hover)}
+.action svg{width:18px;height:18px;flex:none}
 .action.stop{background:var(--danger)}
 .action.stop:hover{filter:brightness(.92)}
 .tool-btn{
@@ -719,7 +702,7 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
 .feedback h2{color:var(--ink);margin:0;font-size:22px;font-weight:700;letter-spacing:-.01em}
 .feedback .notice{
   color:var(--muted);
-  margin:12px 0 20px;
+  margin:12px 0 18px;
   padding:13px 15px;
   background:var(--notice-bg);
   border:1px solid var(--line-soft);
@@ -728,6 +711,30 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   font-size:14.2px;
   line-height:1.6;
 }
+.topic-row{
+  display:flex;
+  flex-wrap:wrap;
+  gap:7px;
+  margin-top:4px;
+}
+.topic-chip{
+  border:1px solid var(--line);
+  background:var(--surface);
+  color:var(--muted);
+  border-radius:999px;
+  padding:6px 13px;
+  font-size:13px;
+  font-weight:500;
+}
+.topic-chip:hover{border-color:var(--chip-border);color:var(--ink)}
+.topic-chip.selected{
+  background:var(--blue-soft);
+  border-color:var(--blue-2);
+  color:var(--blue);
+  font-weight:600;
+}
+[data-theme="dark"] .topic-chip.selected{color:var(--link)}
+
 .feedback label{
   display:flex;
   justify-content:space-between;
@@ -751,7 +758,7 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   outline:none;
   box-shadow:0 0 0 3px rgba(16,111,196,.15);
 }
-.feedback textarea{min-height:150px;resize:vertical}
+.feedback textarea{min-height:140px;resize:vertical}
 .feedback .primary{margin-top:18px;width:100%;min-height:44px}
 #feedbackStatus{margin:12px 0 0;font-size:14px;font-weight:600;min-height:20px}
 #feedbackStatus.ok{color:var(--ok)}
@@ -828,7 +835,6 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
 /* Mobile */
-/* Mobile */
 @media(max-width:800px){
   .top{padding:8px 12px;gap:8px}
   .logo{width:34px;height:34px}
@@ -846,7 +852,7 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
     display:flex;
     flex:none;
     flex-direction:row;
-    padding:5px 12px;
+    padding:4px 12px;
     gap:4px;
     background:var(--sidebar-bg);
     border-bottom:1px solid var(--line);
@@ -854,11 +860,11 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   .mobile-nav button{
     flex:1;
     justify-content:center;
-    min-height:34px;
-    padding:5px 10px;
+    min-height:33px;
+    padding:4px 10px;
     font-size:13.5px;
     font-weight:500;
-    border-radius:9px;
+    border-radius:8px;
     border-color:transparent;
     background:transparent;
     color:var(--muted);
@@ -887,16 +893,9 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   .bot-avatar-lg{width:42px;height:42px;border-radius:12px}
   .bot-avatar-lg svg{width:34px;height:34px}
   .kicker{font-size:10.5px}
-  .welcome h2{
-    font-size:17.5px;
-    line-height:1.28;
-    text-wrap:balance;
-  }
-  .welcome-desc{
-    font-size:13.5px;
-    line-height:1.5;
-    margin:0 0 14px;
-  }
+  .welcome h2{font-size:17.5px;line-height:1.28}
+  .welcome-desc{font-size:13.5px;line-height:1.5;margin:0 0 14px}
+
   .suggest-grid{
     grid-template-columns:repeat(2,minmax(0,1fr));
     gap:8px;
@@ -904,27 +903,25 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   .suggest-card{
     flex-direction:column;
     align-items:flex-start;
-    gap:7px;
-    padding:11px 12px;
-    border-radius:12px;
+    gap:8px;
+    padding:12px;
+    border-radius:13px;
   }
-  .sg-ico{width:30px;height:30px;border-radius:8px;font-size:15px}
-  .sg-text strong{font-size:13px;line-height:1.32;margin-bottom:0}
-  .sg-text span{display:none}
+  .sg-ico{width:32px;height:32px;border-radius:9px}
+  .sg-ico svg{width:17px;height:17px}
+  .sg-text strong{font-size:13px;line-height:1.32}
 
-  .msg-row,.msg-row.user{max-width:94%;gap:7px}
+  .msg-row{max-width:95%;gap:7px}
+  .msg-row.user{max-width:88%}
+  .msg-row.user .msg-avatar{display:none}
   .msg-avatar{width:28px;height:28px;font-size:10.5px}
-  .msg{padding:10px 13px;font-size:14.5px;line-height:1.6;border-radius:14px}
-  .scroll-btn{right:14px;bottom:106px;width:34px;height:34px}
-
-  .quick{padding:6px 12px 2px;scrollbar-width:none}
-  .quick::-webkit-scrollbar{display:none}
-  .chip{font-size:12.5px;padding:5px 11px;min-height:30px}
-
-  .compose{padding:7px 10px max(10px,env(safe-area-inset-bottom))}
-  .bar{padding:4px 5px;gap:5px;border-radius:13px}
+  .msg{padding:10px 13px;font-size:14.8px;line-height:1.6;border-radius:15px}
+  .scroll-btn{right:14px;bottom:72px;width:34px;height:34px}
+.compose{padding:7px 10px max(10px,env(safe-area-inset-bottom))}
+  .bar{padding:4px 5px;gap:5px;border-radius:14px}
   .bar textarea{font-size:15px;min-height:36px;padding:6px}
-  .action{padding:7px 13px;min-height:36px;font-size:13.5px;border-radius:10px}
+  .action{width:36px;height:36px;min-width:36px;min-height:36px;padding:0;border-radius:10px}
+  .action .send-lbl{display:none}
   .tool-btn{width:36px;height:36px;min-width:36px;border-radius:10px}
   .file-pill-name{max-width:140px}
 
@@ -1026,28 +1023,28 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
             <p class="welcome-desc">Hỏi nhanh về quy chế, học bổng, thủ tục tốt nghiệp hoặc đính kèm tài liệu cần đối chiếu.</p>
             <div class="suggest-grid">
               <button type="button" class="suggest-card" data-q="Chuẩn đầu ra ngoại ngữ của HITC là bao nhiêu?">
-                <span class="sg-ico" aria-hidden="true">🌐</span>
-                <span class="sg-text">
-                  <strong>Chuẩn đầu ra ngoại ngữ</strong>
-                   </span>
+                <span class="sg-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                </span>
+                <span class="sg-text"><strong>Chuẩn đầu ra ngoại ngữ</strong></span>
               </button>
               <button type="button" class="suggest-card" data-q="Thủ tục và điều kiện bảo lưu kết quả học tập như thế nào?">
-                <span class="sg-ico" aria-hidden="true">📋</span>
-                <span class="sg-text">
-                  <strong>Thủ tục bảo lưu</strong>
-                 </span>
+                <span class="sg-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><line x1="9" y1="12" x2="15" y2="12"/><line x1="9" y1="16" x2="13" y2="16"/></svg>
+                </span>
+                <span class="sg-text"><strong>Thủ tục bảo lưu</strong></span>
               </button>
               <button type="button" class="suggest-card" data-q="Điều kiện xét và mức học bổng khuyến khích học tập (KKHT)?">
-                <span class="sg-ico" aria-hidden="true">🎓</span>
-                <span class="sg-text">
-                  <strong>Học bổng KKHT</strong>
-                   </span>
+                <span class="sg-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                </span>
+                <span class="sg-text"><strong>Học bổng KKHT</strong></span>
               </button>
               <button type="button" class="suggest-card" data-q="Hồ sơ và nơi nộp xét tốt nghiệp ở đâu?">
-                <span class="sg-ico" aria-hidden="true">📜</span>
-                <span class="sg-text">
-                  <strong>Hồ sơ xét tốt nghiệp</strong>
+                <span class="sg-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
                 </span>
+                <span class="sg-text"><strong>Hồ sơ xét tốt nghiệp</strong></span>
               </button>
             </div>
           </div>
@@ -1056,13 +1053,6 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
         <button type="button" class="scroll-btn" id="scrollDown" aria-label="Cuộn xuống cuối" title="Cuộn xuống cuối">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
         </button>
-
-        <div class="quick" id="quick">
-          <button type="button" class="chip" data-q="Chuẩn đầu ra ngoại ngữ của HITC là bao nhiêu?">Chuẩn đầu ra ngoại ngữ</button>
-          <button type="button" class="chip" data-q="Thủ tục và điều kiện bảo lưu kết quả học tập như thế nào?">Thủ tục bảo lưu</button>
-          <button type="button" class="chip" data-q="Điều kiện xét và mức học bổng khuyến khích học tập (KKHT)?">Học bổng KKHT</button>
-          <button type="button" class="chip" data-q="Hồ sơ và nơi nộp xét tốt nghiệp ở đâu?">Hồ sơ xét tốt nghiệp</button>
-        </div>
 
         <footer class="compose">
           <div id="micStatus" class="micstatus" role="status"></div>
@@ -1076,7 +1066,10 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
             <button type="button" class="tool-btn" id="mic" aria-label="Bật micro" title="Nhập bằng giọng nói tiếng Việt">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="8" y1="22" x2="16" y2="22"/></svg>
             </button>
-            <button type="button" class="action" id="send">Gửi</button>
+            <button type="button" class="action" id="send" aria-label="Gửi câu hỏi">
+              <svg id="sendIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              <span class="send-lbl" id="sendLabel">Gửi</span>
+            </button>
           </div>
           <div class="compose-foot" id="composeFoot" hidden>
             <span id="qCount" class="char-count">0 / 4000</span>
@@ -1090,6 +1083,13 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
             <div class="feedback-card">
               <h2>Hộp thư góp ý</h2>
               <p class="notice">Phản ánh về ban cố vấn học tập. Nêu rõ sự việc, thời gian (nếu có) và đề xuất hỗ trợ. Không gửi mật khẩu; có thể để trống họ tên để ẩn danh.</p>
+              <label>Chủ đề (không bắt buộc)</label>
+              <div class="topic-row" id="topicRow">
+                <button type="button" class="topic-chip" data-topic="Học vụ">Học vụ</button>
+                <button type="button" class="topic-chip" data-topic="Học bổng">Học bổng</button>
+                <button type="button" class="topic-chip" data-topic="Tốt nghiệp">Tốt nghiệp</button>
+                <button type="button" class="topic-chip" data-topic="Khác">Khác</button>
+              </div>
               <label for="sender">Họ tên / MSSV (không bắt buộc)</label>
               <input id="sender" maxlength="150" placeholder="Để trống nếu muốn ẩn danh">
               <label for="message">
@@ -1130,7 +1130,14 @@ const ALLOWED_INLINE_MIMES=new Set(["image/png","image/jpeg","image/webp","image
 const TEXT_EXT_RE=/\.(txt|md|csv|json|log|xml)$/i;
 
 const $=id=>document.getElementById(id);
-const chat=$("chat"), question=$("question"), quick=$("quick"), welcomeCard=$("welcomeCard");
+const chat=$("chat"), question=$("question"), welcomeCard=$("welcomeCard");
+const ICON_SEND='<line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>';
+const ICON_STOP='<rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor"/>';
+const ICON_COPY='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
+const ICON_SPEAK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>';
+const ICON_FILE='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>';
+const ICON_IMG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>';
+let selectedTopic="";
 const hasTTS="speechSynthesis" in window && "SpeechSynthesisUtterance" in window;
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
 const botAvatarMarkup=$("botAvatarTemplate").innerHTML;
@@ -1214,7 +1221,6 @@ function loadHistory(){
 function updateChromeState(){
   const hasMsgs=chat.querySelector(".msg-row")!==null;
   welcomeCard.classList.toggle("hidden",hasMsgs);
-  quick.classList.toggle("show",hasMsgs);
 }
 
 function resizeQuestion(){
@@ -1236,14 +1242,18 @@ function updateFbCount(){
 
 function updateSendButton(){
   const sendBtn=$("send");
+  const icon=$("sendIcon");
+  const lbl=$("sendLabel");
   if(busy){
     sendBtn.disabled=false;
     sendBtn.classList.add("stop");
-    sendBtn.textContent="Dừng";
+    icon.innerHTML=ICON_STOP;
+    lbl.textContent="Dừng";
     sendBtn.setAttribute("aria-label","Dừng tạo câu trả lời");
   }else{
     sendBtn.classList.remove("stop");
-    sendBtn.textContent="Gửi";
+    icon.innerHTML=ICON_SEND;
+    lbl.textContent="Gửi";
     sendBtn.setAttribute("aria-label","Gửi câu hỏi");
     sendBtn.disabled=false;
   }
@@ -1252,7 +1262,7 @@ function updateSendButton(){
 function setBusy(state){
   busy=state;
   updateSendButton();
-  document.querySelectorAll(".chip,.suggest-card").forEach(b=>b.disabled=state);
+  document.querySelectorAll(".suggest-card").forEach(b=>b.disabled=state);
   $("attach").disabled=state;
 }
 
@@ -1276,7 +1286,8 @@ function renderFileBar(){
     pill.className="file-pill";
 
     const ico=document.createElement("span");
-    ico.textContent=f.mimeType.startsWith("image/")?"🖼️":f.mimeType==="application/pdf"?"📕":"📄";
+    ico.style.display="inline-flex";
+    ico.innerHTML=f.mimeType.startsWith("image/")?ICON_IMG:ICON_FILE;
 
     const name=document.createElement("span");
     name.className="file-pill-name";
@@ -1630,7 +1641,8 @@ function speakableText(s){
 function resetTtsBtn(){
   if(activeTtsBtn){
     activeTtsBtn.classList.remove("active");
-    activeTtsBtn.textContent="Đọc to";
+    const lbl=activeTtsBtn.querySelector("span")||activeTtsBtn;
+    lbl.textContent="Đọc to";
     activeTtsBtn.setAttribute("aria-label","Đọc to câu trả lời");
   }
   activeTtsBtn=null;
@@ -1653,7 +1665,8 @@ function toggleSpeak(text,btn){
   activeTtsBtn=btn;
   activeUtter=u;
   btn.classList.add("active");
-  btn.textContent="Dừng đọc";
+  const lbl=btn.querySelector("span")||btn;
+  lbl.textContent="Dừng đọc";
   u.onend=()=>{if(activeUtter===u)resetTtsBtn();};
   u.onerror=()=>{if(activeUtter===u)resetTtsBtn();};
   window.speechSynthesis.speak(u);
@@ -1678,8 +1691,9 @@ async function copyText(text,btn){
   showToast(ok?"Đã sao chép câu trả lời":"Không thể sao chép");
   if(btn){
     clearTimeout(btn._copyTimer);
-    btn.textContent=ok?"Đã chép":"Lỗi chép";
-    btn._copyTimer=setTimeout(()=>{btn.textContent="Sao chép";},1800);
+    const lbl=btn.querySelector("span")||btn;
+    lbl.textContent=ok?"Đã chép":"Lỗi chép";
+    btn._copyTimer=setTimeout(()=>{lbl.textContent="Sao chép";},1800);
   }
 }
 
@@ -1707,7 +1721,8 @@ function addMessage(text,who,{withActions=false,ts="",fileNames=[],isError=false
     fileNames.forEach(fn=>{
       const tag=document.createElement("span");
       tag.className="msg-file-tag";
-      tag.textContent="📎 "+fn;
+      tag.innerHTML=ICON_FILE;
+      tag.append(document.createTextNode(fn));
       ft.append(tag);
     });
     bubble.append(ft);
@@ -1744,7 +1759,7 @@ function addMessage(text,who,{withActions=false,ts="",fileNames=[],isError=false
       const copyBtn=document.createElement("button");
       copyBtn.type="button";
       copyBtn.className="msg-act";
-      copyBtn.textContent="Sao chép";
+      copyBtn.innerHTML=ICON_COPY+"<span>Sao chép</span>";
       copyBtn.onclick=()=>copyText(String(text),copyBtn);
       actions.append(copyBtn);
 
@@ -1752,7 +1767,7 @@ function addMessage(text,who,{withActions=false,ts="",fileNames=[],isError=false
         const ttsBtn=document.createElement("button");
         ttsBtn.type="button";
         ttsBtn.className="msg-act";
-        ttsBtn.textContent="Đọc to";
+        ttsBtn.innerHTML=ICON_SPEAK+"<span>Đọc to</span>";
         ttsBtn.onclick=()=>toggleSpeak(String(text),ttsBtn);
         actions.append(ttsBtn);
       }
@@ -1952,9 +1967,16 @@ async function send(presetText,opts={}){
 $("send").onclick=()=>send();
 question.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey&&!e.isComposing){e.preventDefault();if(!busy)send();}});
 question.addEventListener("input",resizeQuestion);
-document.querySelectorAll(".chip,.suggest-card").forEach(b=>b.onclick=()=>{if(!busy)send(b.dataset.q);});
+document.querySelectorAll(".suggest-card").forEach(b=>b.onclick=()=>{if(!busy)send(b.dataset.q);});
 
 $("message").addEventListener("input",updateFbCount);
+document.querySelectorAll(".topic-chip").forEach(btn=>{
+  btn.onclick=()=>{
+    const t=btn.dataset.topic;
+    selectedTopic=selectedTopic===t?"":t;
+    document.querySelectorAll(".topic-chip").forEach(c=>c.classList.toggle("selected",c.dataset.topic===selectedTopic));
+  };
+});
 $("feedbackForm").onsubmit=async e=>{
   e.preventDefault();
   const msg=$("message").value.trim();
@@ -1964,12 +1986,15 @@ $("feedbackForm").onsubmit=async e=>{
   $("feedbackSend").disabled=true;
   st.textContent="Đang gửi…";
   try{
-    const res=await postRaw({type:"feedback",sender:$("sender").value,message:msg});
+    const fullMsg=selectedTopic?"["+selectedTopic+"] "+msg:msg;
+    const res=await postRaw({type:"feedback",sender:$("sender").value,message:fullMsg});
     if(!res.ok||!res.data?.ok)throw new Error(res.data?.error||"Không lưu được góp ý.");
     st.className="ok";
     st.textContent="Đã gửi góp ý thành công. Cảm ơn bạn!";
     $("message").value="";
     updateFbCount();
+    selectedTopic="";
+    document.querySelectorAll(".topic-chip").forEach(c=>c.classList.remove("selected"));
     showToast("Đã gửi góp ý thành công");
   }catch(err){
     st.className="err";
