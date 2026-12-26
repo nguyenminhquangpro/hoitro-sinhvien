@@ -1,5 +1,6 @@
 # CƠ SỞ DỮ LIỆU TƯ VẤN SINH VIÊN - TRƯỜNG CAO ĐẲNG CÔNG THƯƠNG TP.HCM (HITC)
 # Nguồn: Quy chế nhà trường, QĐ 3707, QĐ 76, QĐ 330, QĐ 924, QĐ 925, QĐ 1050, QĐ 1136, Thông tư 77/2026/TT-BGDĐT, Thông tư 117/2026/TT-BGDĐT, CTDT WEB.xlsx
+# LƯU Ý QUAN TRỌNG CHO AI: Trường Cao đẳng Công Thương TP.HCM (HITC) CHỈ đào tạo trình độ CAO ĐẲNG (hệ Cao đẳng chính quy). KHÔNG đào tạo trình độ Trung cấp hay Sơ cấp.
 
 ---
 ## KHỐI 1: THÔNG TIN CHUNG NHÀ TRƯỜNG
@@ -185,55 +186,51 @@ Hỏi: Hồ sơ, điều kiện và nơi nộp hồ sơ xét tốt nghiệp như
 
 ---
 ## KHỐI 9: DANH MỤC 29 NGÀNH ĐÀO TẠO CAO ĐẲNG, MÃ NGÀNH & ƯU ĐÃI GIẢM HỌC PHÍ
-Căn cứ: Quyết định 1050/QĐ-CĐCT (17/12/2026), Thông tư 77/2026/TT-BGDĐT (hiệu lực từ 01/12/2026) & Thông tư 117/2026/TT-BGDĐT (hiệu lực từ 08/02/2027).
+Căn cứ: Quyết định 1050/QĐ-CĐCT (17/12/2026), Thông tư 77/2026/TT-BGDĐT & Thông tư 117/2026/TT-BGDĐT.
 Trang chủ tuyển sinh: https://tuyensinh.hitc.edu.vn/ | Trang tổng hợp các khối ngành: https://tuyensinh.hitc.edu.vn/khoi-nganh
-Quy định chuyển tiếp:
-- HITC CHỈ đào tạo trình độ Cao đẳng (29 ngành).
-- Các lớp tuyển sinh trước ngày 01/12/2026 tiếp tục đào tạo & cấp bằng theo mã/tên ngành cũ (Thông tư 26/2020/TT-BLĐTBXH). Các khóa tuyển sinh từ năm 2027 áp dụng mã/tên mới theo QĐ 1050/QĐ-CĐCT.
-- Các khóa tuyển sinh trước ngày 08/02/2027 tiếp tục áp dụng chế độ giảm học phí theo TT 05/2023/TT-BLĐTBXH & TT 37/2017/TT-BLĐTBXH.
-- Tổng số: 29 ngành đào tạo trình độ Cao đẳng (12 ngành giảm 70% học phí | 17 ngành không giảm học phí theo TT 117/2026/TT-BGDĐT).
-Từ khóa: ngành đào tạo, mã ngành, đổi mã ngành, đổi tên ngành, giảm học phí, ưu đãi học phí, miễn giảm học phí, thông tư 117, thông tư 77, qđ 1050, học phí các ngành.
+Tổng số: 29 ngành đào tạo trình độ Cao đẳng (12 ngành giảm 70% học phí | 17 ngành không giảm học phí).
+Từ khóa: ngành đào tạo, mã ngành, giảm học phí, ưu đãi học phí, miễn giảm học phí, thông tư 117, thông tư 77, qđ 1050, học phí các ngành.
 
 ### Quy tắc trả lời cho AI:
-1. Khi sinh viên hỏi về một ngành bất kỳ, hãy trả lời rõ: Tên ngành mới, Mã ngành mới, Trạng thái giảm học phí (CÓ 70% hoặc KHÔNG), Mã/Tên cũ (nếu có thay đổi), và đính kèm Link giới thiệu.
+1. Khi sinh viên hỏi về một ngành bất kỳ, hãy trả lời rõ: Tên ngành, Mã ngành, Trạng thái giảm học phí (GIẢM 70% hoặc KHÔNG GIẢM) và đính kèm Link giới thiệu.
 2. Khi sinh viên hỏi "Ngành nào được giảm học phí?", hãy liệt kê chính xác danh sách 12 ngành mục A bên dưới.
 
-### A. NHÓM 12 NGÀNH CAO ĐẲNG ĐƯỢC GIẢM 70% HỌC PHÍ (Theo Thông tư 117/2026/TT-BGDĐT)
-Định dạng: Mã mới | Tên ngành mới | Ưu đãi | Mã/Tên cũ (trước 01/12/2026) | Link giới thiệu | Ghi chú
-- 510201 | Công nghệ kỹ thuật cơ khí | GIẢM 70% | Giữ nguyên | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-co-khi.html | Phụ lục I & II
-- 510212 | Công nghệ chế tạo máy | GIẢM 70% | Giữ nguyên | https://tuyensinh.hitc.edu.vn/cong-nghe-che-tao-may.html | Phụ lục I
-- 510205 | Công nghệ kỹ thuật ô tô | GIẢM 70% | Cũ: 510202 (CNKT ô tô) & 510216 (Công nghệ ô tô) | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-o-to.html | Phụ lục I
-- 510206 | Công nghệ kỹ thuật nhiệt | GIẢM 70% | Cũ: 510211 - Công nghệ kỹ thuật nhiệt | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-nhiet.html | Phụ lục I
-- 510301 | Công nghệ kỹ thuật điện, điện tử | GIẢM 70% | Cũ: 510303 - Công nghệ kỹ thuật điện, điện tử | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-dien-dien-tu.html | Phụ lục I
-- 510312 | Công nghệ kỹ thuật điện tử, truyền thông | GIẢM 70% | Cũ: 510312 (CNKT điện tử, truyền thông & CNKT điện tử - viễn thông) | https://tuyensinh.hitc.edu.vn/cnkt-dien-tu-truyen-thong.html | Phụ lục II 
-- 520227 | Điện công nghiệp | GIẢM 70% | Giữ nguyên | https://tuyensinh.hitc.edu.vn/dien-cong-nghiep.html | Phụ lục I
-- 520205 | Kỹ thuật máy lạnh và điều hòa không khí | GIẢM 70% | Giữ nguyên | https://tuyensinh.hitc.edu.vn/ky-thuat-may-lanh-va-dieu-hoa-khong-khi.html | Phụ lục I
-- 540101 | Công nghệ thực phẩm | GIẢM 70% | Cũ: 540103 - Công nghệ thực phẩm | https://tuyensinh.hitc.edu.vn/cong-nghe-thuc-pham.html | Phụ lục I & II
-- 540204 | Công nghệ may | GIẢM 70% | Giữ nguyên | https://tuyensinh.hitc.edu.vn/cong-nghe-may.html | Phụ lục I
-- 810103 | Hướng dẫn du lịch | GIẢM 70% | Giữ nguyên | https://tuyensinh.hitc.edu.vn/huong-dan-du-lich.html | Phụ lục I
-- 810202 | Quản trị nhà hàng và dịch vụ ăn uống | GIẢM 70% | Cũ: 810205 (QT nhà hàng & DV ăn uống / Nghiệp vụ nhà hàng, khách sạn) | https://tuyensinh.hitc.edu.vn/quan-tri-nha-hang-va-dich-vu-an-uong.html | Phụ lục II 
+### A. NHÓM 12 NGÀNH CAO ĐẲNG ĐƯỢC GIẢM 70% HỌC PHÍ
+Định dạng: Mã ngành | Tên ngành | Ưu đãi | Link giới thiệu | Ghi chú
+- 510201 | Công nghệ kỹ thuật cơ khí | GIẢM 70% | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-co-khi.html | Phụ lục I & II
+- 510212 | Công nghệ chế tạo máy | GIẢM 70% | https://tuyensinh.hitc.edu.vn/cong-nghe-che-tao-may.html | Phụ lục I
+- 510205 | Công nghệ kỹ thuật ô tô | GIẢM 70% | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-o-to.html | Phụ lục I
+- 510206 | Công nghệ kỹ thuật nhiệt | GIẢM 70% | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-nhiet.html | Phụ lục I
+- 510301 | Công nghệ kỹ thuật điện, điện tử | GIẢM 70% | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-dien-dien-tu.html | Phụ lục I
+- 510312 | Công nghệ kỹ thuật điện tử, truyền thông | GIẢM 70% | https://tuyensinh.hitc.edu.vn/cnkt-dien-tu-truyen-thong.html | Phụ lục II (khó tuyển sinh)
+- 520227 | Điện công nghiệp | GIẢM 70% | https://tuyensinh.hitc.edu.vn/dien-cong-nghiep.html | Phụ lục I
+- 520205 | Kỹ thuật máy lạnh và điều hòa không khí | GIẢM 70% | https://tuyensinh.hitc.edu.vn/ky-thuat-may-lanh-va-dieu-hoa-khong-khi.html | Phụ lục I
+- 540101 | Công nghệ thực phẩm | GIẢM 70% | https://tuyensinh.hitc.edu.vn/cong-nghe-thuc-pham.html | Phụ lục I & II
+- 540204 | Công nghệ may | GIẢM 70% | https://tuyensinh.hitc.edu.vn/cong-nghe-may.html | Phụ lục I
+- 810103 | Hướng dẫn du lịch | GIẢM 70% | https://tuyensinh.hitc.edu.vn/huong-dan-du-lich.html | Phụ lục I
+- 810202 | Quản trị nhà hàng và dịch vụ ăn uống | GIẢM 70% | https://tuyensinh.hitc.edu.vn/quan-tri-nha-hang-va-dich-vu-an-uong.html | Phụ lục II (khó tuyển sinh)
 
-### B. NHÓM 17 NGÀNH CAO ĐẲNG KHÔNG GIẢM HỌC PHÍ (Theo Thông tư 117/2026/TT-BGDĐT)
-Định dạng: Mã mới | Tên ngành mới | Ưu đãi | Mã/Tên cũ (trước 01/12/2026) | Link giới thiệu | Ghi chú
-- 210403 | Thiết kế đồ họa | KHÔNG GIẢM | Cũ: 210402 - Thiết kế đồ họa | https://tuyensinh.hitc.edu.vn/thiet-ke-do-hoa.html | Không áp dụng giảm học phí cho trình độ Cao đẳng
-- 210404 | Thiết kế thời trang | KHÔNG GIẢM | Cũ: 540206 - Thiết kế thời trang | https://tuyensinh.hitc.edu.vn/thiet-ke-thoi-trang.html | Chuyển từ nhóm 5402 sang 2104
-- 220201 | Ngôn ngữ Anh | KHÔNG GIẢM | Cũ: 220206 - Tiếng Anh | https://tuyensinh.hitc.edu.vn/tieng-anh.html |
-- 220210 | Ngôn ngữ Hàn Quốc | KHÔNG GIẢM | Cũ: 220211 - Tiếng Hàn Quốc | https://tuyensinh.hitc.edu.vn/khoi-nganh-ngoai-ngu.html | Trang danh mục Khối Ngoại ngữ
-- 220204 | Ngôn ngữ Trung Quốc | KHÔNG GIẢM | Cũ: 220209 - Tiếng Trung Quốc | https://tuyensinh.hitc.edu.vn/tieng-trung-quoc.html |
-- 340123 | Logistics và quản lý chuỗi cung ứng | KHÔNG GIẢM | Cũ: 340113 - Logistics | https://tuyensinh.hitc.edu.vn/logistics.html |
-- 340122 | Thương mại điện tử | KHÔNG GIẢM | Giữ nguyên | https://tuyensinh.hitc.edu.vn/thuong-mai-dien-tu.html |
-- 340102 | Kinh doanh xuất nhập khẩu | KHÔNG GIẢM | Giữ nguyên | https://tuyensinh.hitc.edu.vn/kinh-doanh-xuat-nhap-khau.html |
-- 340201 | Tài chính - Ngân hàng | KHÔNG GIẢM | Cũ: 340202 - Tài chính - Ngân hàng | https://tuyensinh.hitc.edu.vn/tai-chinh-ngan-hang.html |
-- 340301 | Kế toán | KHÔNG GIẢM | Giữ nguyên | https://tuyensinh.hitc.edu.vn/ke-toan.html |
-- 340445 | Quản trị kinh doanh | KHÔNG GIẢM | Cũ: 340404 - Quản trị kinh doanh | https://qtkd.hitu.edu.vn | Website Khoa QTKD hoặc https://tuyensinh.hitc.edu.vn/khoi-nganh
-- 480102 | Mạng máy tính và truyền thông dữ liệu | KHÔNG GIẢM | Cũ: 480104 - Truyền thông và mạng máy tính | https://tuyensinh.hitc.edu.vn/truyen-thong-va-mang-may-tinh.html |
-- 480201 | Công nghệ thông tin | KHÔNG GIẢM | Cũ: 480201 (CNTT) & 480202 (CNTT - ứng dụng phần mềm) | https://tuyensinh.hitc.edu.vn/cong-nghe-thong-tin.html |
-- 510304 | Công nghệ kỹ thuật cơ điện tử | KHÔNG GIẢM | Giữ nguyên | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-co-dien-tu.html | Không có trong PL I/II (PL I chỉ có mã 520263 - Cơ điện tử)
-- 510303 | Công nghệ kỹ thuật điều khiển và tự động hóa | KHÔNG GIẢM | Cũ: 510303 (CNKT điều khiển & tự động hóa) & 510305 (CNKT điều khiển tự động) | https://tuyensinh.hitc.edu.vn/cnkt-dieu-khien-va-tu-dong-hoa.html | Không có trong PL I/II
-- 540206 | Công nghệ da giày | KHÔNG GIẢM | Cũ: 540210 - Công nghệ da giày | https://tuyensinh.hitc.edu.vn/cong-nghe-da-giay.html | Không có trong PL I/II (nhóm 5402 chỉ có 540204 & 540205)
-- 810201 | Quản trị khách sạn | KHÔNG GIẢM | Giữ nguyên | https://tuyensinh.hitc.edu.vn/quan-tri-khach-san.html |
+### B. NHÓM 17 NGÀNH CAO ĐẲNG KHÔNG GIẢM HỌC PHÍ
+Định dạng: Mã ngành | Tên ngành | Ưu đãi | Link giới thiệu | Ghi chú
+- 210403 | Thiết kế đồ họa | KHÔNG GIẢM | https://tuyensinh.hitc.edu.vn/thiet-ke-do-hoa.html |
+- 210404 | Thiết kế thời trang | KHÔNG GIẢM | https://tuyensinh.hitc.edu.vn/thiet-ke-thoi-trang.html |
+- 220201 | Ngôn ngữ Anh | KHÔNG GIẢM | https://tuyensinh.hitc.edu.vn/tieng-anh.html |
+- 220210 | Ngôn ngữ Hàn Quốc | KHÔNG GIẢM | https://tuyensinh.hitc.edu.vn/khoi-nganh-ngoai-ngu.html | Trang danh mục Khối Ngoại ngữ
+- 220204 | Ngôn ngữ Trung Quốc | KHÔNG GIẢM | https://tuyensinh.hitc.edu.vn/tieng-trung-quoc.html |
+- 340123 | Logistics và quản lý chuỗi cung ứng | KHÔNG GIẢM | https://tuyensinh.hitc.edu.vn/logistics.html |
+- 340122 | Thương mại điện tử | KHÔNG GIẢM | https://tuyensinh.hitc.edu.vn/thuong-mai-dien-tu.html |
+- 340102 | Kinh doanh xuất nhập khẩu | KHÔNG GIẢM | https://tuyensinh.hitc.edu.vn/kinh-doanh-xuat-nhap-khau.html |
+- 340201 | Tài chính - Ngân hàng | KHÔNG GIẢM | https://tuyensinh.hitc.edu.vn/tai-chinh-ngan-hang.html |
+- 340301 | Kế toán | KHÔNG GIẢM | https://tuyensinh.hitc.edu.vn/ke-toan.html |
+- 340445 | Quản trị kinh doanh | KHÔNG GIẢM | https://qtkd.hitu.edu.vn | Website Khoa QTKD hoặc https://tuyensinh.hitc.edu.vn/khoi-nganh
+- 480102 | Mạng máy tính và truyền thông dữ liệu | KHÔNG GIẢM | https://tuyensinh.hitc.edu.vn/truyen-thong-va-mang-may-tinh.html |
+- 480201 | Công nghệ thông tin | KHÔNG GIẢM | https://tuyensinh.hitc.edu.vn/cong-nghe-thong-tin.html |
+- 510304 | Công nghệ kỹ thuật cơ điện tử | KHÔNG GIẢM | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-co-dien-tu.html |
+- 510303 | Công nghệ kỹ thuật điều khiển và tự động hóa | KHÔNG GIẢM | https://tuyensinh.hitc.edu.vn/cnkt-dieu-khien-va-tu-dong-hoa.html |
+- 540206 | Công nghệ da giày | KHÔNG GIẢM | https://tuyensinh.hitc.edu.vn/cong-nghe-da-giay.html |
+- 810201 | Quản trị khách sạn | KHÔNG GIẢM | https://tuyensinh.hitc.edu.vn/quan-tri-khach-san.html |
 
-### C. CẤU TRÚC MÃ NGÀNH CAO ĐẲNG (THEO THÔNG TƯ 77/2026/TT-BGDĐT)
+### C. CẤU TRÚC MÃ NGÀNH CAO ĐẲNG
 - Mã ngành trình độ Cao đẳng gồm 06 chữ số (2 số đầu: lĩnh vực; 2 số giữa: nhóm ngành; 2 số cuối: ngành/nghề).
 
 ---
