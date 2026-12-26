@@ -346,7 +346,7 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
 }
 .suggest-card{
   display:flex;
-  align-items:flex-start;
+  align-items:center;
   gap:12px;
   text-align:left;
   padding:14px 16px;
@@ -828,13 +828,14 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
 /* Mobile */
+/* Mobile */
 @media(max-width:800px){
-  .top{padding:8px 12px;gap:9px}
-  .logo{width:38px;height:38px}
-  .brand h1{font-size:16px}
+  .top{padding:8px 12px;gap:8px}
+  .logo{width:34px;height:34px}
+  .brand h1{font-size:15.5px}
   .brand p{display:none}
-  .top-btn{padding:6px 10px;font-size:13px;min-height:35px}
-  .top-icon{width:35px}
+  .top-btn{padding:5px 10px;font-size:12.5px;min-height:33px;border-radius:9px}
+  .top-icon{width:33px}
   .lbl-lg{display:none}
   .lbl-sm{display:inline}
 
@@ -845,19 +846,19 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
     display:flex;
     flex:none;
     flex-direction:row;
-    padding:6px 12px;
-    gap:6px;
+    padding:5px 12px;
+    gap:4px;
     background:var(--sidebar-bg);
     border-bottom:1px solid var(--line);
   }
   .mobile-nav button{
     flex:1;
     justify-content:center;
-    min-height:38px;
-    padding:6px 10px;
-    font-size:14px;
+    min-height:34px;
+    padding:5px 10px;
+    font-size:13.5px;
     font-weight:500;
-    border-radius:10px;
+    border-radius:9px;
     border-color:transparent;
     background:transparent;
     color:var(--muted);
@@ -874,30 +875,62 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   }
 
   .chat{padding:14px 12px;gap:12px}
-  .welcome{padding:20px 16px;border-radius:16px;margin:0}
-  .welcome h2{font-size:19px}
-  .welcome-desc{font-size:14.2px;margin-bottom:16px}
-  .suggest-grid{grid-template-columns:1fr;gap:9px}
-  .suggest-card{padding:12px 13px}
-  .msg-row,.msg-row.user{max-width:95%;gap:7px}
-  .msg-avatar{width:28px;height:28px;font-size:10.5px}
-  .msg{padding:11px 14px;font-size:14.8px;line-height:1.64;border-radius:15px}
-  .scroll-btn{right:14px;bottom:112px;width:36px;height:36px}
+  .welcome{
+    padding:8px 2px;
+    margin:auto 0;
+    background:transparent;
+    border:0;
+    box-shadow:none;
+    border-radius:0;
+  }
+  .welcome-head{gap:11px;margin-bottom:8px}
+  .bot-avatar-lg{width:42px;height:42px;border-radius:12px}
+  .bot-avatar-lg svg{width:34px;height:34px}
+  .kicker{font-size:10.5px}
+  .welcome h2{
+    font-size:17.5px;
+    line-height:1.28;
+    text-wrap:balance;
+  }
+  .welcome-desc{
+    font-size:13.5px;
+    line-height:1.5;
+    margin:0 0 14px;
+  }
+  .suggest-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:8px;
+  }
+  .suggest-card{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:7px;
+    padding:11px 12px;
+    border-radius:12px;
+  }
+  .sg-ico{width:30px;height:30px;border-radius:8px;font-size:15px}
+  .sg-text strong{font-size:13px;line-height:1.32;margin-bottom:0}
+  .sg-text span{display:none}
 
-  .quick{padding:7px 12px 2px;scrollbar-width:none}
+  .msg-row,.msg-row.user{max-width:94%;gap:7px}
+  .msg-avatar{width:28px;height:28px;font-size:10.5px}
+  .msg{padding:10px 13px;font-size:14.5px;line-height:1.6;border-radius:14px}
+  .scroll-btn{right:14px;bottom:106px;width:34px;height:34px}
+
+  .quick{padding:6px 12px 2px;scrollbar-width:none}
   .quick::-webkit-scrollbar{display:none}
   .chip{font-size:12.5px;padding:5px 11px;min-height:30px}
 
   .compose{padding:7px 10px max(10px,env(safe-area-inset-bottom))}
   .bar{padding:4px 5px;gap:5px;border-radius:13px}
-  .bar textarea{font-size:15px;min-height:38px;padding:7px 6px}
-  .action{padding:8px 13px;min-height:38px;font-size:14px}
-  .tool-btn{width:38px;height:38px;min-width:38px}
+  .bar textarea{font-size:15px;min-height:36px;padding:6px}
+  .action{padding:7px 13px;min-height:36px;font-size:13.5px;border-radius:10px}
+  .tool-btn{width:36px;height:36px;min-width:36px;border-radius:10px}
   .file-pill-name{max-width:140px}
 
-  .feedback{padding:16px 12px 28px}
-  .feedback-card{padding:20px 16px}
-  .feedback h2{font-size:20px}
+  .feedback{padding:14px 12px 24px}
+  .feedback-card{padding:18px 14px;border-radius:14px}
+  .feedback h2{font-size:19px}
 }
 @media(max-height:520px){
   .top{padding:5px 12px}
