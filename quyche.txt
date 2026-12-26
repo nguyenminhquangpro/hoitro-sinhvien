@@ -1,5 +1,5 @@
 # CƠ SỞ DỮ LIỆU TƯ VẤN SINH VIÊN - TRƯỜNG CAO ĐẲNG CÔNG THƯƠNG TP.HCM (HITC)
-# Nguồn: Quy chế nhà trường, QĐ 3707, QĐ 76, QĐ 330, QĐ 925, Thông tư 117/2026/TT-BGDĐT
+# Nguồn: Quy chế nhà trường, QĐ 3707, QĐ 76, QĐ 330, QĐ 925, Thông tư 117/2026/TT-BGDĐT, CTDT WEB.xlsx
 
 ---
 ## KHỐI 1: THÔNG TIN CHUNG NHÀ TRƯỜNG
@@ -38,7 +38,7 @@ Hỏi: Các phòng ban và trung tâm của trường ở đâu, liên hệ th�
 - Phòng Quản trị thiết bị: Tầng trệt khu A
 - Phòng Công tác Sinh viên (CTSV): Bên cạnh sau thư viện | ĐT: 02862881352 | Email: ctsv@hitu.edu.vn | Web: qlsv.hitu.edu.vn
 - Phòng QLKH & HTĐT: Tầng trệt khu B
-- TT Khảo thí & ĐBCL: (Liên hệ trực tiếp tại trường)
+- TT Khảo thí & ĐBCL: Tầng trệt khu A
 - TT Ngoại ngữ & Tin học: Bên cạnh cổng phụ trường
 
 ---
@@ -205,6 +205,37 @@ Quy tắc: Chỉ dùng dữ liệu này để trả lời. Tổng: 29 ngành (14
 810201 | Quản trị khách sạn | https://tuyensinh.hitc.edu.vn/quan-tri-khach-san.html
 810202 | Quản trị nhà hàng và dịch vụ ăn uống | https://tuyensinh.hitc.edu.vn/quan-tri-nha-hang-va-dich-vu-an-uong.html | Phụ lục II, liên hệ Phòng Tuyển sinh
 
+---
+## KHỐI 10: CHƯƠNG TRÌNH ĐÀO TẠO (CTĐT) KHOA ĐIỆN - ĐIỆN TỬ (K47-K50)
+Từ khóa: chương trình đào tạo, chuong trinh dao tao, ctdt, k47, k48, k49, k50, khóa 47, khóa 48, khóa 49, khóa 50, điện điện tử, tự động hóa, đk&tđh, máy lạnh, nhiệt lạnh, điều hòa không khí, điện công nghiệp, đcn, cnkt nhiệt, điện tử truyền thông, đtvt, đttt.
+Quy tắc: Khớp chính xác NGÀNH và KHÓA rồi trả nguyên văn link Drive. Tuyệt đối không dùng link khóa khác thay thế. Ngành Kỹ thuật máy lạnh & ĐHKK K47 chưa có dữ liệu (thiếu STT 15).
+Viết tắt ngành: CNKT = Công nghệ kỹ thuật | Điện - Điện tử = CNKT Kỹ Thuật Điện Điện Tử | Tự động hóa = CNKT Điều khiển và Tự động hóa | Nhiệt lạnh = Kỹ thuật máy lạnh & Điều hòa không khí | ĐCN = Điện Công Nghiệp | Nhiệt = CNKT Nhiệt | ĐTTT = CNKT Điện Tử - Truyền thông.
+
+Định dạng: Khóa | Ngành | Link CTĐT
+K50 | CNKT Kỹ Thuật Điện Điện Tử | https://drive.google.com/file/d/1vMItJrVkXFOrjyuctXCq70nk6FbeXGNg/view?usp=sharing
+K50 | CNKT Điều khiển và Tự động hóa | https://drive.google.com/file/d/1uutmegZPl6ggtpEUSHj95YivSssG_mod/view?usp=sharing
+K50 | Kỹ thuật máy lạnh & Điều hòa không khí | https://drive.google.com/file/d/10nEM90GVJ-OFYMtKSgRVGiw_N1Ad0TJr/view?usp=sharing
+K50 | Điện Công Nghiệp | https://drive.google.com/file/d/1iw82QVqy1D7Q84Ua9IldCCGZ2UyR9cQ_/view?usp=sharing
+K50 | CNKT Nhiệt | https://drive.google.com/file/d/1_jxtATtGdYJjjcrp1oQu8GcnBkCqrN0M/view?usp=sharing
+K50 | CNKT Điện Tử - Truyền thông | https://drive.google.com/file/d/1OXgsAoZ6Lm4qGwES2LMzYJUkLvbVNAYC/view?usp=sharing
+K49 | CNKT Kỹ Thuật Điện Điện Tử | https://drive.google.com/file/d/1KGy5L0GSF_ABQHHQLW72usMf55MMaQnn/view?usp=sharing
+K49 | CNKT Điều khiển và Tự động hóa | https://drive.google.com/file/d/1WVijPDfivOS92zoqWo_0P8xyG1hvlFzz/view?usp=sharing
+K49 | Kỹ thuật máy lạnh & Điều hòa không khí | https://drive.google.com/file/d/1subsX4vqIkmITtWcSh6BycuYPagZ-L31/view?usp=sharing
+K49 | Điện Công Nghiệp | https://drive.google.com/file/d/1GTBoaUNi0cWuZnt90V4CIEUvQWG7VwdT/view?usp=sharing
+K49 | CNKT Nhiệt | https://drive.google.com/file/d/15m41EQ0TsoZSpKmMQwbIIXirZfG7-RI1/view?usp=sharing
+K49 | CNKT Điện Tử - Truyền thông | https://drive.google.com/file/d/1ZWCSzymr4XdYgVdzu9H5XF__rbGtP1kV/view?usp=sharing
+K48 | CNKT Kỹ Thuật Điện Điện Tử | https://drive.google.com/file/d/1T9-Qq8Rr0sNlLvrLOSNDlk9hBToNiTrf/view?usp=sharing
+K48 | CNKT Điều khiển và Tự động hóa | https://drive.google.com/file/d/1A4wBPCV7ZjeLmljPowWWL5Hucjn31Erd/view?usp=sharing
+K48 | Kỹ thuật máy lạnh & Điều hòa không khí | https://drive.google.com/file/d/1AdTfESTSd1UAsCJwFt81LK26n0IuS2B1/view?usp=sharing
+K48 | Điện Công Nghiệp | https://drive.google.com/file/d/1QsHEOlrphFvt0ewAIVare-R5HXD04Tlo/view?usp=sharing
+K48 | CNKT Nhiệt | https://drive.google.com/file/d/13D2zo_rXnKTH2RNcMX-z99evl2ldCi5n/view?usp=sharing
+K48 | CNKT Điện Tử - Truyền thông | https://drive.google.com/file/d/1KBpkdd-TUCKlWP9dCB5-nMIDo4b6PvQt/view?usp=sharing
+K47 | CNKT Kỹ Thuật Điện Điện Tử | https://drive.google.com/file/d/1Um4UFU_0XNBPNsvLl3SDGPiHXbDNTSme/view?usp=sharing
+K47 | CNKT Điều khiển và Tự động hóa | https://drive.google.com/file/d/1ZAl0F1ChBZQr6x_47GlNut0I2CwTz7kP/view?usp=sharing
+K47 | Kỹ thuật máy lạnh & Điều hòa không khí | Chưa có dữ liệu (thiếu trong nguồn)
+K47 | Điện Công Nghiệp | https://drive.google.com/file/d/14odeuKbLtFwuXe6F4WFIpp-SuqAaPKLK/view?usp=sharing
+K47 | CNKT Nhiệt | https://drive.google.com/file/d/1xY9kEkPnErxrWUV2eFtYbRwruZSUYWwL/view?usp=sharing
+K47 | CNKT Điện Tử - Truyền thông | https://drive.google.com/file/d/19uM26LYsrJT7Mt9rBRQP3K7kVyjkG0Ea/view?usp=sharing
 
 === THÔNG TIN CHUNG VỀ TRƯỜNG CAO ĐẲNG CÔNG THƯƠNG TP.HCM (HITC) ===
 
