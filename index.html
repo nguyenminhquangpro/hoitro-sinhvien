@@ -67,6 +67,8 @@ const HITC_LOGO_DATA_URI="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACA
   --shadow-sm:0 1px 2px rgba(15,45,89,.05);
   --shadow-md:0 6px 20px rgba(15,45,89,.07);
   --shadow-lg:0 16px 38px rgba(15,45,89,.18);
+  --msg-fs:15.5px;
+  --chat-max:1020px;
 }
 [data-theme="dark"]{
   --navy:#0b1829;
@@ -248,6 +250,12 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
 .menu-item.danger{color:var(--danger)}
 .menu-item.danger:hover{background:var(--danger-bg);color:var(--danger)}
 .menu-sep{height:1px;background:var(--line-soft);margin:4px 6px}
+.menu-font-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 12px;min-height:40px}
+.menu-font-label{font-size:14px;font-weight:500;color:var(--ink)}
+.menu-font-ctrl{display:inline-flex;align-items:center;gap:4px}
+.font-btn{border:1px solid var(--line);background:var(--chip-bg);color:var(--ink);border-radius:8px;min-width:34px;height:30px;padding:0 8px;font-size:13px;font-weight:700;display:grid;place-items:center}
+.font-btn:hover{border-color:var(--chip-border);color:var(--link)}
+.font-val{min-width:40px;text-align:center;font-size:12.5px;font-weight:600;color:var(--muted)}
 .help-list{margin:0 0 18px;padding-left:18px;font-size:14.2px;color:var(--muted);line-height:1.65}
 .help-list li{margin:4px 0}
 .help-list strong{color:var(--ink)}
@@ -289,7 +297,7 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   flex:1;
   min-height:0;
   overflow-y:auto;
-  padding:24px max(24px,calc((100% - 880px)/2)) 22px;
+  padding:24px max(24px,calc((100% - var(--chat-max))/2)) 22px;
   display:flex;
   flex-direction:column;
   gap:16px;
@@ -302,7 +310,7 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
 /* Welcome screen */
 .welcome{
   width:100%;
-  max-width:840px;
+  max-width:960px;
   margin:auto;
   padding:30px 32px;
   background:var(--surface);
@@ -418,7 +426,7 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   color:var(--ink);
   border:1px solid var(--line);
   box-shadow:var(--shadow-sm);
-  font-size:15.5px;
+  font-size:var(--msg-fs);
   line-height:1.68;
   max-width:100%;
 }
@@ -468,9 +476,9 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   letter-spacing:-.005em;
 }
 [data-theme="dark"] .md h1,[data-theme="dark"] .md h2,[data-theme="dark"] .md h3{color:#b6daf8}
-.md h1{font-size:17.5px}
-.md h2{font-size:16.2px}
-.md h3{font-size:15.5px}
+.md h1{font-size:calc(var(--msg-fs) + 2px)}
+.md h2{font-size:calc(var(--msg-fs) + 0.8px)}
+.md h3{font-size:var(--msg-fs)}
 .md ul,.md ol{margin:6px 0 12px;padding-left:22px}
 .md li{margin:5px 0;padding-left:2px}
 .md li > ul,.md li > ol{margin:5px 0 6px;padding-left:18px}
@@ -549,7 +557,7 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
 /* Scroll button */
 .scroll-btn{
   position:absolute;
-  right:max(24px,calc((100% - 880px)/2));
+  right:max(24px,calc((100% - var(--chat-max))/2));
   bottom:82px;
   width:38px;
   height:38px;
@@ -568,7 +576,7 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
 /* Composer */
 .compose{
   flex:none;
-  padding:10px max(24px,calc((100% - 880px)/2)) max(14px,env(safe-area-inset-bottom));
+  padding:10px max(24px,calc((100% - var(--chat-max))/2)) max(14px,env(safe-area-inset-bottom));
   background:var(--surface);
   border-top:1px solid var(--line);
 }
@@ -884,15 +892,15 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   .sg-ico svg{width:17px;height:17px}
   .sg-text strong{font-size:13px;line-height:1.32}
 
-  .msg-row{max-width:95%;gap:7px}
-  .msg-row.user{max-width:88%}
-  .msg-row.user .msg-avatar{display:none}
-  .msg-avatar{width:28px;height:28px;font-size:10.5px}
-  .msg{padding:10px 13px;font-size:14.8px;line-height:1.6;border-radius:15px}
+  :root{--msg-fs:16px}
+  .msg-row{max-width:100%;gap:0}
+  .msg-row.user{max-width:90%}
+  .msg-row .msg-avatar{display:none}
+  .msg{padding:12px 14px;font-size:var(--msg-fs);line-height:1.62;border-radius:15px}
   .scroll-btn{right:14px;bottom:72px;width:34px;height:34px}
 .compose{padding:7px 10px max(10px,env(safe-area-inset-bottom))}
   .bar{padding:4px 5px;gap:5px;border-radius:14px}
-  .bar textarea{font-size:15px;min-height:36px;padding:6px}
+  .bar textarea{font-size:16px;min-height:38px;padding:6px}
   .action{width:36px;height:36px;min-width:36px;min-height:36px;padding:0;border-radius:10px}
   .action .send-lbl{display:none}
   .tool-btn{width:36px;height:36px;min-width:36px;border-radius:10px}
@@ -945,6 +953,14 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
             <span id="menuThemeLabel">Chế độ tối</span>
           </button>
+          <div class="menu-font-row" role="group" aria-label="Chỉnh cỡ chữ">
+            <span class="menu-font-label">Cỡ chữ</span>
+            <div class="menu-font-ctrl">
+              <button type="button" class="font-btn" id="fontDec" aria-label="Giảm cỡ chữ" title="Giảm cỡ chữ">A-</button>
+              <span class="font-val" id="fontVal">100%</span>
+              <button type="button" class="font-btn" id="fontInc" aria-label="Tăng cỡ chữ" title="Tăng cỡ chữ">A+</button>
+            </div>
+          </div>
           <button class="menu-item" id="menuHelp" type="button" role="menuitem">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
             <span>Hướng dẫn &amp; lưu ý</span>
@@ -1199,6 +1215,35 @@ $("themeToggle").onclick=()=>{
   else document.documentElement.removeAttribute("data-theme");
   try{localStorage.setItem(THEME_KEY,next);}catch{}
   renderThemeIcon();
+
+const FONT_KEY="hitc_font_scale_v1";
+const FONT_STEPS=[90,100,110,120,130];
+let fontScale=100;
+try{
+  const saved=Number(localStorage.getItem(FONT_KEY));
+  if(FONT_STEPS.includes(saved))fontScale=saved;
+}catch{}
+function applyFontScale(){
+  const base=window.matchMedia("(max-width:800px)").matches?16:15.5;
+  const px=(base*fontScale/100).toFixed(1)+"px";
+  document.documentElement.style.setProperty("--msg-fs",px);
+  const fv=$("fontVal");
+  if(fv)fv.textContent=fontScale+"%";
+  if($("fontDec"))$("fontDec").disabled=fontScale<=FONT_STEPS[0];
+  if($("fontInc"))$("fontInc").disabled=fontScale>=FONT_STEPS[FONT_STEPS.length-1];
+}
+window.addEventListener("resize",applyFontScale,{passive:true});
+$("fontDec").onclick=e=>{
+  e.stopPropagation();
+  const i=FONT_STEPS.indexOf(fontScale);
+  if(i>0){fontScale=FONT_STEPS[i-1];try{localStorage.setItem(FONT_KEY,String(fontScale));}catch{}applyFontScale();showToast("Cỡ chữ: "+fontScale+"%");}
+};
+$("fontInc").onclick=e=>{
+  e.stopPropagation();
+  const i=FONT_STEPS.indexOf(fontScale);
+  if(i<FONT_STEPS.length-1){fontScale=FONT_STEPS[i+1];try{localStorage.setItem(FONT_KEY,String(fontScale));}catch{}applyFontScale();showToast("Cỡ chữ: "+fontScale+"%");}
+};
+applyFontScale();
   showToast(next==="dark"?"Đã bật chế độ tối":"Đã bật chế độ sáng");
 };
 renderThemeIcon();
